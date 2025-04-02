@@ -1,0 +1,81 @@
+This section provides a comprehensive explanation of the function and purpose of each individual block, detailing not only what they do but also how they operate within the system. We will explore their underlying mechanics, how they interact with one another, and the role they play in the overall framework. 
+
+# VARIABLES
+A variable in Python is a symbolic name associated with a value or data object. It allows you to store, update, and access data throughout the program. The value of a variable can change during execution.
+
+### Create variable...
+This is not a proper block by definition; it is more similar to a button and lets you create a variable with the name you want 
+
+https://github.com/user-attachments/assets/9001e75f-9a2e-4f62-a28b-594b858b1e24
+
+### Set [variable] to
+With this block, you can set the value of a variable to a defined value you can define in the block attached to the right of this same block
+
+https://github.com/user-attachments/assets/a2cec112-d2ec-45ca-9187-600994d7e159
+
+### Change (variable) by (value)
+Using this block, you can modify the value of a given specified variable with the specified value given in the block connected to the right of this block
+
+
+https://github.com/user-attachments/assets/0826f00d-16c9-470a-9c83-d1cb3b5868ab
+
+
+### [variable name]
+This block creates itself when you use the first block to create a variable. It contains the variable you create, and it can be attached to many other blocks when  you want to work with that variable
+
+https://github.com/user-attachments/assets/f3c2c27f-f51b-4427-9e07-685bb6f1ae55
+
+# LIST
+
+A list is an ordered, mutable collection that can store multiple items of any data type. It supports indexing, slicing, and various methods for modification and manipulation.
+
+### Create empty list:
+This block is used, as the name suggests, to create a Python list with an undefined number of objects in it 
+
+https://github.com/user-attachments/assets/20a139cb-26e4-416e-9816-49006ac35464
+
+### Create list with:
+This block lets you create a list with any number of objects you want You can change the number of slots it has by clicking on the blue gear in the top left corner
+
+https://github.com/user-attachments/assets/080012fd-9919-4558-9081-6abddfa25419
+
+### Create list with item (block) repeated (number) times:
+Using this block, you can create a list containing several instances of the same object, You can decide how many times you want the instance to repeat by modifying the second value, while the first value is used to decide which object you want to use
+
+https://github.com/user-attachments/assets/5b2ee570-f0d4-4d7c-a36d-a9e129d15f06
+
+
+### Length of:
+Using this block, you can obtain the length of any given list, you just need to connect the block containing the list name to the right of the block
+
+https://github.com/user-attachments/assets/b7046602-b1d2-4164-aeeb-ff3950f281e4
+
+### (list name) is empty:
+With this block, you can verify if a list is empty or not as it will return a boolean value of true if the list is empty or false if it has something in it
+
+https://github.com/user-attachments/assets/53f10e8e-a992-48bd-8b75-cdb69de0a71b
+
+### In list [list name] find [operation type] occurrence of item (block):
+With this block you can find the first or last occurrence of an element in one given list, to do it first select the name of the list in the first field, than select if you want the first or last occurance of that element, and lastly insert a block containing the name of the element you want to find in the list you selected.
+Also remember that this block will return 0 if there are no instances of that element in the list 
+
+https://github.com/user-attachments/assets/3d6b3ba4-b482-4193-bb29-18334eb534f8
+
+### In list [list name] [operation type] [order by] (block)
+Using this block you cn get or remove one or more element from a given list, to do it you need to put in the first spot the lit you want to work on in the second slot what type of operation you want to make on tahth list and in the third in wich order you want to work on th list and lastly in the fourth spot you need to put a block coninaining the element you want to search or remove
+
+https://github.com/user-attachments/assets/96c9c7cf-8248-40e0-bf2d-71df1b602717
+
+### In list [list name] [operation type] [order by] (block) as (block)
+You can use this block to set an object to a defined position in the list or you can insert a new object in a given list at a given spot, to do it you need to put the name of the list you want to work on in the first slot then select wich type of operation you want to execute in the second slot, then what is the order of the operation you want to execute in the tirdth slot and put the position you want your new object to be in into the fourth slot and finally the name of the element in the last slot
+
+https://github.com/user-attachments/assets/5f00407f-1e28-49c2-a034-ef8670b04bc8
+
+# DICTIONARY
+
+A dictionary is an unordered collection of key-value pairs. Each key is unique and maps to a specific value, allowing efficient lookups, additions, and modifications. The keys are immutable, while values can be of any data type.
+
+### In dictionary (dictionary name) Get value for key [key]
+Using this variable, you can get the value of the given variable in a given dictionary. To do it, you need to put the name of an existing dictionary in the first slot and the key with which the variable is identified in the second slot
+
+https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
