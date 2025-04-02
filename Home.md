@@ -1,4 +1,4 @@
-Welcome to the Tactigon SDK Wiki.
+Welcome to the Tactigon Shape Wiki.
 
 # Content
 - [Introduction](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Introduction)  
