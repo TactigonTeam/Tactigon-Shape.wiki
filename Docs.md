@@ -48,7 +48,7 @@ From the following tutorial, you can create an empty list. Along with the tutori
 https://github.com/user-attachments/assets/20a139cb-26e4-416e-9816-49006ac35464
 
 ### Create list with:
-This block lets you create a list with any number of objects you want You can change the number of slots it has by clicking on the blue gear in the top left corner
+Okay, now it's time to create a list, add some numbers, and at the same time, we can assign that list to a variable. Check this out!
 
 https://github.com/user-attachments/assets/080012fd-9919-4558-9081-6abddfa25419
 
@@ -59,12 +59,25 @@ https://github.com/user-attachments/assets/5b2ee570-f0d4-4d7c-a36d-a9e129d15f06
 
 
 ### Length of:
-Using this block, you can obtain the length of any given list, you just need to connect the block containing the list name to the right of the block
+The length of a block is the number of items (or elements) inside the list.
+
+Imagine you have a list (array) of grocery items:
+
+grocery = ["apple", "banana", "carrot"]
+
+The list has 3 items in it: "apple", "banana", and "carrot". Now the length of this list is 3 because there are 3 items in it. 
 
 https://github.com/user-attachments/assets/b7046602-b1d2-4164-aeeb-ff3950f281e4
 
 ### (list name) is empty:
-With this block, you can verify if a list is empty or not as it will return a boolean value of true if the list is empty or false if it has something in it
+"is empty" block is a way to check if your list has no items inside it.
+
+Example:
+Let's say you have an empty list:
+
+grocery = []
+
+This list has no items in it. If you check whether it's empty, the answer will be "True" because there’s nothing inside the list. In this case "True" means "Yes, it is empty". 
 
 https://github.com/user-attachments/assets/53f10e8e-a992-48bd-8b75-cdb69de0a71b
 
