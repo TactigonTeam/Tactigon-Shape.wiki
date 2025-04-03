@@ -4,7 +4,7 @@ Welcome to the Tactigon Shape Wiki.
 - [Introduction](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Introduction)  
 - [Getting Started:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started)
 - [Docs:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)   
-  - [Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)
-  - [Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)
+  - [Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
+  - [Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
 - [Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
  
