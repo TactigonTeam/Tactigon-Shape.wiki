@@ -32,17 +32,17 @@ You can follow this tutorial and try it with your shape.
 
 https://github.com/user-attachments/assets/0826f00d-16c9-470a-9c83-d1cb3b5868ab
 
-
-### [variable name]
-This block creates itself when you use the first block to create a variable. It contains the variable you create, and it can be attached to many other blocks when  you want to work with that variable
-
-https://github.com/user-attachments/assets/f3c2c27f-f51b-4427-9e07-685bb6f1ae55
-
 # LIST
 
-A list is an ordered, mutable collection that can store multiple items of any data type. It supports indexing, slicing, and various methods for modification and manipulation.
+Okay, but let's say we want to store not just one number or one color. Instead, we want to create multiple values, like grocery items. We could create multiple variables, but that would be time-consuming, and it would be difficult to remember all the variables. That's where a list comes to the rescue.
 
-### Create empty list:
+Think of a list as a container or box that holds multiple things, such as numbers, words, or even other lists.
+
+Example of a List:
+Let’s say you have a list of your favorite fruits:
+We can create a variable called grocery and make it a list of grocery items. How does that sound?"
+
+### How to create an empty list:
 This block is used, as the name suggests, to create a Python list with an undefined number of objects in it 
 
 https://github.com/user-attachments/assets/20a139cb-26e4-416e-9816-49006ac35464
