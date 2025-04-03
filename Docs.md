@@ -154,6 +154,15 @@ Zion is a platform designed to help businesses manage and visualize data from th
 
 In short, Zion is a powerful tool for businesses to make sense of data from their devices, making operations more efficient and data-driven.
 
-# Why Zion with Tactigon Shape
+## Why Zion with Tactigon Shape
 Here, you can use the Zion platform with our Tactigon shapes. It's time to wake up your creativity with these two platforms. Let's go through our Zion blocks, and then you can connect various devices to our Tactigon shapes and interact with the Zion platform to manage devices. Let us know your creative shapes by creating them and contributing to our project.
+
+### Get device last telemetry
+This block is like asking your smart device: "Hey, what's your latest status?"
+
+You can also see that the device block is already attached to the Zion 'Get Last Telemetry' block. Here, you can select which device you want to use, and the 'filter key' is like asking for just one piece of info instead of everything—like asking, 'Just tell me the battery level,' instead of getting battery, temperature, and location all at once.
+
+
+https://github.com/user-attachments/assets/5032e8e7-aba1-468f-bf6f-e95d4d96f06b
+
 
