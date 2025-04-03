@@ -175,3 +175,11 @@ Don't forget that you can change the device and attribute name; for example, you
 
 https://github.com/user-attachments/assets/e2e2f7e9-3297-4b74-9d0f-091530ddc17d
 
+### Get device alarm
+This block is like asking: "Is my device having any serious problems right now?"
+
+Here, we use the NI300_TH device, and the status is CRITICAL, so here we can get data that is more important. 
+
+https://github.com/user-attachments/assets/06974096-9968-44e6-a12d-2fb2de80d230
+
+The block focuses on CRITICAL (most important) and ACTIVE (happening now) alarms so you don't get overwhelmed with minor or old notifications.
