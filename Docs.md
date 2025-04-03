@@ -13,7 +13,7 @@ Creating a variable is like giving a name to your storage box and putting someth
 
 https://github.com/user-attachments/assets/9001e75f-9a2e-4f62-a28b-594b858b1e24
 
-### How we can put or assign something inside the box or to a variable
+### How we can assign something to a variable
 After you create the variable, you can easily assign a value by dragging one of our blocks with a value (like a number, word, or color).
 
 Now let the computer remember it for later use.
