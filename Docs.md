@@ -154,5 +154,6 @@ Zion is a platform designed to help businesses manage and visualize data from th
 
 In short, Zion is a powerful tool for businesses to make sense of data from their devices, making operations more efficient and data-driven.
 
-#Why Zion with Tactigon Shape
+# Why Zion with Tactigon Shape
 Here, you can use the Zion platform with our Tactigon shapes. It's time to wake up your creativity with these two platforms. Let's go through our Zion blocks, and then you can connect various devices to our Tactigon shapes and interact with the Zion platform to manage devices. Let us know your creative shapes by creating them and contributing to our project.
+
