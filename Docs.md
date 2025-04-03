@@ -150,3 +150,9 @@ https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
 
 
 # ZION
+Zion is a platform designed to help businesses manage and visualize data from their connected devices or systems. It allows you to gather data from sensors, machines, or any smart devices and then display it in a clear, user-friendly way. With Zion, you can track real-time information, analyze trends, and make informed decisions based on the data you collect.
+
+In short, Zion is a powerful tool for businesses to make sense of data from their devices, making operations more efficient and data-driven.
+
+#Why Zion with Tactigon Shape
+Here, you can use the Zion platform with our Tactigon shapes. It's time to wake up your creativity with these two platforms. Let's go through our Zion blocks, and then you can connect various devices to our Tactigon shapes and interact with the Zion platform to manage devices. Let us know your creative shapes by creating them and contributing to our project.
