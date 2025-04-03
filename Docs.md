@@ -183,3 +183,12 @@ Here, we use the NI300_TH device, and the status is CRITICAL, so here we can get
 https://github.com/user-attachments/assets/06974096-9968-44e6-a12d-2fb2de80d230
 
 The block focuses on CRITICAL (most important) and ACTIVE (happening now) alarms so you don't get overwhelmed with minor or old notifications.
+
+### Update device last telemetry
+
+This block is like changing the current reading of your smart device.
+
+You can update device telemetry data with the Zion update block. In this example we say please update the temperature_zion to 23.5 for NI300_TH device.
+
+https://github.com/user-attachments/assets/b2f74013-339d-472e-9271-fa4f93f4566e
+
