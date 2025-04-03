@@ -26,8 +26,9 @@ https://github.com/user-attachments/assets/a2cec112-d2ec-45ca-9187-600994d7e159
 If you do not assign a value to a variable, it will give you an error because the variable has not been assigned a value
 
 ### How to change the value of my variable
-Using this block, you can modify the value of a given specified variable with the specified value given in the block connected to the right of this block
+Perfect! Now, I have a variable with a value assigned to it—in this case, 2. Hmm… now I want to increment that value by 1, so I can tell the computer, 'Hey, please add 1 to this variable.'
 
+You can follow this tutorial and try it with your shape.
 
 https://github.com/user-attachments/assets/0826f00d-16c9-470a-9c83-d1cb3b5868ab
 
