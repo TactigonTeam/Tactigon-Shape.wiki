@@ -192,3 +192,14 @@ You can update device telemetry data with the Zion update block. In this example
 
 https://github.com/user-attachments/assets/b2f74013-339d-472e-9271-fa4f93f4566e
 
+### Update device attribute
+
+This block is like changing the settings or attributes stored on your smart device.
+
+This example shows you that we update an attribute or key for device "N300_TH" by changing values stored in the SERVER. 
+
+So we say, please update "automatic" key as true
+
+
+https://github.com/user-attachments/assets/ab2b4b8d-e47a-48ce-9d28-f4505c337490
+
