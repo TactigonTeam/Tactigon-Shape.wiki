@@ -63,7 +63,7 @@ The length of a block is the number of items (or elements) inside the list.
 
 Imagine you have a list (array) of grocery items:
 
-grocery = ["apple", "banana", "carrot"]
+`grocery = ["apple", "banana", "carrot"]`
 
 The list has 3 items in it: "apple", "banana", and "carrot". Now the length of this list is 3 because there are 3 items in it. 
 
@@ -72,10 +72,10 @@ https://github.com/user-attachments/assets/b7046602-b1d2-4164-aeeb-ff3950f281e4
 ### (list name) is empty:
 "is empty" block is a way to check if your list has no items inside it.
 
-Example:
+**Example:**
 Let's say you have an empty list:
 
-grocery = []
+`grocery = []`
 
 This list has no items in it. If you check whether it's empty, the answer will be "True" because there’s nothing inside the list. In this case "True" means "Yes, it is empty". 
 
