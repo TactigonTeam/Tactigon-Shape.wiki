@@ -1,10 +1,14 @@
-This section provides a comprehensive explanation of the function and purpose of each individual block, detailing not only what they do but also how they operate within the system. We will explore their underlying mechanics, how they interact with one another, and the role they play in the overall framework. 
+This section provides a comprehensive explanation of each block’s function and purpose, detailing not only what they do but also how they operate within the tactigon shape. We will explore their underlying mechanics, interactions, and overall role in the tactigon shape.
 
 # VARIABLES
-A variable in Python is a symbolic name associated with a value or data object. It allows you to store, update, and access data throughout the program. The value of a variable can change during execution.
 
-### Create variable...
-This is not a proper block by definition; it is more similar to a button and lets you create a variable with the name you want 
+In simple terms, imagine you have a box where you can store different things, like a name, a number, or even your favorite color. 
+A **variable** is like that box in the programming world.
+
+Let’s look at an example. If you have a variable called age, you can store the number 20 in it. Later, when your age changes, you can update it to 21. Here, what we’re doing is telling the computer, "Please remember my age so I can use it whenever I need it."
+
+### How to create a variable
+Creating a variable is like giving a name to your storage box and putting something inside it. Here is an example of how to create a variable with Tactigon Shape.
 
 https://github.com/user-attachments/assets/9001e75f-9a2e-4f62-a28b-594b858b1e24
 
