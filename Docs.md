@@ -69,7 +69,7 @@ The list has 3 items in it: "apple", "banana", and "carrot". Now the length of t
 
 https://github.com/user-attachments/assets/b7046602-b1d2-4164-aeeb-ff3950f281e4
 
-### (list name) is empty:
+### Is empty:
 "is empty" block is a way to check if your list has no items inside it.
 
 **Example:**
@@ -82,26 +82,68 @@ This list has no items in it. If you check whether it's empty, the answer will b
 https://github.com/user-attachments/assets/53f10e8e-a992-48bd-8b75-cdb69de0a71b
 
 ### In list [list name] find [operation type] occurrence of item (block):
-With this block you can find the first or last occurrence of an element in one given list, to do it first select the name of the list in the first field, than select if you want the first or last occurance of that element, and lastly insert a block containing the name of the element you want to find in the list you selected.
-Also remember that this block will return 0 if there are no instances of that element in the list 
+
+Imagine you are in a library, and you have a list of books arranged on a shelf.
+
+`books = ["Harry Potter", "Lord of the Rings", "Harry Potter", "Sherlock Holmes"]`
+
+Now, you want to find the position of "Harry Potter" in the list.
+
+* Find the first occurrence → The block will return 1 (since "Harry Potter" appears first at position 1).
+* Find the last occurrence → The block will return 3 (since "Harry Potter" appears again at position 3)
+* Find a book that isn’t in the list → If you search for "Percy Jackson," the block will return 0 (because it doesn't exist in the list).
+
+You can find the first or last occurrence of an element in a given list. To do this, first, select the name of the list in the first field. Then, choose whether you want to find the first or last occurrence of the element. Finally, insert a block containing the name of the element you want to find in the selected list. Also, remember that this block will return 0 if the element is not found in the list
 
 https://github.com/user-attachments/assets/3d6b3ba4-b482-4193-bb29-18334eb534f8
 
 ### In list [list name] [operation type] [order by] (block)
-Using this block you cn get or remove one or more element from a given list, to do it you need to put in the first spot the lit you want to work on in the second slot what type of operation you want to make on tahth list and in the third in wich order you want to work on th list and lastly in the fourth spot you need to put a block coninaining the element you want to search or remove
+
+Imagine you have a to-do list with tasks you need to complete:
+
+`tasks = ["Buy groceries", "Clean the house", "Pay bills", "Walk the dog"]`
+
+Now, let's say you want to get or remove a task from the list using the Blockly block.
+
+Example 1: Getting a Task from the List
+* You use the block to retrieve the first task from the list.
+* The block returns: "Buy groceries" (since it’s the first item).
+
+Example 2: Removing a Task from the List
+* You use the block to remove the last task from the list.
+* "Walk the dog" gets removed.
+
+Updated list: 
+
+`["Buy groceries", "Clean the house", "Pay bills"]`
+
+You can get or remove one or more elements from a given list. To do this, first, select the list you want to work on. In the second slot, choose the type of operation you want to perform on the list. In the third slot, specify the order in which you want to work on the list. Lastly, in the fourth slot, insert a block containing the element you want to search for or remove.
 
 https://github.com/user-attachments/assets/96c9c7cf-8248-40e0-bf2d-71df1b602717
 
 ### In list [list name] [operation type] [order by] (block) as (block)
-You can use this block to set an object to a defined position in the list or you can insert a new object in a given list at a given spot, to do it you need to put the name of the list you want to work on in the first slot then select wich type of operation you want to execute in the second slot, then what is the order of the operation you want to execute in the tirdth slot and put the position you want your new object to be in into the fourth slot and finally the name of the element in the last slot
+
+You can use this block to set an object at a defined position in the list or insert a new object into a given list at a specific spot. To do this, first, select the name of the list you want to work on in the first slot. Then, choose the type of operation you want to perform in the second slot. Next, specify the order of the operation in the third slot and enter the position where you want to place the new object in the fourth slot. Finally, enter the name of the element in the last slot
 
 https://github.com/user-attachments/assets/5f00407f-1e28-49c2-a034-ef8670b04bc8
 
 # DICTIONARY
 
-A dictionary is an unordered collection of key-value pairs. Each key is unique and maps to a specific value, allowing efficient lookups, additions, and modifications. The keys are immutable, while values can be of any data type.
+Think of a dictionary as a contact list on your phone. Each person’s name is saved, and next to it, you store their age.
+
+Example in Simple Terms
+Let’s say you want to store a person's name and age:
+
+* "name" is the key, and "John" is the value.
+* "age" is the key, and 30 is the value.
+
+This means you can ask the dictionary for John's age by looking up the "age" key.
+
+It's like asking:
+> "What is John's age?"
+> The dictionary answers: 30
 
 ### In dictionary (dictionary name) Get value for key [key]
-Using this variable, you can get the value of the given variable in a given dictionary. To do it, you need to put the name of an existing dictionary in the first slot and the key with which the variable is identified in the second slot
+Using this block, you can retrieve the value of a given key in a dictionary. To do this, place the name of an existing dictionary in the first slot and the key associated with the value in the second slot.
 
 https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
