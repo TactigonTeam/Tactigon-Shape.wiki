@@ -3,6 +3,7 @@ This section provides a comprehensive explanation of each block’s function and
 # VARIABLES
 
 In simple terms, imagine you have a box where you can store different things, like a name, a number, or even your favorite color. 
+
 A **variable** is like that box in the programming world.
 
 Let’s look at an example. If you have a variable called age, you can store the number 20 in it. Later, when your age changes, you can update it to 21. Here, what we’re doing is telling the computer, "Please remember my age so I can use it whenever I need it."
@@ -12,8 +13,10 @@ Creating a variable is like giving a name to your storage box and putting someth
 
 https://github.com/user-attachments/assets/9001e75f-9a2e-4f62-a28b-594b858b1e24
 
-### Set [variable] to
-With this block, you can set the value of a variable to a defined value you can define in the block attached to the right of this same block
+### How we can put or assign something inside the box or to a variable
+After you create the variable, you can easily assign a value by dragging one of our blocks with a value (like a number, word, or color).
+
+Now let the computer remember it for later use.
 
 https://github.com/user-attachments/assets/a2cec112-d2ec-45ca-9187-600994d7e159
 
