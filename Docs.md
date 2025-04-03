@@ -43,7 +43,7 @@ Let’s say you have a list of your favorite fruits:
 We can create a variable called grocery and make it a list of grocery items. How does that sound?"
 
 ### How to create an empty list:
-This block is used, as the name suggests, to create a Python list with an undefined number of objects in it 
+From the following tutorial, you can create an empty list. Along with the tutorial, you can try this on your own as well.
 
 https://github.com/user-attachments/assets/20a139cb-26e4-416e-9816-49006ac35464
 
