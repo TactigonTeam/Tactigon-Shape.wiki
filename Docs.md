@@ -165,4 +165,13 @@ You can also see that the device block is already attached to the Zion 'Get Last
 
 https://github.com/user-attachments/assets/5032e8e7-aba1-468f-bf6f-e95d4d96f06b
 
+### Get device attribute
+
+This block is like asking a smart device: "Hey, what settings do you have saved?"
+
+Here, it's asking a device called "NI300_TH" about value or the "alarm_threshold". The "SERVER_SCOPE" means it checks the main settings saved on the server.
+
+Don't forget that you can change the device and attribute name; for example, you can change the device to Braccio and you can fetch the value for the x-axis.
+
+https://github.com/user-attachments/assets/e2e2f7e9-3297-4b74-9d0f-091530ddc17d
 
