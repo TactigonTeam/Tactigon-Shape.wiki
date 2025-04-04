@@ -6,6 +6,8 @@ Welcome to the Tactigon Shape Wiki.
 - [Docs:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)   
   - [Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
   - [Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
-- [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)   
+- [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
+  - [Varibles](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
+  - [Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)    
 - [Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
  
