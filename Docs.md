@@ -53,7 +53,11 @@ Okay, now it's time to create a list, add some numbers, and at the same time, we
 https://github.com/user-attachments/assets/080012fd-9919-4558-9081-6abddfa25419
 
 ### Create list with item (block) repeated (number) times:
-Using this block, you can create a list containing several instances of the same object, You can decide how many times you want the instance to repeat by modifying the second value, while the first value is used to decide which object you want to use
+Imagine you want to say "Hello!" 5 times. Instead of writing it 5 times, you can use a repeat block and set it to 5. 
+
+The computer will then automatically print "Hello!" five times.
+
+In this case, we will show you how to create a list using a variable (here we assigned number 3) and repeat it 7 times. 
 
 https://github.com/user-attachments/assets/5b2ee570-f0d4-4d7c-a36d-a9e129d15f06
 
