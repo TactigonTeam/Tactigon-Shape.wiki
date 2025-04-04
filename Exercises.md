@@ -102,12 +102,15 @@ Hints:
 
 ### Exercise 1: Get device's last telemetry data 
 
-Get **movement** value from Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
+1. Get **movement** value from the Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
+2. Get the value and store it in a variable
+3. Check if the **movement** is true or not. If it is **true** then print **"Braccio is moving..."** in the console.
+
 As you can see, you can get the value for  **movement** from the Braccio device and print it into the console or terminal.
 
 Hints:
 
 * Use get device last telemetry block from Zion Api category
-* Select the right device. in this exercise, You can select the Braccio device 
+* Select the right device. In this exercise, you can select the Braccio device 
 
 ![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
