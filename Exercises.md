@@ -108,6 +108,6 @@ As you can see, you can get the value for  **movement** from the Braccio device 
 Hints:
 
 * Use get device last telemetry block from Zion Api category
-* Select the right device in this exercise You can select Braccio device 
+* Select the right device. in this exercise, You can select the Braccio device 
 
 ![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
