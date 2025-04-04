@@ -100,8 +100,9 @@ Hints:
 
 ## Zion
 
-### Exercise 1: Get **movement** value from Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
+### Exercise 1: Get device's last telemetry data 
 
+Get **movement** value from Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
 As you can see, you can get the value for  **movement** from the Braccio device and print it into the console or terminal.
 
 Hints:
