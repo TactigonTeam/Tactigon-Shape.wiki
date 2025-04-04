@@ -97,3 +97,16 @@ Hints:
 
 * Use an empty list (unique_list).
 * For each item, check if it’s already in unique_list before adding.
+
+## Zion
+
+### Exercise 1: Get **movement** value from Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
+
+As you can see, you can get the value for  **movement** from the Braccio device and print it into the console or terminal.
+
+Hints:
+
+* Use get device last telemetry block from Zion Api category
+* Select the right device in this exercise You can select Braccio device 
+
+![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
