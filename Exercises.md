@@ -1,4 +1,4 @@
-# Variables
+## Variables
 
 ### Exercise 1: Creating a Variable
 Can you create a variable named "age" and set its value to 10? Then, print the value of the variable on the screen.
@@ -20,3 +20,80 @@ A shop sells one apple for 3 coins. Create a variable "applePrice" and set it to
 
 You have two variables, "x" (set to 5) and "y" (set to 10). Can you swap their values so that "x" becomes 10 and "y" becomes 5? Print both variables to verify the swap.
 
+
+## Loops
+
+### Exercise 1: Sum of List Elements
+
+Create a Blockly program that calculates the sum of all numbers in a given list.
+
+Expected Result:
+
+* Input: [5, 10, 15, 20]
+* Output: 50
+
+Hints:
+
+* Use create list with to define the list.
+* Use a for each item in list loop to iterate.
+* Use a variable (sum) to accumulate the total.
+
+
+### Exercise 2: Find Maximum Value in a List
+
+Write a Blockly program that finds the largest number in a list.
+
+Expected Result:
+
+* Input: [12, 45, 7, 32, 9]
+* Output: 45
+
+Hints:
+
+* Initialize a variable (max) with the first element.
+* Loop through the list and compare each element with max.
+* Update max if a larger number is found.
+
+
+### Exercise 3: Reverse a List
+
+Create a Blockly program that reverses the order of elements in a list.
+
+Expected Result:
+
+* Input: ["A", "B", "C", "D"]
+* Output: ["D", "C", "B", "A"]
+
+Hints:
+
+* Use an empty list (reversed_list).
+* Loop from the end of the original list and append elements to reversed_list.
+
+### Exercise 4: Count Even Numbers
+
+Write a Blockly program that counts how many even numbers are in a list.
+
+Expected Result:
+
+* Input: [3, 8, 12, 7, 4]
+* Output: 3 (since 8, 12, and 4 are even)
+
+Hints:
+
+* Use a counter variable (even_count).
+* Check each number using if (number % 2 == 0)
+
+
+### Exercise 5: Remove Duplicates from a List
+
+Create a Blockly program that removes duplicate values from a list.
+
+Expected Result:
+
+* Input: [5, 2, 5, 8, 2]
+* Output: [5, 2, 8]
+
+Hints:
+
+* Use an empty list (unique_list).
+* For each item, check if it’s already in unique_list before adding.
