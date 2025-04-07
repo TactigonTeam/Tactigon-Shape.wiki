@@ -127,7 +127,7 @@ For this exercise, you'll need our Braccio device.
 You have two options:
 
 1. Create your own program to move the Braccio
-2. Or use our default program (with TSkin blocks or without Tskin blocks)
+2. Or use our default program (with Tactigon Skin blocks or without Tactigon Skin blocks)
 
 ![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
 
