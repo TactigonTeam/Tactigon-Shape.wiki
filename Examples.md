@@ -1,0 +1,1 @@
+This section focuses on examples with audio to explain how the Tactigon's shape is useful for controlling your favorite robotics or IoT devices in one place.
