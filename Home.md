@@ -1,15 +1,15 @@
 Welcome to the Tactigon Shape Wiki.
 
 # Content
-- [Introduction](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Introduction)  
-- [Getting Started:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started)
-  - [Prerequisites](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#prerequisites)
-- [Docs:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)   
-  - [Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
-  - [Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
-- [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
-  - [Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
-  - [Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)   
-  - [Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)  
-- [Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
+- [1. Introduction](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Introduction)  
+- [2. Getting Started:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started)
+  - [2.1 Prerequisites](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#prerequisites)
+- [3. Docs:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)   
+  - [3.1 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
+  - [3.2 Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
+- [4. Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
+  - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
+  - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)   
+  - [4.3 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)  
+- [5. Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
  
