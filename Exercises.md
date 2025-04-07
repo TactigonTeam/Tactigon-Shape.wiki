@@ -165,6 +165,9 @@ For this exercise, you'll need our Braccio device.
 
 As we mentioned in Exercise 1, when you move the Braccio device, you can send all the values related to position, for example, the value_x, value_y, and value_z values. 
 
+![image](https://github.com/user-attachments/assets/687e1df5-eeb9-4132-8154-b5c61a4e98aa)
+
+
 As you can see, there's a Move block that controls the Braccio's movement. You pass some numbers or values to the Braccio to define its motion, right?
 
 While the Braccio is moving, you can also send data to Zion — for example:
