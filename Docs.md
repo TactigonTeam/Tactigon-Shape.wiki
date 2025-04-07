@@ -152,6 +152,28 @@ Using this block, you can retrieve the value of a given key in a dictionary. To 
 
 https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
 
+# Braccio
+
+## How to connect Braccio 
+
+We will guide you step by step on how to connect the Braccio device with the Tactigon Shape.
+
+First, make sure that both the Braccio and Tactigon Shape are powered correctly. Once powered on, the Braccio will align to a straight position.
+
+Next, open the Tactigon Shape app and click on the Braccio icon.
+
+![image](https://github.com/user-attachments/assets/b1bd45ff-e4eb-487f-b3a5-e657ccb0887a)
+
+You will see that our app is searching for the Braccio device. Once it is found, you can assign a name and save it.
+
+![image](https://github.com/user-attachments/assets/c063066e-32aa-4b9c-8382-5dce9d3ce13b)
+
+Now, click 'Start Braccio' to connect to the device.
+
+![image](https://github.com/user-attachments/assets/05898653-cfc3-4311-a7c7-db4ca96472fe)
+
+Perfect! Now the Braccio is connected, and you can move it or send any commands to the Braccio device.
+
 
 # ZION
 Zion is a platform designed to help businesses manage and visualize data from their connected devices or systems. It allows you to gather data from sensors, machines, or any smart devices and then display it in a clear, user-friendly way. With Zion, you can track real-time information, analyze trends, and make informed decisions based on the data you collect.
