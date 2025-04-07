@@ -245,3 +245,7 @@ For example:
 * If neither the Tiltmeter nor the Ultrasonic Distance Level sensor has an alarm, do not move the Braccio.
 * If either the Tiltmeter or the Ultrasonic Distance Level sensor triggers an alarm, move the Braccio.
 * If both the Tiltmeter and the Ultrasonic Distance Level sensors have alarms, do not move the Braccio.
+
+
+https://github.com/user-attachments/assets/70bcdca4-ee73-4eab-bd80-5039a33f4a1e
+
