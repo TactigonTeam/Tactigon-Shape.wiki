@@ -162,14 +162,8 @@ Now, let’s say that for every movement of the Braccio device, we want to updat
 The reason for this is simple: by constantly updating these values, we always have the latest position of the Braccio, and we know exactly where it is at any given moment.
 
 For this exercise, you'll need our Braccio device.
-You have two options:
 
-1. Create your own program to move the Braccio
-2. Or use our default program (with TSkin blocks or without Tskin blocks)
-
-![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
-
-We recommend using our default Shape. Once you're comfortable with it, you can modify it however you like.
+As we mentioned in Exercise 1, when you move the Braccio device, you can send all the values related to position, for example, the value_x, value_y, and value_z values. 
 
 As you can see, there's a Move block that controls the Braccio's movement. You pass some numbers or values to the Braccio to define its motion, right?
 
