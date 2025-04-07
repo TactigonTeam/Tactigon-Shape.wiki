@@ -148,3 +148,26 @@ Hints:
 * Use get device attribute block from Zion Api category
 * Select the right device. In this exercise, you can select the Braccio device 
 * To test, you can check the current values for x, y, and z in the Zion web application and compare the values with the console or output.
+
+### Exercise 4: Update the device's attribute data 
+
+Now, let’s say that for every movement of the Braccio device, we want to update all the values — x, y, and z.
+
+The reason for this is simple: by constantly updating these values, we always have the latest position of the Braccio, and we know exactly where it is at any given moment.
+
+For this exercise, you'll need our Braccio device.
+You have two options:
+
+1. Create your own program to move the Braccio
+2. Or use our default program (with TSkin blocks or without Tskin blocks)
+
+![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
+
+We recommend using our default Shape. Once you're comfortable with it, you can modify it however you like.
+
+As you can see, there's a Move block that controls the Braccio's movement. You pass some numbers or values to the Braccio to define its motion, right?
+
+While the Braccio is moving, you can also send data to Zion — for example:
+value_x = 50, value_y = 50, value_z = 20.
+
+This is a great exercise to both control the Braccio and update attribute data with new values.
