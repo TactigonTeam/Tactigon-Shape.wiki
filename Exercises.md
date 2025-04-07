@@ -100,6 +100,9 @@ Hints:
 
 ## Zion
 
+Please make sure to log in to the Zion platform before starting any exercises related to Zion.
+You can follow this link for a step-by-step guide on how to log in: [How to Log in to Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-login-to-zion-cloud) 
+
 ### Exercise 1: Get device's last telemetry data 
 
 1. Get **movement** value from the Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
