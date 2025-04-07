@@ -171,3 +171,10 @@ While the Braccio is moving, you can also send data to Zion — for example:
 value_x = 50, value_y = 50, value_z = 20.
 
 This is a great exercise to both control the Braccio and update attribute data with new values.
+
+### Exercise 5: Check the alarm status of a device 
+
+Now, let's move on to alarms. Suppose we have some sensors that measure certain conditions. In this case, we can use the Get Alarm Device block to check if there's an alarm or not.
+
+In this exercise, you can select any device you want and use the Is Length block to check whether an alarm is triggered.
+
