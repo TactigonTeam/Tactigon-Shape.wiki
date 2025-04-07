@@ -105,7 +105,7 @@ You can follow this link for a step-by-step guide on [How to Log in to Zion](htt
 
 ### Exercise 1: Get device's last telemetry data 
 
-1. Get **movement** value from the Braccio device. (Make sure to log in to Zion Cloud in the tactigon shape.)
+1. Get **movement** value from the Braccio device.
 2. Get the value and store it in a variable
 3. Check if the **movement** is true or not. If it is **true** then print **"Braccio is moving..."** in the console.
 
@@ -115,5 +115,24 @@ Hints:
 
 * Use get device last telemetry block from Zion Api category
 * Select the right device. In this exercise, you can select the Braccio device 
+* To test, you can update  **movement** value directly through the Zion web application.
 
 ![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
+
+### Exercise 2: Update device's last telemetry data 
+
+Now let’s move on to a very interesting exercise. Your goal is to send some data to Zion — easy peasy!
+
+For this exercise, you'll need our Braccio device.
+You have two options:
+
+1. Create your own program to move the Braccio
+2. Or use our default program
+
+![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
+
+We recommend using our default Shape. Once you're comfortable with it, you can modify it however you like.
+
+As you can see, there's a Move block that controls the Braccio's movement. While the Braccio is moving, you can send data to Zion — for example, setting  **movement** to true. But as soon as Braccio is stopped, you need to make another request to Zion by setting  **movement** to false.
+
+
