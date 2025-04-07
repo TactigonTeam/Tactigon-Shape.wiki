@@ -104,37 +104,31 @@ Prerequisites
 
 1. Please make sure to log in to the Zion platform before starting any exercises related to Zion.
    - You can follow this link for a step-by-step guide on [How to Log in to Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-login-to-zion-cloud) 
-2. You have to connect with the Braccio device
+2. You have to connect with the Braccio device [How to connect the Braccio device](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#braccio)
 
 ### Exercise 1: Get device's last telemetry data
 
-1. Get **movement** value from the Braccio device.
-2. Get the value and store it in a variable
-3. Check if the **movement** is true or not. If it is **true** then print **"Braccio is moving..."** in the console.
+You need to have the Ultrasonic Distance Level Sensor for this exercise. Make sure that this sensor is connected to Zion via the gateway. If you have any questions, please contact one of our Tactigon crew members.
 
-As you can see, you can get the value for  **movement** from the Braccio device and print it into the console or terminal.
+1. Get **distance** value from the **NI310_UDL**.
+2. Get the value and store it in a variable
+3. Check if the **distance** is **less than 100**. If so, please print **'Anomaly Detected!!!'** in the console.
 
 Hints:
 
 * Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
-* Select the right device. In this exercise, you can select the Braccio device 
-* To test, you can update  **movement** value directly through the Zion web application.
+* Select the right device. In this exercise, you can select the NI310_UDL device
+* To test, you can place one of the objects very close to the Ultrasonic Distance Level Sensor.
 
-![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
+![image](https://github.com/user-attachments/assets/98764469-7b5d-47f1-9921-ca718a04872b)
 
 ### Exercise 2: Update device's last telemetry data
 
 Now let’s move on to a very interesting exercise. Your goal is to send some data to Zion — easy peasy!
 
 For this exercise, you'll need our Braccio device.
-You have two options:
 
-1. Create your own program to move the Braccio
-2. Or use our default program (with Tactigon Skin blocks or without Tactigon Skin blocks)
-
-![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
-
-We recommend using our default Shape. Once you're comfortable with it, you can modify it however you like.
+The overall goal of this function is to send a move command to the Braccio, and once the arm moves, it sends telemetry data to Zion to update the status of the device (moving or not).
 
 As you can see, there's a Move block that controls the Braccio's movement. While the Braccio is moving, you can send data to Zion — for example, setting  **movement** to true. But as soon as Braccio is stopped, you need to make another request to Zion by setting  **movement** to false.
 
