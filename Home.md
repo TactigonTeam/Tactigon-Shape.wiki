@@ -10,6 +10,7 @@ Welcome to the Tactigon Shape Wiki.
 - [4. Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
   - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)   
-  - [4.3 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)  
+  - [4.3 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)
+  - [4.4 Final Project](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#final-project)  
 - [5. Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
  
