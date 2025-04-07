@@ -103,7 +103,7 @@ Hints:
 Please make sure to log in to the Zion platform before starting any exercises related to Zion.
 You can follow this link for a step-by-step guide on [How to Log in to Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-login-to-zion-cloud) 
 
-### Exercise 1: Get device's last telemetry data 
+### Exercise 1: Get device's last telemetry data
 
 1. Get **movement** value from the Braccio device.
 2. Get the value and store it in a variable
@@ -113,13 +113,13 @@ As you can see, you can get the value for  **movement** from the Braccio device 
 
 Hints:
 
-* Use get device last telemetry block from Zion Api category
+* Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
 * Select the right device. In this exercise, you can select the Braccio device 
 * To test, you can update  **movement** value directly through the Zion web application.
 
 ![image](https://github.com/user-attachments/assets/4bca18e6-11a2-42db-99e7-8bf6ef96aed1)
 
-### Exercise 2: Update device's last telemetry data 
+### Exercise 2: Update device's last telemetry data
 
 Now let’s move on to a very interesting exercise. Your goal is to send some data to Zion — easy peasy!
 
