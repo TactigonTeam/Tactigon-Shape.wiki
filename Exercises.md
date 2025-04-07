@@ -140,6 +140,7 @@ You can use following blocks related to Braccio but for this exercise, you can u
 
 ![image](https://github.com/user-attachments/assets/50ea9f94-1e78-452b-8534-57a9bd46a729)
 
+https://github.com/user-attachments/assets/1e269973-e608-44e0-9318-f84d1dfc19c0
 
 
 ### Exercise 3: Get device's attribute data
@@ -159,6 +160,8 @@ Hints:
 * Use [get device attribute block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-attribute) from Zion Api category
 * Select the right device. In this exercise, you can select the NI320_TILT_1device 
 * To test, you can check the current values for angle_x, angle_y, and angle_z in the Zion web application and compare the values with the console or output. (change the position of the Tiltmeter so you can see different output)
+
+Uploading ex3.mp4…
 
 ### Exercise 4: Update the device's attribute data 
 
@@ -180,6 +183,10 @@ value_x = 50, value_y = 50, value_z = 20.
 
 This is a great exercise to both control the Braccio and update attribute data with new values.
 
+
+https://github.com/user-attachments/assets/db0b5c0f-9392-4c6f-9169-5c0e539e4e9f
+
+
 ### Exercise 5: Check the alarm status of a device 
 
 Now, let's move on to alarms. Suppose we have some sensors that measure certain conditions. In this case, we can use the Get Alarm Device block to check if there's an alarm or not.
@@ -198,6 +205,10 @@ Now, let's say we want to send or trigger an alarm. You can use the Create or Up
 Once you send the alarm, you'll be able to view it through the Zion web app.
 
 ![image](https://github.com/user-attachments/assets/663d03b2-657a-40e1-862d-4b54e75fe94b)
+
+
+https://github.com/user-attachments/assets/f0bf208c-c242-42a4-a34b-d364c1262665
+
 
 ## Final Project
 
