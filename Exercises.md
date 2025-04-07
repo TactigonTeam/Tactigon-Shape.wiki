@@ -141,7 +141,7 @@ It's time to retrieve some attribute data from a specific device. As you can see
 
 ![image](https://github.com/user-attachments/assets/26372364-54f9-4c00-8c81-3d5997e3925f)
 
-**In this example, you will able to see x = 70, y = 40 and z = 30.**
+**In this example, your output should be x = 70, y = 40 and z = 30.**
  
 Hints:
 
