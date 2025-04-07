@@ -127,7 +127,7 @@ For this exercise, you'll need our Braccio device.
 You have two options:
 
 1. Create your own program to move the Braccio
-2. Or use our default program
+2. Or use our default program (with TSkin blocks or without Tskin blocks)
 
 ![image](https://github.com/user-attachments/assets/bfd66d69-14dd-4c06-ad01-295c9e316bf0)
 
@@ -135,4 +135,14 @@ We recommend using our default Shape. Once you're comfortable with it, you can m
 
 As you can see, there's a Move block that controls the Braccio's movement. While the Braccio is moving, you can send data to Zion — for example, setting  **movement** to true. But as soon as Braccio is stopped, you need to make another request to Zion by setting  **movement** to false.
 
+### Exercise 3: Get device's attribute data
 
+It's time to retrieve some attribute data from a specific device. As you can see, we have attributes like value_x, value_y, and value_z. Your goal is to fetch these attributes and print them to the console.
+
+![image](https://github.com/user-attachments/assets/26372364-54f9-4c00-8c81-3d5997e3925f)
+ 
+Hints:
+
+* Use get device attribute block from Zion Api category
+* Select the right device. In this exercise, you can select the Braccio device 
+* To test, you can check the current values for x, y, and z in the Zion web application and compare the values with the console or output.
