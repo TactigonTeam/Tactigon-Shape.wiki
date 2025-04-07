@@ -122,6 +122,10 @@ Hints:
 
 ![image](https://github.com/user-attachments/assets/98764469-7b5d-47f1-9921-ca718a04872b)
 
+
+https://github.com/user-attachments/assets/42255a8a-24a1-4aeb-a6e5-75289d18a97c
+
+
 ### Exercise 2: Update device's last telemetry data
 
 Now let’s move on to a very interesting exercise. Your goal is to send some data to Zion — easy peasy!
@@ -135,6 +139,7 @@ As you can see, there's a Move block that controls the Braccio's movement. While
 You can use following blocks related to Braccio but for this exercise, you can use Move block
 
 ![image](https://github.com/user-attachments/assets/50ea9f94-1e78-452b-8534-57a9bd46a729)
+
 
 
 ### Exercise 3: Get device's attribute data
