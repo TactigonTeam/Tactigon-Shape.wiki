@@ -200,6 +200,10 @@ Hints:
 * You can use one of our sensors. For example, we have the Ultrasonic Distance Level sensor to measure distance. Use the Zion web app to configure alarm settings.
 * To test, you need to check if the response array is empty. If it's not empty, it means we have a bomb.
 
+
+https://github.com/user-attachments/assets/c59e19b9-fd74-4fc1-aad2-4df1768bed7b
+
+
 ### Exercise 6: Update the alarm status of a device 
 
 Now, let's say we want to send or trigger an alarm. You can use the Create or Update Alarm Device block. Select the device you want to send the alarm from and set the alarm status.
