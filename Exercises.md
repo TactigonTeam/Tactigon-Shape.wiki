@@ -142,6 +142,9 @@ You can use following blocks related to Braccio but for this exercise, you can u
 
 https://github.com/user-attachments/assets/1e269973-e608-44e0-9318-f84d1dfc19c0
 
+Solution
+
+![image](https://github.com/user-attachments/assets/cb6d8771-e9b2-477e-8c49-e05a60915b1f)
 
 ### Exercise 3: Get device's attribute data
 
