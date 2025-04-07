@@ -161,6 +161,23 @@ In short, Zion is a powerful tool for businesses to make sense of data from thei
 ## Why Zion with Tactigon Shape
 Here, you can use the Zion platform with our Tactigon shapes. It's time to wake up your creativity with these two platforms. Let's go through our Zion blocks, and then you can connect various devices to our Tactigon shapes and interact with the Zion platform to manage devices. Let us know your creative shapes by creating them and contributing to our project.
 
+### How to login to Zion Cloud
+
+In order to use Zion within Tactigon Shape, you need to have an account on the Zion platform. If you do not know your Zion login credentials or have any issues accessing Zion, please contact a member of our Tactigon crew.
+
+When you are ready to use Zion Cloud, you can follow these guides to log in to Zion. Only then will you be able to see the Zion blocks.
+
+![image](https://github.com/user-attachments/assets/18407020-250d-4fc2-9b8b-4b48d1a025fb)
+
+You will see the login page for the Zion platform. Here, please provide your Zion credentials, which were provided by the Taction crew.
+
+![image](https://github.com/user-attachments/assets/a53242d3-3d7d-42d8-ae55-a4d0505686e3)
+
+Once you successfully log in to the Zion platform, you can see a page similar to this with all the devices.
+
+![image](https://github.com/user-attachments/assets/5c919a1b-121a-412c-a01a-1b2e30eb2acd)
+
+
 ### Get device last telemetry
 This block is like asking your smart device: "Hey, what's your latest status?"
 
