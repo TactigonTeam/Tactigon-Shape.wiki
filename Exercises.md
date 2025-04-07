@@ -164,6 +164,11 @@ Hints:
 
 https://github.com/user-attachments/assets/30a2fa05-e13b-4da0-b2a1-2c1f7af5bce7
 
+Soluttion
+
+
+![image](https://github.com/user-attachments/assets/65080fa4-f2b5-4d64-a948-b03494c4b236)
+
 
 ### Exercise 4: Update the device's attribute data 
 
