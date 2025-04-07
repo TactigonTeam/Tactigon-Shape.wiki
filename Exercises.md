@@ -176,5 +176,17 @@ This is a great exercise to both control the Braccio and update attribute data w
 
 Now, let's move on to alarms. Suppose we have some sensors that measure certain conditions. In this case, we can use the Get Alarm Device block to check if there's an alarm or not.
 
-In this exercise, you can select any device you want and use the [Is Empry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#is-empty) to check whether an alarm is triggered.
+In this exercise, you can select any device you want and use it, and you can use the [Is Empry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#is-empty) to check whether an alarm is triggered.
 
+Hints:
+
+* You can use one of our sensors. For example, we have the Ultrasonic Distance Level sensor to measure distance. Use the Zion web app to configure alarm settings.
+* To test, you need to check if the response array is empty. If it's not empty, it means we have a bomb.
+
+### Exercise 6: Update the alarm status of a device 
+
+Now, let's say we want to send or trigger an alarm. You can use the Create or Update Alarm Device block. Select the device you want to send the alarm from and set the alarm status.
+
+Once you send the alarm, you'll be able to view it through the Zion web app.
+
+![image](https://github.com/user-attachments/assets/663d03b2-657a-40e1-862d-4b54e75fe94b)
