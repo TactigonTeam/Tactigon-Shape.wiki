@@ -204,3 +204,15 @@ Let’s use the Ultrasonic Distance Level sensor to trigger an alarm. Set up a r
 
 You’ll need to send the last telemetry data, setting movement to true. After the Braccio has moved, set **movement** back to false.
 Also, be sure to update the x, y, and z attributes with the current values.
+
+Advance:
+
+You have both our Tiltmeter and Ultrasonic Distance Level sensors.
+
+Now, you need to move the Braccio if one of the sensors triggers an alarm.
+
+For example:
+
+* If neither the Tiltmeter nor the Ultrasonic Distance Level sensor has an alarm, do not move the Braccio.
+* If either the Tiltmeter or the Ultrasonic Distance Level sensor triggers an alarm, move the Braccio.
+* If both the Tiltmeter and the Ultrasonic Distance Level sensors have alarms, do not move the Braccio.
