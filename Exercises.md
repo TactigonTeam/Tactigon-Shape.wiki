@@ -205,6 +205,8 @@ Let’s use the Ultrasonic Distance Level sensor to trigger an alarm. Set up a r
 You’ll need to send the last telemetry data, setting movement to true. After the Braccio has moved, set **movement** back to false.
 Also, be sure to update the x, y, and z attributes with the current values.
 
+4. Once an alarm is cleared (you can manually do this with the Zion we app), send a command to the Braccio to move an object from one place (step 3) back to the position where the object was before.
+
 **Advance:**
 
 You have both our Tiltmeter and Ultrasonic Distance Level sensors.
