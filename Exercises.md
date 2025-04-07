@@ -140,6 +140,8 @@ As you can see, there's a Move block that controls the Braccio's movement. While
 It's time to retrieve some attribute data from a specific device. As you can see, we have attributes like value_x, value_y, and value_z. Your goal is to fetch these attributes and print them to the console.
 
 ![image](https://github.com/user-attachments/assets/26372364-54f9-4c00-8c81-3d5997e3925f)
+
+**In this example, you will able to see x = 70, y = 40 and z = 30.**
  
 Hints:
 
