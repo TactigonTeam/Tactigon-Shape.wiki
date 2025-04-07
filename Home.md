@@ -12,5 +12,6 @@ Welcome to the Tactigon Shape Wiki.
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)   
   - [4.3 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)
   - [4.4 Final Project](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#final-project)  
-- [5. Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
+- [5. Examples](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Examples)
+- [6. Contributing:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
  
