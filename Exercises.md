@@ -176,5 +176,5 @@ This is a great exercise to both control the Braccio and update attribute data w
 
 Now, let's move on to alarms. Suppose we have some sensors that measure certain conditions. In this case, we can use the Get Alarm Device block to check if there's an alarm or not.
 
-In this exercise, you can select any device you want and use the Is Length block to check whether an alarm is triggered.
+In this exercise, you can select any device you want and use the [Is Empry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#is-empty) to check whether an alarm is triggered.
 
