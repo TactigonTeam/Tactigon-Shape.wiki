@@ -205,7 +205,7 @@ Let’s use the Ultrasonic Distance Level sensor to trigger an alarm. Set up a r
 You’ll need to send the last telemetry data, setting movement to true. After the Braccio has moved, set **movement** back to false.
 Also, be sure to update the x, y, and z attributes with the current values.
 
-Advance:
+**Advance:**
 
 You have both our Tiltmeter and Ultrasonic Distance Level sensors.
 
