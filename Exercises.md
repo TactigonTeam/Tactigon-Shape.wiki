@@ -132,6 +132,11 @@ The overall goal of this function is to send a move command to the Braccio, and 
 
 As you can see, there's a Move block that controls the Braccio's movement. While the Braccio is moving, you can send data to Zion — for example, setting  **movement** to true. But as soon as Braccio is stopped, you need to make another request to Zion by setting  **movement** to false.
 
+You can use following blocks related to Braccio but for this exercise, you can use Move block
+
+![image](https://github.com/user-attachments/assets/50ea9f94-1e78-452b-8534-57a9bd46a729)
+
+
 ### Exercise 3: Get device's attribute data
 
 It's time to retrieve some attribute data from a specific device. As you can see, we have attributes like value_x, value_y, and value_z. Your goal is to fetch these attributes and print them to the console.
