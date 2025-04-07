@@ -190,3 +190,17 @@ Now, let's say we want to send or trigger an alarm. You can use the Create or Up
 Once you send the alarm, you'll be able to view it through the Zion web app.
 
 ![image](https://github.com/user-attachments/assets/663d03b2-657a-40e1-862d-4b54e75fe94b)
+
+## Final Project
+
+It's time to get your hands on some real tasks! Let's create a simple project that uses all the blocks we've discussed so far.
+
+1. Create a new shape with a meaningful name and description.
+2. Check if there are any alarms from the Ultrasonic Distance Level sensor.
+
+Let’s use the Ultrasonic Distance Level sensor to trigger an alarm. Set up a rule that if the distance is less than 100, an alarm will be triggered.
+
+3. Once an alarm is triggered, send a command to the Braccio to move an object from one place to another.
+
+You’ll need to send the last telemetry data, setting movement to true. After the Braccio has moved, set **movement** back to false.
+Also, be sure to update the x, y, and z attributes with the current values.
