@@ -139,17 +139,21 @@ You can use following blocks related to Braccio but for this exercise, you can u
 
 ### Exercise 3: Get device's attribute data
 
-It's time to retrieve some attribute data from a specific device. As you can see, we have attributes like value_x, value_y, and value_z. Your goal is to fetch these attributes and print them to the console.
+It's time to retrieve some attribute data from a specific device. Let's use Tiltmeter for this exercise.  
 
-![image](https://github.com/user-attachments/assets/26372364-54f9-4c00-8c81-3d5997e3925f)
+As you can see, we have attributes like angle_x, angle_y, and angle_z. Your goal is to fetch these attributes and print them to the console.
 
-**In this example, your output should be x = 70, y = 40 and z = 30.**
+![image](https://github.com/user-attachments/assets/797fdda1-a55d-4488-9b01-9c6e3d033fac)
+
+**In this example, your output should be x = -0.68, y = -89.14 and z = 0.51**
  
+![image](https://github.com/user-attachments/assets/8e7e1677-6607-41a0-af3e-1691a8e14e6c)
+
 Hints:
 
-* Use get device attribute block from Zion Api category
-* Select the right device. In this exercise, you can select the Braccio device 
-* To test, you can check the current values for x, y, and z in the Zion web application and compare the values with the console or output.
+* Use [get device attribute block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-attribute) from Zion Api category
+* Select the right device. In this exercise, you can select the NI320_TILT_1device 
+* To test, you can check the current values for angle_x, angle_y, and angle_z in the Zion web application and compare the values with the console or output. (change the position of the Tiltmeter so you can see different output)
 
 ### Exercise 4: Update the device's attribute data 
 
