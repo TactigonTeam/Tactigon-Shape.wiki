@@ -255,6 +255,8 @@ Use distance sensor and active server attribute to control Braccio's Z-axis heig
 
 When an object is close to the Ultrasonic Distance Level sensor and the sensor's server attribute is set to active: true, move the Z-axis to a lower position; otherwise, move it to a higher position.
 
+In this screenshot, you can see that there is an edit icon on the right side along with the attributes. You can simply edit the value.
+
 ![image](https://github.com/user-attachments/assets/90c62956-d1ab-4eb1-b558-d7322fbb1364)
 
 Hints:
