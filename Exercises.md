@@ -274,3 +274,4 @@ Hints:
 
 * Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
 * Select the right device. In this exercise, you can select the NI320_TILT_1 device
+* To test, you can rotate or change the position of the tiltmeter device. Once it changes, the Braccio device should move accordenly
