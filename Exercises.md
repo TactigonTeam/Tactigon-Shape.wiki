@@ -266,7 +266,7 @@ Hints:
 * Select the right device. In this exercise, you can select the NI310_UDL device
 * You can change the value of the active using the Zion web application.
 
-### Exercise 3 - Auto-Leveling Platform
+### Exercise 4 - Auto-Leveling Platform
 
 Use tiltmeter data and all three axes to keep a platform level
 
