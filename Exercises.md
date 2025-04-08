@@ -229,6 +229,7 @@ https://github.com/user-attachments/assets/f0bf208c-c242-42a4-a34b-d364c1262665
 Use the temperature sensor (NI300_TH) to trigger Braccio's gripper
 
 Challenge: If the temperature exceeds 30 celsius, open gripper; if below 30 celsius, close gripper
+( 30 celsius is an example; you can define your own threshold)
 
 Hints:
 
