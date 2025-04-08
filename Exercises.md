@@ -169,7 +169,6 @@ https://github.com/user-attachments/assets/30a2fa05-e13b-4da0-b2a1-2c1f7af5bce7
 
 Soluttion
 
-
 ![image](https://github.com/user-attachments/assets/65080fa4-f2b5-4d64-a948-b03494c4b236)
 
 
@@ -223,36 +222,54 @@ Once you send the alarm, you'll be able to view it through the Zion web app.
 
 https://github.com/user-attachments/assets/f0bf208c-c242-42a4-a34b-d364c1262665
 
+## Advance Exercises
 
-## Final Project
+### Exercise 1 - Temperature Alert System
 
-It's time to get your hands on some real tasks! Let's create a simple project that uses all the blocks we've discussed so far.
+Use the temperature sensor (NI300_TH) to trigger Braccio's gripper
 
-1. Create a new shape with a meaningful name and description.
-2. Check if there are any alarms from the Ultrasonic Distance Level sensor.
+Challenge: If the temperature exceeds 30 celsius, open gripper; if below 30 celsius, close gripper
 
-Let’s use the Ultrasonic Distance Level sensor to trigger an alarm. Set up a rule that if the distance is less than 100, an alarm will be triggered.
+Hints:
 
-3. Once an alarm is triggered, send a command to the Braccio to move an object from one place to another.
+* Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
+* Select the right device. In this exercise, you can select the NI300_TH device
+* This challenge showcases how robots can interact with their environment by using sensor data to make real-time decisions.
 
-You’ll need to send the last telemetry data, setting movement to true. After the Braccio has moved, set **movement** back to false.
-Also, be sure to update the x, y, and z attributes with the current values.
+### Exercise 2 - Tilt-Controlled Safety Stop
 
-4. Once an alarm is cleared (you can manually do this with the Zion web app - see the following image), send a command to the Braccio to move an object from one place (step 3) back to the position where the object was before.
+Use tiltmeter (angle_x) to implement emergency stop
 
-![image](https://github.com/user-attachments/assets/c56eae5c-17ce-4cee-98da-91699beca911)
+Challenge: If tilt angle_x is positive, then move Braccio to (100,100,50) safety position
 
+Hints:
 
-https://github.com/user-attachments/assets/70bcdca4-ee73-4eab-bd80-5039a33f4a1e
+* Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
+* Select the right device. In this exercise, you can select the NI320_TILT_1 device
+* This exercise is very useful because it adds a safety feature, letting the robot detect instability and react to prevent damage or accidents.
 
-**Advance:**
+### Exercise 3 - Proximity-Controlled Arm
 
-You have both our Tiltmeter and Ultrasonic Distance Level sensors.
+Use distance sensor and active server attribute to control Braccio's Z-axis height
 
-Now, you need to move the Braccio if one of the sensors triggers an alarm.
+When an object is close to the Ultrasonic Distance Level sensor and the sensor's server attribute is set to active: true, move the Z-axis to a lower position; otherwise, move it to a higher position.
 
-For example:
+![image](https://github.com/user-attachments/assets/90c62956-d1ab-4eb1-b558-d7322fbb1364)
 
-* If neither the Tiltmeter nor the Ultrasonic Distance Level sensor has an alarm, do not move the Braccio.
-* If either the Tiltmeter or the Ultrasonic Distance Level sensor triggers an alarm, move the Braccio.
-* If both the Tiltmeter and the Ultrasonic Distance Level sensors have alarms, do not move the Braccio.
+Hints:
+
+* Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
+* Use [get device attribute block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-attribute) from Zion Api category
+* Select the right device. In this exercise, you can select the NI310_UDL device
+* You can change the value of the active using the Zion web application.
+
+### Exercise 3 - Auto-Leveling Platform
+
+Use tiltmeter data and all three axes to keep a platform level
+
+Challenge: Continuously move Braccio with comapring angle_x, angle_y, and angle_z values of Tiltmeter. (You can map values from Tiltmeter to Braccio)
+
+Hints:
+
+* Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
+* Select the right device. In this exercise, you can select the NI320_TILT_1 device
