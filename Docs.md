@@ -246,3 +246,11 @@ So we say, please update "automatic" key as true
 
 https://github.com/user-attachments/assets/ab2b4b8d-e47a-48ce-9d28-f4505c337490
 
+### Update device alarm
+
+This block is like we say "Hey we have a serious problem with this device".
+
+This example shows you that we create an alarm for "test device" by updating the device alarm block.
+
+
+https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
