@@ -174,6 +174,8 @@ Hints:
 * Select the right device. In this exercise, you can select the NI320_TILT_1device 
 * To test, you can check the current values for angle_x, angle_y, and angle_z in the Zion web application and compare the values with the console or output. (change the position of the Tiltmeter so you can see different output)
 
+https://github.com/user-attachments/assets/12a0f951-3021-4abe-a4c2-8942fc66714a
+
 This is the link for [solution to exercise 3](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-3-get-devices-attribute-data)
 
 ### Exercise 4: Update the device's attribute data 
