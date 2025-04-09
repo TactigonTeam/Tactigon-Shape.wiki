@@ -4,7 +4,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 1: Get device's last telemetry data
 
-![image](https://github.com/user-attachments/assets/ed4c37bd-20dd-470b-a79a-9c87c5c6c2b3)
+![image](https://github.com/user-attachments/assets/94368bd9-377d-40f9-bbfa-e8328cd40b60)
 
 ### Exercise 2: Update device's last telemetry data
 
