@@ -4,13 +4,19 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 1: Get device's last telemetry data
 
+![image](https://github.com/user-attachments/assets/2728da22-6aea-447f-8921-e295ff1d4c63)
+
 ### Exercise 2: Update device's last telemetry data
 
 ![image](https://github.com/user-attachments/assets/cb6d8771-e9b2-477e-8c49-e05a60915b1f)
 
 ### Exercise 3: Get device's attribute data
 
+![image](https://github.com/user-attachments/assets/c6498bef-95b4-4f12-b438-967fd10a1d00)
+
 ### Exercise 4: Update the device's attribute data 
+
+
 
 ### Exercise 5: Check the alarm status of a device
 
