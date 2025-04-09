@@ -138,7 +138,7 @@ Hints:
 
 https://github.com/user-attachments/assets/42255a8a-24a1-4aeb-a6e5-75289d18a97c
 
-This is the link for [solution to exercise 1](This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-update-devices-last-telemetry-data)
+This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-update-devices-last-telemetry-data)
 
 ### Exercise 2: Update device's last telemetry data
 
