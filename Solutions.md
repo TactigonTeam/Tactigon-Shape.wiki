@@ -20,7 +20,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 5: Check the alarm status of a device
 
-![image](https://github.com/user-attachments/assets/8aeaf0e5-3e45-4101-bbcc-6b2a4453ccdb)
+![image](https://github.com/user-attachments/assets/68cd8b17-675e-41ee-b3e1-8c59086ef26a)
 
 ### Exercise 6: Update the alarm status of a device 
 
