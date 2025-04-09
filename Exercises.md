@@ -136,9 +136,9 @@ Hints:
 
 ![image](https://github.com/user-attachments/assets/98764469-7b5d-47f1-9921-ca718a04872b)
 
-
 https://github.com/user-attachments/assets/42255a8a-24a1-4aeb-a6e5-75289d18a97c
 
+This is the link for [solution to exercise 1](This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-update-devices-last-telemetry-data)
 
 ### Exercise 2: Update device's last telemetry data
 
@@ -174,13 +174,7 @@ Hints:
 * Select the right device. In this exercise, you can select the NI320_TILT_1device 
 * To test, you can check the current values for angle_x, angle_y, and angle_z in the Zion web application and compare the values with the console or output. (change the position of the Tiltmeter so you can see different output)
 
-
-https://github.com/user-attachments/assets/30a2fa05-e13b-4da0-b2a1-2c1f7af5bce7
-
-Soluttion
-
-![image](https://github.com/user-attachments/assets/65080fa4-f2b5-4d64-a948-b03494c4b236)
-
+This is the link for [solution to exercise 3](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-3-get-devices-attribute-data)
 
 ### Exercise 4: Update the device's attribute data 
 
@@ -194,7 +188,6 @@ As we mentioned in Exercise 1, when you move the Braccio device, you can send al
 
 ![image](https://github.com/user-attachments/assets/687e1df5-eeb9-4132-8154-b5c61a4e98aa)
 
-
 As you can see, there's a Move block that controls the Braccio's movement. You pass some numbers or values to the Braccio to define its motion, right?
 
 While the Braccio is moving, you can also send data to Zion — for example:
@@ -202,9 +195,9 @@ value_x = 50, value_y = 50, value_z = 20.
 
 This is a great exercise to both control the Braccio and update attribute data with new values.
 
-
 https://github.com/user-attachments/assets/db0b5c0f-9392-4c6f-9169-5c0e539e4e9f
 
+This is the link for [solution to exercise 4](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-4-update-the-devices-attribute-data)
 
 ### Exercise 5: Check the alarm status of a device 
 
@@ -220,6 +213,7 @@ Hints:
 
 https://github.com/user-attachments/assets/c59e19b9-fd74-4fc1-aad2-4df1768bed7b
 
+This is the link for [solution to exercise 5](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-5-check-the-alarm-status-of-a-device)
 
 ### Exercise 6: Update the alarm status of a device 
 
@@ -231,6 +225,8 @@ Once you send the alarm, you'll be able to view it through the Zion web app.
 
 
 https://github.com/user-attachments/assets/f0bf208c-c242-42a4-a34b-d364c1262665
+
+This is the link for [solution to exercise 6](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-6-update-the-alarm-status-of-a-device)
 
 ## Advance Exercises
 
