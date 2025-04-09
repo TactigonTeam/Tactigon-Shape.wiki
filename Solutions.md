@@ -8,7 +8,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 2: Update device's last telemetry data
 
-![image](https://github.com/user-attachments/assets/cb6d8771-e9b2-477e-8c49-e05a60915b1f)
+![image](https://github.com/user-attachments/assets/ef913141-eafe-4247-b430-aa1c0b508ed5)
 
 ### Exercise 3: Get device's attribute data
 
