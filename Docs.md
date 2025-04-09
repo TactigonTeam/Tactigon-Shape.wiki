@@ -163,11 +163,15 @@ The Braccio is a programmable robotic arm. It can be assembled in various config
 ### Open/Close Gripper
 You can send a command to open or close the gripper using this block. With it, you can pick up an object and drop it wherever you want.
 
-TODO: Video
+The gripper is the part of the Braccio arm that acts like a hand, allowing it to pick up, hold, or release objects. It typically consists of two "fingers" that open and close to grasp items securely.
+
+https://github.com/user-attachments/assets/59088a8c-cb70-4910-a191-52c1c5d1f0c4
 
 ### Rotate Wrist Vertically/Horizontally
 
-TODO: video
+The wrist is the joint that connects the gripper to the rest of the Braccio arm, enabling flexible movement like rotation or tilting. It allows the gripper to adjust its orientation for precise positioning of objects.
+
+https://github.com/user-attachments/assets/1d4e067f-a614-4724-b384-399c707c12e9
 
 ### Move to a position
 
@@ -175,7 +179,8 @@ Now, let's move the Braccio device! You can use the Move block within the Bracci
 
 For example, to move from one position to another, you can try this:
 
-TODO: video
+https://github.com/user-attachments/assets/9037a45c-81af-43be-9ddd-1c47ee0deed6
+
 
 Check it out!
 
