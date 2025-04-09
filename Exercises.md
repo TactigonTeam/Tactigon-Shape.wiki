@@ -97,6 +97,20 @@ Hints:
 
 * Use an empty list (unique_list).
 * For each item, check if it’s already in unique_list before adding.
+## Braccio
+
+### Exercise 1: Pick-and-Place
+
+Create a shape to control the braccio to pick an object from a known position and place it in another location.
+
+Please use a small lightweight object (e.g., a block or toy) placed at a fixed position.
+
+### Exercise 2: Avoiding Virtual Barriers
+
+Move the arm through a predefined path while "avoiding" imaginary obstacles.
+
+Hints:
+Try placing obstacles near the Braccio device, then use the Move block to navigate the arm without collisions. This is a great way to test precision and control!
 
 ## Zion
 
