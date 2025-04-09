@@ -24,4 +24,4 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 6: Update the alarm status of a device 
 
-![image](https://github.com/user-attachments/assets/8a08f7e6-54c9-4252-8b1f-5e4cf2103e22)
+![image](https://github.com/user-attachments/assets/52aa3e09-97ef-4b6b-b908-e8ff2c40fb15)
