@@ -164,7 +164,7 @@ It's time to retrieve some attribute data from a specific device. Let's use Tilt
 
 As you can see, we have attributes like angle_x, angle_y, and angle_z. Your goal is to fetch these attributes and print them to the console.
 
-![image](https://github.com/user-attachments/assets/797fdda1-a55d-4488-9b01-9c6e3d033fac)
+![image](https://github.com/user-attachments/assets/808ffaad-b565-4959-8b6f-869e618b2974)
 
 **In this example, your output should be x = -0.68, y = -89.14 and z = 0.51**
  
