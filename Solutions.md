@@ -16,7 +16,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 4: Update the device's attribute data 
 
-![image](https://github.com/user-attachments/assets/52c9d88b-114b-477f-b027-d2e7b6fc91e3)
+![image](https://github.com/user-attachments/assets/b5ecc3f3-5ae0-408d-b753-b203410d9ef5)
 
 ### Exercise 5: Check the alarm status of a device
 
