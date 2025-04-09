@@ -166,9 +166,7 @@ As you can see, we have attributes like angle_x, angle_y, and angle_z. Your goal
 
 ![image](https://github.com/user-attachments/assets/808ffaad-b565-4959-8b6f-869e618b2974)
 
-**In this example, your output should be x = -0.68, y = -89.14 and z = 0.51**
- 
-![image](https://github.com/user-attachments/assets/8e7e1677-6607-41a0-af3e-1691a8e14e6c)
+**In this example, your output should be x = 20, y = 8 and z = 1.12**
 
 Hints:
 
