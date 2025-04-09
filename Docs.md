@@ -163,6 +163,8 @@ The Braccio is a programmable robotic arm. It can be assembled in various config
 ### Open/Close Gripper
 You can send a command to open or close the gripper using this block. With it, you can pick up an object and drop it wherever you want.
 
+TODO: Video
+
 ### Rotate Wrist Vertically/Horizontally
 
 TODO: video
