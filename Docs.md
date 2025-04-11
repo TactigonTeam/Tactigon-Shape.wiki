@@ -152,6 +152,17 @@ Using this block, you can retrieve the value of a given key in a dictionary. To 
 
 https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
 
+# Tactigon Skin
+
+Tactigon Skin is a Bluetooth Low Energy wearable device capable of capturing:
+- Angles
+- Accelerations
+- Gyro
+- Audio
+- Touch interactions such as Tap, Tap and Hold and many more
+
+Every device is paired with a Docking Station that provides wireless charging feature via a USB C cable.
+
 # Braccio
 
 ## What is Braccio?
