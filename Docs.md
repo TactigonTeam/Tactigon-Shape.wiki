@@ -163,6 +163,8 @@ Tactigon Skin is a Bluetooth Low Energy wearable device capable of capturing:
 
 Every device is paired with a Docking Station that provides wireless charging feature via a USB C cable.
 
+With the Tactigon Skin connected to Tactigon Shape, **You can bring your ideas to life using simple drag-and-drop coding**. You can create gesture-controlled games, build a smart light you can turn on with a hand gesure or a single tap, or even control a robot just with your hand! It’s a fun and hands-on way to learn how sensors, motion, and programming work together — no advanced coding needed. Whether you’re into tech, design, or just love building cool stuff, this tool lets you explore creativity while learning real STEM skills.
+
 # Braccio
 
 ## What is Braccio?
