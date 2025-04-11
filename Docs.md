@@ -172,6 +172,17 @@ This block allows you to use various gestures with the Tactigon Skin device. Sim
 
 https://github.com/user-attachments/assets/4c1f10f9-989f-4d70-810b-5f341e841c14
 
+### Touch
+
+This block allows you to use touch gesture. Simply drag the touch block and select the touch you want to perform. When you perform the selected touch, it returns 'true', so you can use it with an 'If' block.
+
+
+https://github.com/user-attachments/assets/fdadcd89-ee35-47d9-ad66-8518ebaae704
+
+### Angle
+
+This block gives you the angle value when using the Tactigon Skin device. It returns a number, which you can use for calculations or comparisons.
+
 
 
 # Braccio
