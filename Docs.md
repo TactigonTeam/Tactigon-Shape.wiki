@@ -165,6 +165,15 @@ Every device is paired with a Docking Station that provides wireless charging fe
 
 With the Tactigon Skin connected to Tactigon Shape, **You can bring your ideas to life using simple drag-and-drop coding**. You can create gesture-controlled games, build a smart light you can turn on with a hand gesure or a single tap, or even control a robot just with your hand! It’s a fun and hands-on way to learn how sensors, motion, and programming work together — no advanced coding needed. Whether you’re into tech, design, or just love building cool stuff, this tool lets you explore creativity while learning real STEM skills.
 
+### Gesture
+
+This block allows you to use various gestures with the Tactigon Skin device. Simply drag the gesture block and select the gesture you want to perform. When you perform the selected gesture, it returns 'true', so you can use it with an 'If' block.
+
+
+https://github.com/user-attachments/assets/4c1f10f9-989f-4d70-810b-5f341e841c14
+
+
+
 # Braccio
 
 ## What is Braccio?
