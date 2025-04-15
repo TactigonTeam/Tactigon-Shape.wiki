@@ -97,6 +97,11 @@ Hints:
 
 * Use an empty list (unique_list).
 * For each item, check if it’s already in unique_list before adding.
+
+# Tactigon Skin
+
+Create a shape that simulates rolling a pair of dice. Each time the program runs, it should randomly generate two numbers between 1 and 6 (inclusive), representing the result of each die. The shape should then display the results and ask if the user would like to roll again.
+
 ## Braccio
 
 ### Exercise 1: Pick-and-Place
