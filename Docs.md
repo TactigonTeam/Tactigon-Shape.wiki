@@ -184,6 +184,12 @@ https://github.com/user-attachments/assets/fdadcd89-ee35-47d9-ad66-8518ebaae704
 This block gives you the angle value when using the Tactigon Skin device. It returns a number, which you can use for calculations or comparisons.
 
 
+https://github.com/user-attachments/assets/854b2fed-fba6-4843-ae40-408a967a980d
+
+### Gyro
+This block gives you the gyro value when using the Tactigon Skin device. It returns a number, which you can use for calculations or comparisons.
+
+https://github.com/user-attachments/assets/c93462ec-5010-4bb6-af02-1310d175ea49
 
 # Braccio
 
