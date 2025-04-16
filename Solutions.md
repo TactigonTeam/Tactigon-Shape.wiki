@@ -4,8 +4,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 1: Dice Rolling Game
 
-![image](https://github.com/user-attachments/assets/e91038a4-fe5d-435c-9881-53eda9a80c4e)
-
+![image](https://github.com/user-attachments/assets/f683e2f7-09c4-4d3d-9122-6161fe0f6be5)
 
 ## Zion
 
