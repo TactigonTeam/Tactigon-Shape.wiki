@@ -1,5 +1,12 @@
 In this section, you'll find all the solutions for the exercises available on the practice page. Try them out to test your skills!
 
+## Tactigon Skin
+
+### Exercise 1: Dice Rolling Game
+
+![image](https://github.com/user-attachments/assets/e91038a4-fe5d-435c-9881-53eda9a80c4e)
+
+
 ## Zion
 
 ### Exercise 1: Get device's last telemetry data
