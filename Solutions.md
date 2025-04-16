@@ -8,8 +8,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 2: Rock, Paper, Scissors Game
 
-![image](https://github.com/user-attachments/assets/437eaa0d-a66a-4180-b45a-d1a438bcd4a0)
-
+![image](https://github.com/user-attachments/assets/9cfa2ca2-f9b1-4cd6-a186-33f210a7120b)
 
 ## Zion
 
