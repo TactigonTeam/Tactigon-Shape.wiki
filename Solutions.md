@@ -4,7 +4,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 1: Dice Rolling Game
 
-![image](https://github.com/user-attachments/assets/f683e2f7-09c4-4d3d-9122-6161fe0f6be5)
+![image](https://github.com/user-attachments/assets/d2521f12-bb16-42fd-babc-1442eff61b29)
 
 ### Exercise 2: Rock, Paper, Scissors Game
 
