@@ -115,9 +115,11 @@ The game will prompt the player to choose rock, paper, or scissors by using gest
 
 The Tactigon Shape will randomly select its choice. The game will then display both choices using emojis and determine the winner based on the rules.
 
-- Rock - up
-- Paper - swipe right
-- Scissor - push
+- Rock - push
+- Paper - up
+- Scissor - swipe right
+
+![image](https://github.com/user-attachments/assets/59987553-4371-4b6b-a1ee-9a2037b20658)
 
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-rock-paper-scissors-game)
 
