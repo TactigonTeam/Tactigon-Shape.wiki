@@ -104,7 +104,20 @@ Hints:
 
 Create a shape that simulates rolling a pair of dice. Each time the program runs, it should randomly generate two numbers between 1 and 6 (inclusive), representing the result of each die. The shape should then display the results and ask if the user would like to roll again.
 
-This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#tactigon-skin)
+This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-dice-rolling-game)
+
+### Exercise 2: Rock, Paper, Scissors Game
+
+Create a shape to simulate a game of Rock, Paper, Scissors.
+The game will prompt the player to choose rock, paper, or scissors by using gestures. 
+
+The Tactigon Shape will randomly select its choice. The game will then display both choices using emojis and determine the winner based on the rules.
+
+Rock - up
+Paper - swipe right
+Scissor - push
+
+This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-dice-rolling-game)
 
 ## Braccio
 
