@@ -6,6 +6,8 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ![image](https://github.com/user-attachments/assets/f683e2f7-09c4-4d3d-9122-6161fe0f6be5)
 
+### Exercise 2: Rock, Paper, Scissors Game
+
 ## Zion
 
 ### Exercise 1: Get device's last telemetry data
