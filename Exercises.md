@@ -117,7 +117,7 @@ Rock - up
 Paper - swipe right
 Scissor - push
 
-This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-dice-rolling-game)
+This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-rock-paper-scissors-game)
 
 ## Braccio
 
