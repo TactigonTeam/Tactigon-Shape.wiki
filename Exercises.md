@@ -119,7 +119,7 @@ The Tactigon Shape will randomly select its choice. The game will then display b
 - Paper - up
 - Scissor - swipe right
 
-![image](https://github.com/user-attachments/assets/59987553-4371-4b6b-a1ee-9a2037b20658)
+![image](https://github.com/user-attachments/assets/c7624112-2a12-4b05-9933-681b2eda1077)
 
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-rock-paper-scissors-game)
 
