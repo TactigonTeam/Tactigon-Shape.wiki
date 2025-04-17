@@ -106,6 +106,10 @@ Create a shape that simulates rolling a pair of dice. Each time the program runs
 
 ![image](https://github.com/user-attachments/assets/9e958eb5-49f9-4acd-9b87-4634233e2549)
 
+
+https://github.com/user-attachments/assets/a581a27f-e2a5-4932-a2af-dab58505dc10
+
+
 This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-dice-rolling-game)
 
 ### Exercise 2: Rock, Paper, Scissors Game
@@ -121,6 +125,9 @@ The Tactigon Shape will randomly select its choice. The game will then display b
 
 ![image](https://github.com/user-attachments/assets/c7624112-2a12-4b05-9933-681b2eda1077)
 
+https://github.com/user-attachments/assets/233860e3-4b56-469d-b9ab-14c86bee6160
+
+
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-rock-paper-scissors-game)
 
 ## Braccio
@@ -130,6 +137,8 @@ This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Ta
 Create a shape to control the braccio to pick an object from a known position and place it in another location.
 
 Please use a small lightweight object (e.g., a block or toy) placed at a fixed position.
+
+https://github.com/user-attachments/assets/7853b4ae-a6f3-4de4-8f6e-1e874ca41bc5
 
 This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-pick-and-place)
 
