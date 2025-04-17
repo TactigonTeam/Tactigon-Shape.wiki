@@ -131,7 +131,7 @@ Create a shape to control the braccio to pick an object from a known position an
 
 Please use a small lightweight object (e.g., a block or toy) placed at a fixed position.
 
-This is the link for [solution to exercise 5](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-pick-and-place)
+This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-pick-and-place)
 
 ### Exercise 2: Avoiding Virtual Barriers
 
