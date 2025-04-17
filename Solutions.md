@@ -10,6 +10,12 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ![image](https://github.com/user-attachments/assets/23593a47-7b90-4660-b3a3-185794211409)
 
+## Braccio
+
+### Exercise 1: Pick-and-Place
+
+![image](https://github.com/user-attachments/assets/f507838f-285e-4d5f-9960-b87875bd9433)
+
 ## Zion
 
 ### Exercise 1: Get device's last telemetry data
