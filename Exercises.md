@@ -102,7 +102,7 @@ Hints:
 
 ### Exercise 1: Dice Rolling Game
 
-Create a shape that simulates rolling a pair of dice. Each time the program runs, it should randomly generate two numbers between 1 and 6 (inclusive), representing the result of each die. The shape should then display the results and ask if the user would like to roll again.
+Create a shape that simulates rolling a pair of dice. Each time the program runs, it should randomly generate a numbers between 1 and 6 (inclusive), representing the result of each die. The shape should then display the results and ask if the user would like to roll again.
 
 ![image](https://github.com/user-attachments/assets/9e958eb5-49f9-4acd-9b87-4634233e2549)
 
