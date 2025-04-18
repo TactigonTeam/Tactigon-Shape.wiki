@@ -160,6 +160,7 @@ Tactigon Skin is a Bluetooth Low Energy wearable device capable of capturing:
 - Gyro
 - Audio
 - Touch interactions such as Tap, Tap and Hold and many more
+- Gesture such as up, down, swipe, and many more
 
 Every device is paired with a Docking Station that provides wireless charging feature via a USB C cable.
 
@@ -167,14 +168,59 @@ With the Tactigon Skin connected to Tactigon Shape, **You can bring your ideas t
 
 ### Gesture
 
-This block allows you to use various gestures with the Tactigon Skin device. Simply drag the gesture block and select the gesture you want to perform. When you perform the selected gesture, it returns 'true', so you can use it with an 'If' block.
+Here we are going to show you how you need to use gestures with the Tactigon Skin device.
 
+**Circle**
+
+<img src="https://github.com/user-attachments/assets/db4ccd0d-1f72-46ae-badd-6f6933a2003a" alt="circle" width="400"/>
+
+**Down**
+
+<img src="https://github.com/user-attachments/assets/8c0ae359-58e4-4d3f-8072-18665bcc666b" alt="down" width="400"/>
+
+**Up**
+
+<img src="https://github.com/user-attachments/assets/e3c540eb-bed7-4a0a-a8ee-3ecea3ba1d10" alt="up" width="400"/>
+
+**Swipe Left**
+
+<img src="https://github.com/user-attachments/assets/bbd3491d-1119-4c81-b144-c7cf71309fdc" alt="swipe left" width="400"/>
+
+**Swipe Right**
+
+<img src="https://github.com/user-attachments/assets/10f373d4-134f-47d5-a8dd-352a9d0cfdea" alt="swipe right" width="400"/>
+
+**Push**
+
+<img src="https://github.com/user-attachments/assets/875c3a59-152f-485f-97aa-8b9e8b336f28" alt="push" width="400"/>
+
+**Pull**
+
+<img src="https://github.com/user-attachments/assets/d2d5d61d-cc22-45e9-8f2c-e7afd1b2e783" alt="pull" width="400"/>
+
+**Swipe**
+
+<img src="https://github.com/user-attachments/assets/f007e5f8-b6fe-42f4-a599-1623ed13478d" alt="swipe" width="400"/>
+
+This block allows you to use various gestures with the Tactigon Skin device. Simply drag the gesture block and select the gesture you want to perform. When you perform the selected gesture, it returns 'true', so you can use it with an 'If' block.
 
 https://github.com/user-attachments/assets/4c1f10f9-989f-4d70-810b-5f341e841c14
 
 ### Touch
 
+Here you can see some of our touch gestures and how you can use them.
+
+**Single Tap**
+
+<img src="https://github.com/user-attachments/assets/7ff3ab86-63c8-4583-8cfe-e0487932daff" alt="single tap" width="400"/>
+
+**Tap and Hold**
+
+<img src="https://github.com/user-attachments/assets/eda62e12-2f5c-4ceb-b923-bf14f769e2cd" alt="tap and hold" width="400"/>
+
 This block allows you to use touch gesture. Simply drag the touch block and select the touch you want to perform. When you perform the selected touch, it returns 'true', so you can use it with an 'If' block.
+
+
 
 
 https://github.com/user-attachments/assets/fdadcd89-ee35-47d9-ad66-8518ebaae704
