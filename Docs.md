@@ -214,6 +214,27 @@ https://github.com/user-attachments/assets/1d4e067f-a614-4724-b384-399c707c12e9
 
 ### Move to a position
 
+The Braccio robot arm uses a 3D coordinate system to move:
+
+- **X-axis (left ↔ right):**  
+  - Negative = left, Positive = right  
+  - Example: X = -200 → left, X = 200 → right  
+
+- **Y-axis (back ↔ forward):**  
+  - Lower = backward, Higher = forward  
+  - Example: Y = 50 → backward, Y = 250 → forward  
+
+- **Z-axis (down ↔ up):**  
+  - Lower = down, Higher = up  
+  - Example: Z = -50 → down, Z = 150 → up  
+
+Using move block, you tell the arm where to go in 3D space. The graph shows which positions the arm can actually reach—if a point is outside the range, the arm can't go there.
+
+Here is a graph that you can easily find the values that you can pass.
+
+![Valid Position Analysis for Braccio Arm](https://github.com/user-attachments/assets/f9101f22-7062-4442-9875-a16c978bd26b)
+
+
 Now, let's move the Braccio device! You can use the Move block within the Braccio category, which takes three values: X, Y, Z.
 
 For example, to move from one position to another, you can try this:
