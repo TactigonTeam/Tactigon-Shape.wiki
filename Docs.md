@@ -248,7 +248,9 @@ This function records audio from the Tactigon Skin device. You can speak, for ex
 
 ### Play file audio
 
-This is a block that plays an audio file. It takes the filename of the audio file as a parameter and plays it through the computer.
+This is a block that plays an audio file. It takes the filename of the audio file as a parameter and plays it through the computer. Make sure to record an audio or provide a valid audio file.
+
+https://github.com/user-attachments/assets/b7f43829-8d0d-44f9-86c0-b09fa39e1b31
 
 # Braccio
 
