@@ -220,9 +220,6 @@ Here you can see some of our touch gestures and how you can use them.
 
 This block allows you to use touch gesture. Simply drag the touch block and select the touch you want to perform. When you perform the selected touch, it returns 'true', so you can use it with an 'If' block.
 
-
-
-
 https://github.com/user-attachments/assets/fdadcd89-ee35-47d9-ad66-8518ebaae704
 
 ### Angle
@@ -236,6 +233,22 @@ https://github.com/user-attachments/assets/854b2fed-fba6-4843-ae40-408a967a980d
 This block gives you the gyro value when using the Tactigon Skin device. It returns a number, which you can use for calculations or comparisons.
 
 https://github.com/user-attachments/assets/c93462ec-5010-4bb6-af02-1310d175ea49
+
+## Voice
+
+The Tactigon Skin device is no longer limited to gestures and other features — we’ve now added speech recognition and more. Here is the detailed guide to the voice features.
+
+### Voice Command
+
+This block is used to analyze speech input from a Tactigon Skin device. You can run your shapes simply by speaking to the device. When using this block, please check the console for further instructions
+
+### Record
+
+This function records audio from the Tactigon Skin device. You can speak, for example, and provide a file path to save the recorded audio.
+
+### Play file audio
+
+This is a block that plays an audio file. It takes the filename of the audio file as a parameter and plays it through the computer.
 
 # Braccio
 
