@@ -13,9 +13,12 @@ In this section, you'll find all the solutions for the exercises available on th
 ## Braccio
 
 ### Exercise 1: Pick-and-Place
-![chrome_SupEI3IBnS](https://github.com/user-attachments/assets/e498f4dd-3f6b-4046-9590-6f7523334010)
+
 
 ![image](https://github.com/user-attachments/assets/f507838f-285e-4d5f-9960-b87875bd9433)
+
+### Exercise 2: Avoiding Virtual Barriers
+![chrome_SupEI3IBnS](https://github.com/user-attachments/assets/e498f4dd-3f6b-4046-9590-6f7523334010)
 
 ## Zion
 
