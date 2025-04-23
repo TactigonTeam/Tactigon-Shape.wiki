@@ -146,6 +146,10 @@ This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Ta
 
 Move the arm through a predefined path while "avoiding" imaginary obstacles.
 
+https://github.com/user-attachments/assets/d324c4bc-504c-4c95-9cb3-1582baf7c272
+
+This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-pick-and-place)
+
 Hints:
 Try placing obstacles near the Braccio device, then use the Move block to navigate the arm without collisions. This is a great way to test precision and control!
 
