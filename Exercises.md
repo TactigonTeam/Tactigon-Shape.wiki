@@ -152,7 +152,7 @@ Hints:
 Try placing obstacles near the Braccio device, then use the Move block to navigate the arm without collisions. This is a great way to test precision and control!
 
 
-This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-pick-and-place)
+This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions/_edit#exercise-2-avoiding-virtual-barriers)
 
 ## Zion
 
