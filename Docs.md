@@ -182,11 +182,11 @@ Here we are going to show you how you need to use gestures with the Tactigon Ski
 
 <img src="https://github.com/user-attachments/assets/e3c540eb-bed7-4a0a-a8ee-3ecea3ba1d10" alt="up" width="400"/>
 
-**Swipe Left**
+**Swipe Right**
 
 <img src="https://github.com/user-attachments/assets/bbd3491d-1119-4c81-b144-c7cf71309fdc" alt="swipe left" width="400"/>
 
-**Swipe Right**
+**Swipe Left**
 
 <img src="https://github.com/user-attachments/assets/10f373d4-134f-47d5-a8dd-352a9d0cfdea" alt="swipe right" width="400"/>
 
