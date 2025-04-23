@@ -242,6 +242,8 @@ The Tactigon Skin device is no longer limited to gestures and other features —
 
 This block is used to analyze speech input from a Tactigon Skin device. You can run your shapes simply by speaking to the device. When using this block, please check the console for further instructions
 
+https://github.com/user-attachments/assets/9eacfa8d-b867-4d58-bd6e-cb0b3c9cc80b
+
 ### Record
 
 This function records audio from the Tactigon Skin device. You can speak, for example, and provide a file path to save the recorded audio.
