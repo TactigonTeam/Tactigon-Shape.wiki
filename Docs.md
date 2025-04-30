@@ -260,7 +260,6 @@ https://github.com/user-attachments/assets/b7f43829-8d0d-44f9-86c0-b09fa39e1b31
 
 The Braccio is a programmable robotic arm. It can be assembled in various configurations to perform tasks like moving objects, and you can control the Braccio using the Tactigon Shape app. We have already created blocks to make it fun to use. 
 
-![braccio6degree](https://github.com/user-attachments/assets/b219941c-947e-4c40-a6a0-e57b6eb792a5)
 
 ### Open/Close Gripper
 You can send a command to open or close the gripper using this block. With it, you can pick up an object and drop it wherever you want.
@@ -294,6 +293,8 @@ The Braccio robot arm uses a 3D coordinate system to move:
 Using move block, you tell the arm where to go in 3D space. The graph shows which positions the arm can actually reach—if a point is outside the range, the arm can't go there.
 
 Here is a graph that you can easily find the values that you can pass.
+
+<img src="https://github.com/user-attachments/assets/4dee4ef3-42de-4510-86d0-38d42af2bf94" alt="tap and hold" width="800"/>
 
 ![Valid Position Analysis for Braccio Arm](https://github.com/user-attachments/assets/f9101f22-7062-4442-9875-a16c978bd26b)
 
