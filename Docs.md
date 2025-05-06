@@ -246,7 +246,9 @@ https://github.com/user-attachments/assets/9eacfa8d-b867-4d58-bd6e-cb0b3c9cc80b
 
 ### Record
 
-This function records audio from the Tactigon Skin device while you are speaking and provides a file name to save the recorded audio.
+This function records audio from the Tactigon Skin device while you are speaking and you can provide a file name to save the recorded audio.
+
+https://github.com/user-attachments/assets/2b839ed6-69ee-44d1-bdb3-2a0895acc818
 
 ### Play file audio
 
