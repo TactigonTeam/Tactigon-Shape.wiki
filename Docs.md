@@ -234,7 +234,7 @@ This block gives you the gyro value when using the Tactigon Skin device. It retu
 
 https://github.com/user-attachments/assets/c93462ec-5010-4bb6-af02-1310d175ea49
 
-## Voice
+### Voice
 
 The Tactigon Skin device is no longer limited to gestures and other features — we’ve now added speech recognition and more. Here is the detailed guide to the voice features.
 
@@ -246,7 +246,7 @@ https://github.com/user-attachments/assets/9eacfa8d-b867-4d58-bd6e-cb0b3c9cc80b
 
 ### Record
 
-This function records audio from the Tactigon Skin device. You can speak, for example, and provide a file path to save the recorded audio.
+This function records audio from the Tactigon Skin device while you are speaking and provides a file name to save the recorded audio.
 
 ### Play file audio
 
