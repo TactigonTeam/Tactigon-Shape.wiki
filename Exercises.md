@@ -154,6 +154,12 @@ Try placing obstacles near the Braccio device, then use the Move block to naviga
 
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-avoiding-virtual-barriers)
 
+## Iron-Boy
+
+### Exercise 1: First Steps
+
+Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a different gesture, he will take a step in a different direction.
+
 ## Zion
 
 Prerequisites
