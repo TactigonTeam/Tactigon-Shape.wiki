@@ -423,7 +423,9 @@ Iron-Boy is a little robot that comes with built-in movements. Through Shapes we
 
 Here's how to connect the Iron-Boy device with Tactigon Shape.
 
-Check that Iron-Boy is powered and the switch on his back is on.
+Check that Iron-Boy is powered and the press the switch on his back.
+
+He will try to stand up on his own.
 
 Next, open the Tactigon Shape app and click on the Iron-Boy icon in the top-right corner.
 
@@ -431,7 +433,7 @@ Next, open the Tactigon Shape app and click on the Iron-Boy icon in the top-righ
 You will see that our app is searching for the device. Once it is found, you can assign a name and save it.
 
 
-![image](https://github.com/user-attachments/assets/d57fdda7-4ef7-4142-8bdf-e1db6ae5db99)
+![image](https://github.com/user-attachments/assets/fa4dc71f-5f8d-411e-a4b6-d4f3c2d209f8)
 
 
 Now, click 'Start Iron-Boy' to connect to the device. you will see a blue LED on the Iron-Boy board turn on.
