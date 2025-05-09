@@ -9,6 +9,7 @@ Welcome to the Tactigon Shape Wiki.
   - [3.2 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#tactigon-skin)
   - [3.3 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#Braccio)
   - [3.4 Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
+  - [3.5 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#iron-boy)
 - [4. Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
   - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)
