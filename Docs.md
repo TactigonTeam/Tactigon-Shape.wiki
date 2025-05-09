@@ -1,7 +1,4 @@
 This section provides a comprehensive explanation of each block’s function and purpose, detailing not only what they do but also how they operate within the tactigon shape. We will explore their underlying mechanics, interactions, and overall role in the tactigon shape.
-# test
-ssadsa
-
 
 # VARIABLES
 
@@ -413,3 +410,39 @@ This example shows you that we create an alarm for "test device" by updating the
 
 
 https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
+
+# Iron-Boy
+## What is Iron-Boy
+Iron-Boy is a little robot that comes with built-in movements. Through Shapes we can make him wave, dance and much more. it uses 16 servomotors as its muscles for arm and legs.
+
+![image](https://github.com/user-attachments/assets/54c9462d-f6c0-4e09-a711-a5e4d04cc1fb)
+
+
+
+## How to connect Iron-Boy
+
+Here's how to connect the Iron-Boy device with Tactigon Shape.
+
+Check that Iron-Boy is powered and the switch on his back is on.
+
+Next, open the Tactigon Shape app and click on the Iron-Boy icon in the top-right corner.
+
+
+You will see that our app is searching for the device. Once it is found, you can assign a name and save it.
+
+
+![image](https://github.com/user-attachments/assets/d57fdda7-4ef7-4142-8bdf-e1db6ae5db99)
+
+
+Now, click 'Start Iron-Boy' to connect to the device. you will see a blue LED on the Iron-Boy board turn on.
+
+The Iron-Boy is ready to go.
+
+## Iron-Boy commands
+
+![image](https://github.com/user-attachments/assets/fb66ee3f-a1c2-44d9-8e29-bc1aa7e49d37)
+
+Inside the dropdown list we can access all the Iron-Boy movements or even mix them with the Tactigon TSKIN Function.
+
+
+ 
