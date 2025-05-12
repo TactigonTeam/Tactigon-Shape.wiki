@@ -331,6 +331,46 @@ Now, click 'Start Braccio' to connect to the device.
 Perfect! Now the Braccio is connected, and you can move it or send any commands to the Braccio device.
 
 
+# Iron-Boy
+## What is Iron-Boy
+
+Iron-Boy is a little robot that comes with built-in movements. Through Shapes we can make him wave, dance and much more. it uses 16 servomotors as its muscles for arm and legs.
+
+![image](https://github.com/user-attachments/assets/54c9462d-f6c0-4e09-a711-a5e4d04cc1fb)
+
+
+
+## How to connect Iron-Boy
+
+Here's how to connect the Iron-Boy device with Tactigon Shape.
+
+Check that Iron-Boy is powered and the press the switch on his back.
+
+He will try to stand up on his own.
+
+Next, open the Tactigon Shape app and click on the Iron-Boy icon in the top-right corner.
+
+
+You will see that our app is searching for the device. Once it is found, you can assign a name and save it.
+
+
+![image](https://github.com/user-attachments/assets/fa4dc71f-5f8d-411e-a4b6-d4f3c2d209f8)
+
+
+Now, click 'Start Iron-Boy' to connect to the device. you will see a blue LED on the Iron-Boy board turn on.
+
+The Iron-Boy is ready to go.
+
+## Iron-Boy commands
+
+![image](https://github.com/user-attachments/assets/fb66ee3f-a1c2-44d9-8e29-bc1aa7e49d37)
+
+Inside the dropdown list we can access all the Iron-Boy movements or even mix them up with the Tactigon TSKIN Function.
+
+
+ 
+
+
 # ZION
 Zion is a platform designed to help businesses manage and visualize data from their connected devices or systems. It allows you to gather data from sensors, machines, or any smart devices and then display it in a clear, user-friendly way. With Zion, you can track real-time information, analyze trends, and make informed decisions based on the data you collect.
 
@@ -410,41 +450,3 @@ This example shows you that we create an alarm for "test device" by updating the
 
 
 https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
-
-# Iron-Boy
-## What is Iron-Boy
-Iron-Boy is a little robot that comes with built-in movements. Through Shapes we can make him wave, dance and much more. it uses 16 servomotors as its muscles for arm and legs.
-
-![image](https://github.com/user-attachments/assets/54c9462d-f6c0-4e09-a711-a5e4d04cc1fb)
-
-
-
-## How to connect Iron-Boy
-
-Here's how to connect the Iron-Boy device with Tactigon Shape.
-
-Check that Iron-Boy is powered and the press the switch on his back.
-
-He will try to stand up on his own.
-
-Next, open the Tactigon Shape app and click on the Iron-Boy icon in the top-right corner.
-
-
-You will see that our app is searching for the device. Once it is found, you can assign a name and save it.
-
-
-![image](https://github.com/user-attachments/assets/fa4dc71f-5f8d-411e-a4b6-d4f3c2d209f8)
-
-
-Now, click 'Start Iron-Boy' to connect to the device. you will see a blue LED on the Iron-Boy board turn on.
-
-The Iron-Boy is ready to go.
-
-## Iron-Boy commands
-
-![image](https://github.com/user-attachments/assets/fb66ee3f-a1c2-44d9-8e29-bc1aa7e49d37)
-
-Inside the dropdown list we can access all the Iron-Boy movements or even mix them with the Tactigon TSKIN Function.
-
-
- 
