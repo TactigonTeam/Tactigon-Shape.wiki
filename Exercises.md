@@ -156,9 +156,14 @@ This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Ta
 
 ## Iron-Boy
 
-### Exercise 1: First Steps
+### Exercise 1: Command loop
 
-Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a different gesture, he will take a step in a different direction.
+Use the Iron boy command block to make Iron-boy move. Try with something simple like "wave" or "celebrate". the movement will be repeated as long as the 
+program is running.
+
+### Exercise 2: First Steps
+
+Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a gesture, make it walk forward.
 
 ## Zion
 
