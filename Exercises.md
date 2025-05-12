@@ -161,6 +161,9 @@ This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Ta
 Use the Iron boy command block to make Iron-boy move. Try with something simple like "wave" or "celebrate". the movement will be repeated as long as the 
 program is running.
 
+
+here's the solution: https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-command-loop
+
 ### Exercise 2: First Steps
 
 Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a gesture, make it walk forward.
