@@ -20,6 +20,18 @@ In this section, you'll find all the solutions for the exercises available on th
 ### Exercise 2: Avoiding Virtual Barriers
 ![chrome_SupEI3IBnS](https://github.com/user-attachments/assets/e498f4dd-3f6b-4046-9590-6f7523334010)
 
+## Iron-Boy
+
+### Exercise 1: Command loop
+
+![image](https://github.com/user-attachments/assets/f79e6fc5-0b2a-4f91-b24a-cb4dfd7d2078)
+
+### Exercise 2: Try with Gestures
+
+![image](https://github.com/user-attachments/assets/8f258c6b-5f1c-45bf-8d96-757a18dece2b)
+
+
+
 ## Zion
 
 ### Exercise 1: Get device's last telemetry data
