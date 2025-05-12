@@ -166,7 +166,13 @@ here's the solution: https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutio
 
 ### Exercise 2: First Steps
 
-Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a gesture, make it walk forward.
+Try creating a Shape connecting the TSKIN gestures to Iron-Boy commands. Every time you make a gesture or touch, make it walk forward.
+
+
+https://github.com/user-attachments/assets/471cfa35-ce89-4fc5-ae72-1c927355cfcd
+
+
+here's the solution: https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-first-steps
 
 ## Zion
 
