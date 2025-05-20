@@ -15,6 +15,7 @@ Welcome to the Tactigon Shape Wiki.
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)
   - [4.3 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Tactigon-skin)
   - [4.4 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Braccio)
+  - [4.5 IronBoy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#iron-boy)
   - [4.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)
   - [4.6 Final Project](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#final-project)  
 - [5. Contributing](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing)   
