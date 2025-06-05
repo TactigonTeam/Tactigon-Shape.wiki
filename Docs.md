@@ -1,8 +1,44 @@
-This section provides a comprehensive explanation of each block’s function and purpose, detailing not only what they do but also how they operate within the tactigon shape. We will explore their underlying mechanics, interactions, and overall role in the tactigon shape.
-
 # About
 
-TODO: Add shape validation rules
+This section provides a comprehensive explanation of each block’s function and purpose, detailing not only what they do but also how they operate within the tactigon shape. We will explore their underlying mechanics, interactions, and overall role in the tactigon shape.
+
+## Import and Export Shapes
+
+it's possible to save Shapes on your computer and share them with other users. follow these quick steps:
+
+## Export
+![image](https://github.com/user-attachments/assets/24bc1689-eae1-4432-a29c-dc5d9d11bcb3)
+
+- Select Export (next to Shape name).
+- Confirm → File saves as [ShapeName].zip in the Downloads folder
+
+## Import
+![image](https://github.com/user-attachments/assets/58a3ced9-3e2a-427d-9eef-c14b1724610b)
+
+- Click Import (top of Shapes list).
+- Select .zip → Edit → Save to generate executable.
+
+## Notes
+- Choosing a folder or file to import that is not a Shape will cause an error message to show.
+- Retro compatibility with the app versions is not possible, importing a Shape from an updated version into an older one could create visual and/or functionality bugs.
+
+
+## Shape Validation
+While building your Shape the system checks for errors that could break the program. pay attention to the name you give variables and don't leave blocks all by themself.
+
+- Floating Blocks: Any block that is not a function block or a variable setting block (e.g. any block with a left connection, Debug, keyboard Press…) must be connected to another block inside the Main app or a function block.
+
+- Reserved Names: a list of words is forbidden to use as variable or function name in order to avoid conflicts
+The validation occurs when pressing the “save Shape” button, eventual error messages will appear on the top right corner, preventing the saving of the shape.
+
+![image](https://github.com/user-attachments/assets/c0646a5b-d5a2-421a-bc98-f53c0224e117)
+
+### Resolution Workflow
+- Review error message
+- Locate problematic blocks
+- Make necessary corrections
+- Retry saving
+
 
 # VARIABLES
 
@@ -156,22 +192,6 @@ Using this block, you can retrieve the value of a given key in a dictionary. To 
 
 https://github.com/user-attachments/assets/04d44919-0920-4bb5-b3e3-9f12bdc41d8b
 
-## Shape Validation
-While building your Shape the system checks for errors that could break the program. pay attention to the name you give variables and don't leave blocks all by themself.
-
-- Floating Blocks: Any block that is not a function block or a variable setting block (e.g. any block with a left connection, Debug, keyboard Press…) must be connected to another block inside the Main app or a function block.
-
-- Reserved Names: a list of words is forbidden to use as variable or function name in order to avoid conflicts
-The validation occurs when pressing the “save Shape” button, eventual error messages will appear on the top right corner, preventing the saving of the shape.
-
-![image](https://github.com/user-attachments/assets/c0646a5b-d5a2-421a-bc98-f53c0224e117)
-
-### Resolution Workflow
-- Review error message
-- Locate problematic blocks
-- Make necessary corrections
-- Retry saving
-
 
 # Tactigon Skin
 
@@ -276,27 +296,6 @@ https://github.com/user-attachments/assets/2b839ed6-69ee-44d1-bdb3-2a0895acc818
 This is a block that plays an audio file. It takes the filename of the audio file as a parameter and plays it through the computer. Make sure to record an audio or provide a valid audio file.
 
 https://github.com/user-attachments/assets/b7f43829-8d0d-44f9-86c0-b09fa39e1b31
-
-# import and export Shapes
-
-it's possible to save Shapes on your computer and share them with other users. follow these quick steps:
-
-## Export
-![image](https://github.com/user-attachments/assets/24bc1689-eae1-4432-a29c-dc5d9d11bcb3)
-
-- Select Export (next to Shape name).
-- Confirm → File saves as [ShapeName].zip in the Downloads folder
-
-## Import
-![image](https://github.com/user-attachments/assets/58a3ced9-3e2a-427d-9eef-c14b1724610b)
-
-- Click Import (top of Shapes list).
-- Select .zip → Edit → Save to generate executable.
-
-## Notes
-- Choosing a folder or file to import that is not a Shape will cause an error message to show.
-- Retro compatibility with the app versions is not possible, importing a Shape from an updated version into an older one could create visual and/or functionality bugs.
-
 
 # Braccio
 
