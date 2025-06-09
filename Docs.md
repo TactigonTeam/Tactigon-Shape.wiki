@@ -418,11 +418,32 @@ The Iron-Boy is ready to go.
 
 In the “edit Shape” page a new menu is available called “IronBoy”.
 
-- Command list, contains all the preconfigured IronBoy movements like “wave”,” walk forward”, “provoke” …
+- Command list, contains all the preconfigured IronBoy movements
 - Command” block, send commands directly to IronBoy. Contains the command list and a repetition number
 
+## Possible commands
+### ...to walk
+- Walk (forward or backwards)
+- turn (left or right)
+- tiptoe (in all 4 directions)
+
+### ...to say "Hi"
+- Wave
+- Arm wave
+- Bow down
+- Clap
+- Celebrate
+
+### ...to fight!
+- Provoke
+- Side kick
+
+### ...to transport small objects
+- Pick up ball
+- Move ball forward (with object in his hands)
+- Drop ball
+
 ## Notes
-- IronBoy commands are compatible with Tskin and Braccio blocks.
 - IronBoy movements need to end before the shape continues its main loop.
 - The Shape execution doesn’t stop when clicking the “off” switch if IronBoy is in the middle of a movement.
 
