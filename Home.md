@@ -12,6 +12,7 @@ Welcome to the Tactigon Shape Wiki.
   - [3.5 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#Braccio)
   - [3.6 Zion Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
   - [3.7 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#iron-boy)
+  - [3.8 Docker](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-run-tactigon-shapes-using-docker)
 - [4. Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
   - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)
