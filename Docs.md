@@ -539,3 +539,38 @@ This example shows you that we create an alarm for "test device" by updating the
 
 
 https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
+
+# How to run Tactigon Shapes using Docker
+
+### Prerequisites
+
+Make sure you have the following requirements:
+
+- Linux environment (eg, Ubuntu)
+- [Docker](https://docs.docker.com/get-docker/)
+- [Docker Compose](https://docs.docker.com/compose/install/)
+
+### Setup Instructions
+
+We have created a file named docker-setup.sh - Linux, macOS, to configure everything for you.
+
+
+1. **Make the script executable**
+
+   Go to the project root and open the project with the terminal, then follow this command to make the script file an executable file:
+
+   ```bash
+    chmod +x docker-setup.sh
+   ```
+
+2. **Run the script from the graphical session**
+
+   ```bash
+    ./docker-setup.sh
+   ```
+
+3. **Wait till the building process and run the Docker Container**
+
+4. **Final output**
+    
+    Once the container is up and running, you will see a URL in the terminal output. Open this URL in your browser to use the Tactigon Shape application.
