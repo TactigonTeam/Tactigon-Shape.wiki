@@ -39,13 +39,6 @@ a list of words is forbidden to use as variable or function name in order to avo
 
 ![image](https://github.com/user-attachments/assets/c0646a5b-d5a2-421a-bc98-f53c0224e117)
 
-### Resolution Workflow
-- Review error message
-- Locate problematic blocks
-- Make necessary corrections
-- Retry saving
-
-
 # VARIABLES
 
 Okay, Let's start with the basics. imagine you have a box where you can store different things, like a name, a number, or even your favorite color. 
