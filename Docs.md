@@ -541,7 +541,6 @@ Make sure you have the following requirements:
 
 - Linux environment (eg, Ubuntu)
 - [Docker](https://docs.docker.com/get-docker/)
-- [Docker Compose](https://docs.docker.com/compose/install/)
 
 ### Setup Instructions
 
