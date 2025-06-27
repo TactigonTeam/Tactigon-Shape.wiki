@@ -101,10 +101,10 @@ In the project, there is a folder called tactigon_shapes, which contains all the
 
 Typically, each module should contain the following files.
 
-blueprint.py - Flask Blueprint for routing and web endpoints.
-extension.py - Interfaces/integration logic for the module.
-manager.py:  - Business logic and state management.
-models.py:   - Data models specific to the module.
-templates/, static/: HTML templates and static files (JS, CSS) for the module’s web UI.
+* blueprint.py - Flask Blueprint for routing and web endpoints.
+* extension.py - Interfaces/integration logic for the module.
+* manager.py:  - Business logic and state management.
+* models.py:   - Data models specific to the module.
+* templates/, static/: HTML templates and static files (JS, CSS) for the module’s web UI.
 
 
