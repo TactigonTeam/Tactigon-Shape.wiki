@@ -135,30 +135,34 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 - models.py, 
 - folders for templates/ and static/ if needed.
 
-3. Define the data structures (classes) needed for your module (e.g., device configs, states, events).
+3. Whenever you want to add Jinja files for UI, you can add them to the templates folder.
+
+![image](https://github.com/user-attachments/assets/9bbebbab-dc01-4dcc-aaa0-3776c2976dbf)
+
+4. Define the data structures (classes) needed for your module (e.g., device configs, states, events).
 
 ![image](https://github.com/user-attachments/assets/51371194-5dba-4c12-8737-4d13ca3b189c)
 
-4. In manager.py, write the business logic (device communication, state management, or main operations)
+5. In manager.py, write the business logic (device communication, state management, or main operations)
 
 ![image](https://github.com/user-attachments/assets/62e5d3eb-29c6-46b1-9acc-b14d315d1d22)
 
-5. In extension.py, add integration logic or interfaces for external systems/devices.
+6. In extension.py, add integration logic or interfaces for external systems/devices.
 
 ![image](https://github.com/user-attachments/assets/54c36264-1f20-49ad-85c6-9d92e2ed01d8)
 
-6. In blueprint.py, set up Flask routes for Zion’s web UI and API. Create HTML templates and static files for the UI if needed.
+7. In blueprint.py, set up Flask routes for Zion’s web UI and API. Create HTML templates and static files for the UI if needed.
 
 ![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
 
-7 First, import both extension and manager from the folder that you created (module).
+8 First, import both extension and manager from the folder that you created (module).
 
 ![image](https://github.com/user-attachments/assets/6f23fe94-70dc-436f-bd4d-d3a8c8c3bf89)
 
-8 Then you need to configure your module in the main app, which is tactigon_shapes/__init__.py
+9 Then you need to configure your module in the main app, which is tactigon_shapes/__init__.py
 
 ![image](https://github.com/user-attachments/assets/f6fb7531-de82-4473-89e7-90192cb69baf)
 
-9 Register your blueprint in the main app (tactigon_shapes/__init__.py).
+10 Register your blueprint in the main app (tactigon_shapes/__init__.py).
 
 ![image](https://github.com/user-attachments/assets/4fcf9723-a6fa-451a-9e1d-cdab9b4ecf06)
