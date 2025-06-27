@@ -78,3 +78,19 @@ We welcome contributions from the community! To contribute:
 ---
 
 We appreciate your interest in Tactigon Shapes! If you encounter any issues or have feedback, feel free to [open an issue](https://github.com/TactigonTeam/Tactigon-Shape/issues).
+
+
+# Creating Custom Module
+
+In this guide, we will show you how to add a new module to our Tactigon Shape ecosystem.
+
+First, let's take a high-level look at the project structure.
+
+### config
+Contains configuration files for the application and its modules.
+
+### Models
+Contains trained model files and metadata (e.g., for gesture or speech recognition).
+
+### speech
+Contains speech recognition models and scorer files.
