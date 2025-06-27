@@ -151,15 +151,14 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 ![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
 
-7. Import files into main app. (tactigon_shapes/__init__.py).
-
-7.1 First, import both extension and manager from the folder that you created (module).
+7 First, import both extension and manager from the folder that you created (module).
 
 ![image](https://github.com/user-attachments/assets/6f23fe94-70dc-436f-bd4d-d3a8c8c3bf89)
 
-7.2 Then you need to configure your module in the main app, which is tactigon_shapes/__init__.py
+8 Then you need to configure your module in the main app, which is tactigon_shapes/__init__.py
 
 ![image](https://github.com/user-attachments/assets/f6fb7531-de82-4473-89e7-90192cb69baf)
 
-7.3  Register your blueprint in the main app (tactigon_shapes/__init__.py).
+9 Register your blueprint in the main app (tactigon_shapes/__init__.py).
 
+![image](https://github.com/user-attachments/assets/4fcf9723-a6fa-451a-9e1d-cdab9b4ecf06)
