@@ -94,3 +94,17 @@ Contains trained model files and metadata (e.g., for gesture or speech recogniti
 
 ### speech
 Contains speech recognition models and scorer files.
+
+# How to create a new module
+
+In the project, there is a folder called tactigon_shapes, which contains all the code. Inside this folder, there is another folder called modules, which includes our modules integrated with Tactigon Shapes.
+
+Typically, each module should contain the following files.
+
+blueprint.py - Flask Blueprint for routing and web endpoints.
+extension.py - Interfaces/integration logic for the module.
+manager.py:  - Business logic and state management.
+models.py:   - Data models specific to the module.
+templates/, static/: HTML templates and static files (JS, CSS) for the module’s web UI.
+
+
