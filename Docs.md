@@ -542,6 +542,8 @@ Make sure you have the following requirements:
 - Linux environment (Tested on Ubuntu 24.04)
 - [Docker](https://docs.docker.com/get-docker/)
 
+![Pasted image](https://github.com/user-attachments/assets/da45b383-8fb1-4045-b1f0-aae3a696fcf2)
+
 ### Setup Instructions
 
 We have created a file named docker-setup.sh - (Linux, macOS) to configure everything for you.
