@@ -95,16 +95,71 @@ Contains trained model files and metadata (e.g., for gesture or speech recogniti
 ### speech
 Contains speech recognition models and scorer files.
 
-# How to create a new module
+### tactigon_speech
+Main Python package for the project.
+
+### Main file (Python)
+
+This is the main entry point for your application. It parses command-line arguments for the server address and port, then creates and starts a Server instance from the tactigon_shapes package. Running this file will launch the Tactigon Shapes server.
+
+![image](https://github.com/user-attachments/assets/42c5637b-7e1a-4b11-9490-8269c6a5b297)
+
+# Module Structure
 
 In the project, there is a folder called tactigon_shapes, which contains all the code. Inside this folder, there is another folder called modules, which includes our modules integrated with Tactigon Shapes.
 
 Typically, each module should contain the following files.
 
+![image](https://github.com/user-attachments/assets/b6686681-3a1e-4dcb-8f75-2176441d3bc6)
+
 * blueprint.py - Flask Blueprint for routing and web endpoints.
 * extension.py - Interfaces/integration logic for the module.
 * manager.py:  - Business logic and state management.
 * models.py:   - Data models specific to the module.
-* templates/, static/: HTML templates and static files (JS, CSS) for the module’s web UI.
+* templates/, static/: HTML templates and static files (JS, CSS) for the module’s web UI (Here we use Jinja files for UI).
 
+# How to create a Module ?
+
+Shapes is an open-source environment; therefore, it’s possible to add both custom modules and custom blocks. This guide will walk you through the steps to create a module.
+
+1. First, as we mentioned above, create a new folder inside the modules folder. (You can choose any name.)
+
+![image](https://github.com/user-attachments/assets/83e7967d-715e-48ff-b8d0-39eba9b81e7d)
+
+2. Add empty or template files 
+
+- __init__.py, 
+- blueprint.py
+- extension.py 
+- manager.py 
+- models.py, 
+- folders for templates/ and static/ if needed.
+
+3. Define the data structures (classes) needed for your module (e.g., device configs, states, events).
+
+![image](https://github.com/user-attachments/assets/51371194-5dba-4c12-8737-4d13ca3b189c)
+
+4. In manager.py, write the business logic (device communication, state management, or main operations)
+
+![image](https://github.com/user-attachments/assets/62e5d3eb-29c6-46b1-9acc-b14d315d1d22)
+
+5. In extension.py, add integration logic or interfaces for external systems/devices.
+
+![image](https://github.com/user-attachments/assets/54c36264-1f20-49ad-85c6-9d92e2ed01d8)
+
+6. In blueprint.py, set up Flask routes for Zion’s web UI and API. Create HTML templates and static files for the UI if needed.
+
+![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
+
+7. Import files into main app. (tactigon_shapes/__init__.py).
+
+7.1 First, import both extension and manager from the folder that you created (module).
+
+![image](https://github.com/user-attachments/assets/6f23fe94-70dc-436f-bd4d-d3a8c8c3bf89)
+
+7.2 Then you need to configure your module in the main app, which is tactigon_shapes/__init__.py
+
+![image](https://github.com/user-attachments/assets/f6fb7531-de82-4473-89e7-90192cb69baf)
+
+7.3  Register your blueprint in the main app (tactigon_shapes/__init__.py).
 
