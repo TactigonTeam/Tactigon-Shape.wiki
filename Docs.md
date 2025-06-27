@@ -539,13 +539,12 @@ https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
 
 Make sure you have the following requirements:
 
-- Linux environment (eg, Ubuntu)
+- Linux environment (Tested on Ubuntu 24.04)
 - [Docker](https://docs.docker.com/get-docker/)
 
 ### Setup Instructions
 
-We have created a file named docker-setup.sh - Linux, macOS, to configure everything for you.
-
+We have created a file named docker-setup.sh - (Linux, macOS) to configure everything for you.
 
 1. **Make the script executable**
 
