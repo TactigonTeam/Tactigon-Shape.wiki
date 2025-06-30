@@ -124,7 +124,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 1. First, as we mentioned above, create a new folder inside the modules folder. (You can choose any name.)
 
-![image](https://github.com/user-attachments/assets/83e7967d-715e-48ff-b8d0-39eba9b81e7d)
+![image](https://github.com/user-attachments/assets/a9efc003-9583-40f5-b82a-ec8b30fe0ca3)
 
 2. Add empty or template files 
 
