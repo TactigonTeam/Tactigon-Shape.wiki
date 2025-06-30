@@ -555,20 +555,17 @@ We have created a file named docker-setup.sh - (Linux, macOS) to configure every
    ```bash
     chmod +x docker-setup.sh
    ```
-
-
+![Screenshot from 2025-06-30 15-02-41](https://github.com/user-attachments/assets/a605aa0e-d94b-4cc9-ab87-9be959d9d86b)
 
 2. **Run the script from the graphical session**
 
    ```bash
     ./docker-setup.sh
    ```
-![Screenshot from 2025-06-30 15-02-41](https://github.com/user-attachments/assets/a605aa0e-d94b-4cc9-ab87-9be959d9d86b)
+![Screenshot from 2025-06-30 15-03-21](https://github.com/user-attachments/assets/6d467966-5f40-4561-8c94-0d54c6512aec)
 
 3. **Wait till the building process and run the Docker Container**
 
 4. **Final output**
     
     Once the container is up and running, you will see a URL in the terminal output. Open this URL in your browser to use the Tactigon Shape application.
-
-![Screenshot from 2025-06-30 15-03-21](https://github.com/user-attachments/assets/6d467966-5f40-4561-8c94-0d54c6512aec)
