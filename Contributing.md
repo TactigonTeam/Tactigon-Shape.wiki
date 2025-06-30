@@ -151,7 +151,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 ![image](https://github.com/user-attachments/assets/54c36264-1f20-49ad-85c6-9d92e2ed01d8)
 
-7. In blueprint.py, set up Flask routes for Zion’s web UI and API. Create HTML templates and static files for the UI if needed.
+7. In blueprint.py, set up Flask routes for your module's web UI and API. Create HTML templates and static files for the UI if needed.
 
 ![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
 
