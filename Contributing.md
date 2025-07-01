@@ -159,7 +159,7 @@ Make sure that when you create Jinja files (HTML, CSS), you specify them within 
 
 ![image](https://github.com/user-attachments/assets/d1ae68e7-0643-4951-a9c5-296d84e2cf17)
 
-Also, if you need to create custom blocks without using Tactigon Shapes, we've created a separate guide on how to do so. You can visit by clicking this [link](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks).
+Also, if you need to create custom blocks using Tactigon Shapes, we've created a separate guide on how to do so. You can visit by clicking this [link](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks).
 
 ![image](https://github.com/user-attachments/assets/b134b3d4-da85-4f7e-bddb-3787a8db7744)
 
