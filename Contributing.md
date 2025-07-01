@@ -179,3 +179,6 @@ Also, if you need to create custom blocks for your module, we've created a separ
 
 ![image](https://github.com/user-attachments/assets/90540388-0af3-44e3-81f4-6531e7cbf810)
 
+You can add your own icon to connect with our template by modifying this file. (tactigon_shapes/templates/base.jinja)
+
+![image](https://github.com/user-attachments/assets/534bfb81-14f0-43ca-9aae-49574021b992)
