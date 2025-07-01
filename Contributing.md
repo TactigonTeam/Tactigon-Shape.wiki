@@ -128,7 +128,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 2. Add empty or template files 
 
-- __init__.py, 
+- __ init __.py, 
 - blueprint.py
 - extension.py 
 - manager.py 
