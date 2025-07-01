@@ -143,7 +143,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 ![image](https://github.com/user-attachments/assets/51371194-5dba-4c12-8737-4d13ca3b189c)
 
-5. In manager.py, write the business logic
+5. In manager.py, write the business logic or functions
 
 ![image](https://github.com/user-attachments/assets/62e5d3eb-29c6-46b1-9acc-b14d315d1d22)
 
