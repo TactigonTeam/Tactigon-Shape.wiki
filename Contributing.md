@@ -159,6 +159,11 @@ Make sure that when you create Jinja files (HTML, CSS), you specify them within 
 
 ![image](https://github.com/user-attachments/assets/d1ae68e7-0643-4951-a9c5-296d84e2cf17)
 
+Therefore, when users go to /zion, users will see this page, which is index.jinja file inside zion folder.
+
+![image](https://github.com/user-attachments/assets/a5b0b543-31cb-4879-8512-b96c04939454)
+
+
 Also, if you need to create custom blocks for your module, we've created a separate guide on how to do so. You can visit by clicking this [link](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks).
 
 ![image](https://github.com/user-attachments/assets/b134b3d4-da85-4f7e-bddb-3787a8db7744)
