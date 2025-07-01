@@ -182,3 +182,11 @@ Also, if you need to create custom blocks for your module, we've created a separ
 You can add your own icon to connect with our template by modifying this file. (tactigon_shapes/templates/base.jinja)
 
 ![image](https://github.com/user-attachments/assets/534bfb81-14f0-43ca-9aae-49574021b992)
+
+12. Whenever your application needs to push live data or status updates from the server to the client automatically and instantly you can use our SocketApp inside the (tactigon_shapes/modules/socketio/extension.py)
+
+This class is a bridge between your Flask backend and the frontend, sending live updates about the system’s state to the web clients.
+
+![image](https://github.com/user-attachments/assets/eb5a2429-f62b-4796-9b03-947dfe315f77)
+
+
