@@ -139,7 +139,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 ![image](https://github.com/user-attachments/assets/9bbebbab-dc01-4dcc-aaa0-3776c2976dbf)
 
-4. Define the data structures (classes) needed for your module (e.g., device configs, states, events).
+4. In models.py define the data structures (classes) needed for your module (e.g., device configs, states).
 
 ![image](https://github.com/user-attachments/assets/51371194-5dba-4c12-8737-4d13ca3b189c)
 
@@ -154,6 +154,10 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 7. In blueprint.py, set up Flask routes for your module's web UI and API. Create HTML templates and static files for the UI if needed.
 
 ![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
+
+Make sure that when you create Jinja files (HTML, CSS), you specify them within the blueprint.py file. In this case, when the user visits /zion/edit, we configure it to return the index.Jinja file to the user.
+
+![image](https://github.com/user-attachments/assets/d1ae68e7-0643-4951-a9c5-296d84e2cf17)
 
 8 First, import both extension and manager from the folder that you created (module).
 
