@@ -90,7 +90,7 @@ First, let's take a high-level look at the project structure.
 Contains configuration files for the application and its modules.
 
 ### Models
-Contains trained model files and metadata (e.g., for gesture or speech recognition).
+Contains trained model files and metadata (e.g., for gesture).
 
 ### speech
 Contains speech recognition models and scorer files.
