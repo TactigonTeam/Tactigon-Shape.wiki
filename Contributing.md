@@ -155,7 +155,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 
 ![image](https://github.com/user-attachments/assets/d5eb019d-2f06-4a55-b76a-425215bb8c8e)
 
-Make sure that when you create Jinja files (HTML, CSS), you specify them within the blueprint.py file. In this case, when the user visits /zion/edit, we configure it to return the index.Jinja file to the user.
+Make sure that when you create Jinja files (HTML, CSS), you specify them within the blueprint.py file. In this case, when the user visits /zion on the URL, we configure it to return the index.jinja file to the user.
 
 ![image](https://github.com/user-attachments/assets/d1ae68e7-0643-4951-a9c5-296d84e2cf17)
 
