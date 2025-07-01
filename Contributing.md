@@ -161,6 +161,8 @@ Make sure that when you create Jinja files (HTML, CSS), you specify them within 
 
 Also, if you need to create custom blocks without using Tactigon Shapes, we've created a separate guide on how to do so. You can visit by clicking this [link](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks).
 
+![image](https://github.com/user-attachments/assets/b134b3d4-da85-4f7e-bddb-3787a8db7744)
+
 8 First, import both extension and manager from the folder that you created (module).
 
 ![image](https://github.com/user-attachments/assets/6f23fe94-70dc-436f-bd4d-d3a8c8c3bf89)
@@ -172,3 +174,8 @@ Also, if you need to create custom blocks without using Tactigon Shapes, we've c
 10 Register your blueprint in the main app (tactigon_shapes/__init__.py).
 
 ![image](https://github.com/user-attachments/assets/4fcf9723-a6fa-451a-9e1d-cdab9b4ecf06)
+
+11. Now you can create a link on the navbar. This makes it easier to go to your custom module and interact with it.
+
+![image](https://github.com/user-attachments/assets/90540388-0af3-44e3-81f4-6531e7cbf810)
+
