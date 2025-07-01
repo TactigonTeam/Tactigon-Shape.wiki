@@ -159,6 +159,8 @@ Make sure that when you create Jinja files (HTML, CSS), you specify them within 
 
 ![image](https://github.com/user-attachments/assets/d1ae68e7-0643-4951-a9c5-296d84e2cf17)
 
+Also, if you need to create custom blocks without using Tactigon Shapes, we've created a separate guide on how to do so. You can visit by clicking this [link](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks).
+
 8 First, import both extension and manager from the folder that you created (module).
 
 ![image](https://github.com/user-attachments/assets/6f23fe94-70dc-436f-bd4d-d3a8c8c3bf89)
