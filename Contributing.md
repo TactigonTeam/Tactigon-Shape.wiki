@@ -135,7 +135,7 @@ Shapes is an open-source environment; therefore, it’s possible to add both cus
 - models.py, 
 - folders for templates/ and static/ if needed.
 
-3. Whenever you want to add Jinja files for UI, you can add them to the templates folder.
+3. Whenever you want to add Jinja files (pages) for UI, you can add them to the templates folder.
 
 ![image](https://github.com/user-attachments/assets/9bbebbab-dc01-4dcc-aaa0-3776c2976dbf)
 
