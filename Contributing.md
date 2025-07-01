@@ -110,7 +110,7 @@ In the project, there is a folder called tactigon_shapes, which contains all the
 
 Typically, each module should contain the following files.
 
-![image](https://github.com/user-attachments/assets/b6686681-3a1e-4dcb-8f75-2176441d3bc6)
+![image](https://github.com/user-attachments/assets/769ffe25-9a5d-4342-97c4-9503f34bfa16)
 
 * blueprint.py - Flask Blueprint for routing and web endpoints.
 * extension.py - Interfaces/integration logic for the module.
