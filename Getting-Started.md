@@ -1,67 +1,35 @@
-### Prerequisites
+# Prerequisites
 
-In order to use the Tactigon SDK, the following prerequisites need to be observed:
+In order to use Tactigon Shapes, the following prerequisites need to be observed:
 
-- **Mac/Linux:**
+## Linux
+
 To set the required tools on your system, follow the steps below:
-
+- Hardware
   - CPU with AVX/FMA support
-    - To check if your Mac supports **AVX/FMA** you can go to **About This Mac**. Check the CPU model and verify its features online.
-  - Python 3.8.10 [Download Python 3.8.10](https://www.python.org/downloads/release/python-3810/)
+  - 8 Gb RAM
+  - 32 Gb disk space
 
-- **Windows:**
-To set up the required tools on your Windows 10 or Windows 11 operating system, follow the steps below:
-  - CPU with AVX/FMA support
-    - To check if your CPU supports AVX/FMA you can press **Win + R**, then type **msinfo32** and press Enter. Check the CPU model and verify its features online.
-  - Python 3.8.10 [Download Python 3.8.10](https://www.python.org/downloads/release/python-3810/)
-  - Microsoft C++ Build Tools and Windows 10/11 SDK. 
+- Software
+  - Ubuntu 24.04
+  - Docker Linux
 
-- **Microsoft C++ Build Tools and Windows 10/11 SDK installation:**
-  - Get the Visual Studio Installer:
-    - If you don’t already have it, [Download Visual Studio Installer](https://visualstudio.microsoft.com/downloads/)  from Microsoft’s website.
-  - Open the Installer:
-    - Run the installer. You’ll see options to add or update tools.
-  - Choose What to Install:
-    - Click Modify (if you already have Visual Studio installed) or Install (for a new setup).
-  - Pick the Right Tools:
-    - Go to the Individual Components tab.
-    - Check these two boxes:
-      - MSVC v143 - VS 2022 C++ Build Tools x64/x86 (latest version)
-      - Windows 10/11 SDK (pick the newest version that matches your Windows version, e.g., Windows 11 users choose the Windows 11 SDK).
-  - Finish Installation:
-    - Click Install/Update and wait for the process to complete.
-
-![Screenshot 2024-11-21 162339](https://github.com/user-attachments/assets/5f6332f1-be2b-4fee-ad62-7feb734db710)
-
-![image](https://github.com/user-attachments/assets/84992453-3fc3-4808-b3e0-17e734881650)
-
-![image](https://github.com/user-attachments/assets/e5b29bb3-0e81-4daf-98d6-e1c829b409bb)
-
-
-### Steps to Install:
-1. Download the repository:
-![Immagine 2025-02-12 101837](https://github.com/user-attachments/assets/4065de26-cb74-453f-9c3f-32497c698408)
-   
-2. Pick a location and extract all the files. you will see a folder named **Tactigon-Shape-master**.
-
-2. Navigate to the project directory or open the project with your default code editor or IDE.
-   ```bash
-   cd Tactigon-Shape-master
-   ```
-3. Activate the virtual environment and install dependencies:
-
-   We have created an install file (install.bat - Windows / install.sh - Linux, macOS) to configure everything for you. Please execute that file; you will see the following output on your terminal.
-
-![image](https://github.com/user-attachments/assets/e2b37b37-2f24-44e6-bab1-22191465d591)
-
-<br>
-<br>
-
+## Install Tactigon Shapes
+To install Tactigon Shapes you need to:
+- Visit the repository and get
+  - docker-compose.yml
+  - .xprofile
+- Copy `.xprofile` file into your home folder
+```
+mv .xprofile ~/
+```
+- Open terminal in the same folder as where you saved `docker-compose.yml` and run 
+```
+docker compose up -d
+```
 
 ## Start Tactigon Shapes 
-We have created a start file (start.bat - Windows / start.sh - Linux, macOS). Please execute that file; you will see the following output on your terminal.
-
-![image](https://github.com/user-attachments/assets/02c44feb-3d14-42e8-b97c-873240087bb8)
+Tactigon Shapes is set to auto start in your docker environment. Just visit the address `http://0.0.0.0:5123` to see the UI.
 
 Follow the prompts to connect to your Tactigon Skin device and start using the Shapes interface.
 
