@@ -9,16 +9,107 @@ To set the required tools on your system, follow the steps below:
   - CPU with AVX/FMA support
   - 8 Gb RAM
   - 32 Gb disk space
+  - Bluetooth Low Energy (BLE): 5.0 minimum (5.3 reccomended)
 
 - Software
   - Ubuntu 24.04
   - Docker Linux
 
+## Windows Subsystem for Linux (WSL)
+
+If you want to use WSL you can but first you need to pass the Bluetooth controller from Windows to WSL, as it does not natively support hardware Bluetooth access.
+
+### 1. Windows Host Configuration
+
+Install the tools necessary to share USB devices with the WSL guest.
+
+1. **Install usbipd-win**:
+  Run in **PowerShell** (Administrator):
+  
+  ```powershell
+  winget install --interactive --exact dorssel.usbipd-win
+  ```
+  
+2. **Reboot**: Restart your PC to initialize the service.
+3. **Verify**: Run `usbipd` in PowerShell to confirm the installation.
+
+### 2. WSL Guest Configuration (Linux)
+
+Install the Bluetooth stack (BlueZ) and USB utilities within your WSL distribution.
+
+1. **Update system**:
+  
+  ```bash
+  sudo apt update && sudo apt upgrade -y
+  ```
+  
+2. **Install dependencies**:
+  
+  ```bash
+  sudo apt install -y linux-tools-generic hwdata bluez bluetooth
+  ```
+  
+3. **Permissions (Optional)**:
+  Grant your user control over Bluetooth devices:
+  
+  ```bash
+  sudo usermod -aG bluetooth $USER
+  ```
+  
+
+### 3. Device Attachment
+
+Identify and bridge your physical adapter to WSL.
+
+1. **Identify BUSID**:
+  In PowerShell (Admin):
+  
+  ```powershell
+  usbipd list
+  ```
+  
+  *Note the BUSID for the Bluetooth adapter (e.g., `2-14`).*
+  
+2. **Bind the device**:
+  Authorized the device for sharing (required once):
+  
+  ```powershell
+  usbipd bind --busid <BUSID>
+  ```
+  
+3. **Attach to WSL**:
+  Pass the device to the Linux environment:
+  
+  ```powershell
+  usbipd attach --wsl --busid <BUSID>
+  ```
+  
+  *If it fails, try turning off Bluetooth in the Windows system settings first.*
+  
+4. **Detach**:
+  To return the device to Windows:
+  
+  ```powershell
+  usbipd detach --busid <BUSID>
+  ```
+  
+  You will have to attach and detach the controller everytime you want to use the Bluetooth in Windows or in WSL.  
+  
+
+### 4. Hardware Verification (WSL)
+
+Confirm the adapter is active within the WSL terminal.
+
+- Run `hciconfig -a`.
+  
+- If the status is **DOWN**, run: `sudo hciconfig hci0 up`.
+  
+- Correct status: **UP RUNNING**.
+
+
 ## Install Tactigon Shapes
 To install Tactigon Shapes you need to:
-- Visit the repository and get
-  - docker-compose.yml
-  - .xprofile
+- Visit the repository and clone it
 - Copy `.xprofile` file into your home folder
 ```
 mv .xprofile ~/
