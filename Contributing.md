@@ -23,29 +23,29 @@ We'll walk you through how to create the block and handle the Python code genera
 
 ```Html
 <category name="Custom Math" colour="#ff00f7">  {# <- Nuova categoria #}
-            <block type="to_uppercase">     {# <- blocco uppercase #}
-            </block>
-            <block type="quadratic_equation">   {# <- blocco equazione quadratica #}
-                <field name="op_1">PLUS</field>
-                <value name="a_coeff">
-                    <shadow type="math_number">
-                        <field name="NUM">1</field>
-                    </shadow>
-                </value>
-                <field name="op_2">MINUS</field>
-                <value name="b_coeff">
-                    <shadow type="math_number">
-                        <field name="NUM">3</field>
-                    </shadow>
-                </value>
-                <field name="op_3">PLUS</field>
-                <value name="c_coeff">
-                    <shadow type="math_number">
-                        <field name="NUM">2</field>
-                    </shadow>
-                </value>
-            </block>
-        </category>
+  <block type="to_uppercase">     {# <- blocco uppercase #}
+  </block>
+  <block type="quadratic_equation">   {# <- blocco equazione quadratica #}
+    <field name="op_1">PLUS</field>
+    <value name="a_coeff">
+      <shadow type="math_number">
+        <field name="NUM">1</field>
+      </shadow>
+    </value>
+    <field name="op_2">MINUS</field>
+    <value name="b_coeff">
+      <shadow type="math_number">
+        <field name="NUM">3</field>
+      </shadow>
+    </value>
+    <field name="op_3">PLUS</field>
+    <value name="c_coeff">
+      <shadow type="math_number">
+        <field name="NUM">2</field>
+      </shadow>
+    </value>
+  </block>
+</category>
 ```
 
 2. **Design Your Block**  
@@ -72,7 +72,7 @@ We'll walk you through how to create the block and handle the Python code genera
 
 3. **Add the Block to Tactigon Shapes**
   - First go into the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
-  - Below the other function calls add the new one.
+  - Inside `loadCustomBlocks`, below the other function calls, add the new one.
 ```javascript
  // other functions call
  loadCustomMathBlocks();     // <- New category load function call
@@ -121,26 +121,77 @@ function loadCustomMathBlocks() {
 }
 ```
  
-   - After adding it, you will see both the new category (if created) and the new blocks in the Tactigon Shapes workspace.
+  - After adding it, you will see both the new category (if created) and the new blocks in the Tactigon Shapes workspace.
 
-![alt](url)
+---- immagine_1 ----
 
 ![chrome_innQ8Zb8cg](https://github.com/user-attachments/assets/f993507d-b862-45f8-9bb3-c88f60cf46b7)
 
 4. **Write Custom Code for the Block**  
-   - You can write custom Python code for your block in the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
-   - From Tactigon Shapes, you can generate code in JavaScript, Python, PHP, or Dart based on the visual blocks. But we recommend using Python because almost all of our projects speak Python. 
-```python
+  - You can write custom Python code for your block in the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
+  - From Tactigon Shapes, you can generate code in JavaScript, Python, PHP, or Dart based on the visual blocks. But we recommend using Python because almost all of our projects speak Python.
+  - Paste your actual Python function inside the return of `defineImportsAndLibraries`
+```javascript
+function defineImportsAndLibraries() {
+    return `
+# Shapes by Next Industries
+
+# imports and functions
+def quad_equation(a, b, c):
+    import math
+    if a == 0:
+        return [-c/b] if b != 0 else[]
+    delta = b**2 - 4*a*c
+    if delta < 0:
+        return[]
+    elif delta == 0:
+        return [-b / (2*a)]
+    else:
+        return[(-b + math.sqrt(delta)) / (2*a), (-b - math.sqrt(delta)) / (2*a)]
+
+# ---------- Generated code ---------------
+
+`;
+}
+```
+  - Inside `defineCustomGenerators`, below the other function defines add the new one.
+```javascript
+ // other functions define
+ defineCustomMathGenerators();     // <- New category define function
+```
+  - Then paste the generated Javascript code inside the define function.
+```javascript
+function defineCustomMathGenerators() {
+    // uppercase function
     python.pythonGenerator.forBlock['to_uppercase'] = function(block) {
-        var text_to_print = Blockly.Python.valueToCode(block, 'TEXT', Blockly.Python.ORDER_ATOMIC) || "''";
-        var code = `debug(logging_queue, ${text_to_print}.upper())\n`;
+        const text_to_print = Blockly.Python.valueToCode(block, 'TEXT', Blockly.Python.ORDER_ATOMIC) || "''";
+        const code = `debug(logging_queue, ${text_to_print}.upper())\n`;
         return code;
-    };  
+    };
+    // quadratic equation function
+    python.pythonGenerator.forBlock['quadratic_equation'] = function (block, generator) {
+        const value_a = generator.valueToCode(block, 'a_coeff', generator.ORDER_ATOMIC) || '0';
+        const value_b = generator.valueToCode(block, 'b_coeff', generator.ORDER_ATOMIC) || '0';
+        const value_c = generator.valueToCode(block, 'c_coeff', generator.ORDER_ATOMIC) || '0';
+
+        const op_1 = block.getFieldValue('op_1');
+        const op_2 = block.getFieldValue('op_2');
+        const op_3 = block.getFieldValue('op_3');
+
+        const a_finale = (op_1 === 'MINUS') ? '-' + value_a : value_a;
+        const b_finale = (op_2 === 'MINUS') ? '-' + value_b : value_b;
+        const c_finale = (op_3 === 'MINUS') ? '-' + value_c : value_c;
+
+        const code = `quad_equation(${a_finale}, ${b_finale}, ${c_finale})`;
+        return [code, Blockly.Python.ORDER_ATOMIC];
+    };
+} 
 ```
 
 5. **Run and Test**  
    - After creating your block, rerun the project and test your block by running your shape.
 
+---- immagine_2 ----
 ![chrome_32A8gvnK5J](https://github.com/user-attachments/assets/3af28103-b8f7-4981-96a6-72fb9a97ff3a)
 
 Here, we have attached a demo video about how to create your own block in the Tactigon Shapes project.
