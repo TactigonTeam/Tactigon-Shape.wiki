@@ -22,10 +22,10 @@ We'll walk you through how to create the block and handle the Python code genera
    - Be careful while picking the block/filed/value names, the must be all different.
 
 ```Html
-<category name="Custom Math" colour="#ff00f7">  {# <- Nuova categoria #}
-  <block type="to_uppercase">     {# <- blocco uppercase #}
+<category name="Custom Math" colour="#ff00f7">  {# <- New category #}
+  <block type="to_uppercase">     {# <- uppercase block #}
   </block>
-  <block type="quadratic_equation">   {# <- blocco equazione quadratica #}
+  <block type="quadratic_equation">   {# <- quadratic equation block #}
     <field name="op_1">PLUS</field>
     <value name="a_coeff">
       <shadow type="math_number">
