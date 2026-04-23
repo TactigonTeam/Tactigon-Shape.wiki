@@ -12,50 +12,118 @@ We appreciate your interest in Tactigon Shapes! If you encounter any issues or h
 
 ## Creating Custom Blocks
 
-We'll walk you through how to create the block and handle the Python code generation. The easiest step is to create your custom blocks on the Blockly Developer website:  [Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools). This platform provides an intuitive interface for defining block shapes, fields, and behavior without needing to write code manually. You can customize the block's appearance, input types, and logic connections. Once your block is designed, the tool generates the corresponding JSON, which can be easily integrated into Tactigon Shapes project.
+We'll walk you through how to create the block and handle the Python code generation. The easiest step is to create your custom blocks on the Blockly Developer website:  [Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools). This platform provides an intuitive interface for defining block shapes, fields, and behavior without needing to write code manually. You can customize the block's appearance, input types, and logic connections. Once your block is designed, the tool generates the corresponding JSON, which can be easily integrated into Tactigon Shapes project. In this guide we'll create two different blocks, an uppercase and a quadratic equation block, we will add these new blocks into a new custom category.
 
 ### Steps to Create Custom Blocks:
 
 1. **Create a Category (Optional)**  
    - If you want to organize your blocks, you can create a new category or assign your block to an existing category.  
    - To create a new category, go to the [Edit](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/templates/shapes/edit.jinja) page in the **Shape** module.
+   - Be careful while picking the block/filed/value names, the must be all different.
 
 ```Html
-  <category name="To Uppercase" colour="#f1c40f ">
-      <block type="to_uppercase">
-      </block>
-  </category>
+<category name="Custom Math" colour="#ff00f7">  {# <- Nuova categoria #}
+            <block type="to_uppercase">     {# <- blocco uppercase #}
+            </block>
+            <block type="quadratic_equation">   {# <- blocco equazione quadratica #}
+                <field name="op_1">PLUS</field>
+                <value name="a_coeff">
+                    <shadow type="math_number">
+                        <field name="NUM">1</field>
+                    </shadow>
+                </value>
+                <field name="op_2">MINUS</field>
+                <value name="b_coeff">
+                    <shadow type="math_number">
+                        <field name="NUM">3</field>
+                    </shadow>
+                </value>
+                <field name="op_3">PLUS</field>
+                <value name="c_coeff">
+                    <shadow type="math_number">
+                        <field name="NUM">2</field>
+                    </shadow>
+                </value>
+            </block>
+        </category>
 ```
 
 2. **Design Your Block**  
    - Use the Blockly Developer Tools to create your new block by customizing its inputs, logic, and appearance.  
    - Once done, copy the generated JSON code for your block.
-```javascript
- Blockly.Blocks['to_uppercase'] = {
-        init: function () {
-            this.jsonInit({
-                "type": "to_uppercase",
-                "tooltip": "",
-                "helpUrl": "",
-                "message0": "To Uppercase %1",
-                "args0": [
-                  {
-                    "type": "input_value",
-                    "name": "TEXT",
-                    "check": "String"
-                  }
-                ],
-                "previousStatement": null,
-                "nextStatement": null,
-                "colour": '#f1c40f'
-              });
+```JSON
+{
+    "type": "to_uppercase",
+    "tooltip": "",
+    "helpUrl": "",
+    "message0": "To Uppercase %1",
+    "args0": [
+        {
+        "type": "input_value",
+        "name": "TEXT",
+        "check": "String"
         }
-};
+    ],
+    "previousStatement": null,
+    "nextStatement": null,
+    "colour": '#f1c40f'
+}
 ```
 
-3. **Add the Block to Tactigon Shapes**  
-   - Paste the JSON code into the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.  
-   - After adding it, you will see both the new category (if created) and the new block in the Tactigon Shapes workspace.
+3. **Add the Block to Tactigon Shapes**
+  - First go into the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
+  - Below the other function calls add the new one.
+```javascript
+ // other functions call
+ loadCustomMathBlocks();     // <- New category load function call
+```
+  - Then paste the generated JSON code inside the load function.
+```javascript
+function loadCustomMathBlocks() {
+    const blocksDefinitions = Blockly.common.createBlockDefinitionsFromJsonArray([
+        // uppercase JSON block definition
+        {
+            "type": "to_uppercase",
+            "tooltip": "",
+            "helpUrl": "",
+            "message0": "To Uppercase %1",
+            "args0": [
+                {
+                "type": "input_value",
+                "name": "TEXT",
+                "check": "String"
+                }
+            ],
+            "previousStatement": null,
+            "nextStatement": null,
+            "colour": '#f1c40f'
+        },
+        // quadratic equation JSON block definition
+        {
+            "type": "quadratic_equation",
+            "message0": "%1 %2 x² %3 %4 x %5 %6 = 0",
+            "args0":[
+                { "type": "field_dropdown", "name": "op_1", "options": [ ["+", "PLUS"], ["-", "MINUS"] ] },
+                { "type": "input_value", "name": "a_coeff", "check": "Number" },
+                { "type": "field_dropdown", "name": "op_2", "options": [ ["+", "PLUS"], ["-", "MINUS"] ] },
+                { "type": "input_value", "name": "b_coeff", "check": "Number" },
+                { "type": "field_dropdown", "name": "op_3", "options": [ ["+", "PLUS"],["-", "MINUS"] ] },
+                { "type": "input_value", "name": "c_coeff", "check": "Number" }
+            ],
+            "inputsInline": true,
+            "output": "Array",
+            "colour": '#ff00f7',
+            "tooltip": "Calculates the solutions (roots) of a quadratic equation. Returns a list containing 0, 1, or 2 real numbers."
+        }
+    ]);
+
+    Blockly.common.defineBlocks(blocksDefinitions);
+}
+```
+ 
+   - After adding it, you will see both the new category (if created) and the new blocks in the Tactigon Shapes workspace.
+
+![alt](url)
 
 ![chrome_innQ8Zb8cg](https://github.com/user-attachments/assets/f993507d-b862-45f8-9bb3-c88f60cf46b7)
 
