@@ -125,7 +125,9 @@ function loadCustomMathBlocks() {
 
 ---- immagine_1 ----
 
-![chrome_innQ8Zb8cg](https://github.com/user-attachments/assets/f993507d-b862-45f8-9bb3-c88f60cf46b7)
+<img width="745" height="540" alt="immagine_1" src="https://github.com/user-attachments/assets/5cda54cc-bdac-4974-a5a6-ba367ce2a5d0" />
+
+
 
 4. **Write Custom Code for the Block**  
   - You can write custom Python code for your block in the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
