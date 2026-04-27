@@ -4,7 +4,17 @@
 We welcome contributions from the community! To contribute:
 1. Fork the repository.
 2. Create a new branch for your feature or bug fix.
-3. Submit a pull request with a detailed description.
+3. Since the container will automatically pull the image from `nextdeveloper/tactigon-shapes`, to test in local you'll need to:
+  - Inside `docker-compose.yml` under `tactigon-shapes` comment `image: nextdeveloper/tactigon-shapes` and add:
+```YAML
+tactigon-shapes:
+    # image: nextdeveloper/tactigon-shapes
+    build:
+      context: .
+      dockerfile: Dockerfile
+```
+  - In `start.sh` add `--build` at the end of `docker compose up -d`
+4. Submit a pull request with a detailed description.
 
 ---
 
