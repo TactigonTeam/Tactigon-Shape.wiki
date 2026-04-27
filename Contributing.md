@@ -194,7 +194,8 @@ function defineCustomMathGenerators() {
    - After creating your block, rerun the project and test your block by running your shape.
 
 ---- immagine_2 ----
-![chrome_32A8gvnK5J](https://github.com/user-attachments/assets/3af28103-b8f7-4981-96a6-72fb9a97ff3a)
+<img width="1599" height="870" alt="immagine_2" src="https://github.com/user-attachments/assets/ae075b95-e3af-48d0-89c9-bb4f904e436f" />
+
 
 Here, we have attached a demo video about how to create your own block in the Tactigon Shapes project.
 
