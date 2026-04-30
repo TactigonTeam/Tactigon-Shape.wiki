@@ -1,37 +1,147 @@
----
-
 ## Contributing
-We welcome contributions from the community! To contribute:
-1. Fork the repository.
-2. Create a new branch for your feature or bug fix.
-3. Since the container will automatically pull the image from `nextdeveloper/tactigon-shapes`, to test in local you'll need to:
-  - Inside `docker-compose.yml` under `tactigon-shapes` comment `image: nextdeveloper/tactigon-shapes` and add:
-```YAML
-tactigon-shapes:
-    # image: nextdeveloper/tactigon-shapes
-    build:
-      context: .
-      dockerfile: Dockerfile
+
+We welcome contributions from the community! Tactigon Shapes runs inside a Docker container, which is a self-contained environment with everything the application needs to run (Python, libraries, configurations). By default, the project downloads a pre-built image from the cloud (`nextdeveloper/tactigon-shapes`) — this is convenient for end users, but as a contributor you need Docker to build the image from your local code instead, otherwise your changes won't be visible.
+
+To contribute:
+
+1. **Fork the repository.**
+
+2. **Create a new branch** for your feature or bug fix.
+
+3. **Configure Docker to build from your local code.** Since the container automatically pulls the image from `nextdeveloper/tactigon-shapes`, you need two small adjustments to test your changes locally:
+
+   * Inside `docker-compose.yml`, under `tactigon-shapes`, comment out `image: nextdeveloper/tactigon-shapes` and add a `build` directive that points to the local Dockerfile:
+
+```yaml
+   tactigon-shapes:
+       # image: nextdeveloper/tactigon-shapes
+       build:
+         context: .
+         dockerfile: Dockerfile
 ```
-  - In `start.sh` add `--build` at the end of `docker compose up -d`
-4. Submit a pull request with a detailed description.
+
+   * In `start.sh`, add `--build` at the end of the `docker compose up -d` command. This forces Docker to rebuild the image from your local code every time you start the project.
+
+   > **Note:** these two changes are only for your local development environment — don't include them in the final pull request, as they would break the standard configuration for other users.
+
+4. **Submit a pull request** with a detailed description.
 
 ---
 
 We appreciate your interest in Tactigon Shapes! If you encounter any issues or have feedback, feel free to [open an issue](https://github.com/TactigonTeam/Tactigon-Shape/issues).
 
+---
+
 ## Creating Custom Blocks
 
-We'll walk you through how to create the block and handle the Python code generation. The easiest step is to create your custom blocks on the Blockly Developer website:  [Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools). This platform provides an intuitive interface for defining block shapes, fields, and behavior without needing to write code manually. You can customize the block's appearance, input types, and logic connections. Once your block is designed, the tool generates the corresponding JSON, which can be easily integrated into Tactigon Shapes project. In this guide we'll create two different blocks, an uppercase and a quadratic equation block, we will add these new blocks into a new custom category.
+Tactigon Shapes is a visual programming system based on [Blockly](https://developers.google.com/blockly), Google's open-source library for block-based programming. Users build their programs by dragging and connecting colored blocks, which the system then translates into Python code that runs on the device.
 
-### Steps to Create Custom Blocks:
+Sometimes the standard set of blocks isn't enough and you need to create something specific to your use case. Creating a custom block means working at three levels:
 
-1. **Create a Category (Optional)**  
-   - If you want to organize your blocks, you can create a new category or assign your block to an existing category.  
-   - To create a new category, go to the [Edit](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/templates/shapes/edit.jinja) page in the **Shape** module.
-   - Be careful while picking the block/filed/value names, the must be all different.
+1. **Design the block visually** — define its shape, inputs, color, and behavior using [Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools), an online editor that lets you build blocks without writing code manually.
+2. **Register the block in the project** — paste the auto-generated JSON into Tactigon Shapes so the system knows the block exists.
+3. **Write the Python logic** — define the actual function that runs when the block is executed, and the generator that translates the visual block into a Python call.
 
-```Html
+In this guide we'll walk through all three levels, using two reference examples (`to_uppercase` and `quadratic_equation`) and a simpler exercise (`example_block`) for first-time users.
+
+---
+
+### Designing a Block in Blockly Developer Tools
+
+[Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools) is a web interface where you design your block visually. You drag the properties you need, see a real-time preview, and copy the generated JSON when you're done.
+
+![](images/blockly_overview.png)
+
+Here's an overview of all the options available, so you can configure your block without confusion.
+
+#### Name
+
+The internal identifier of the block — the string the code uses to recognize it. **Users never see this name**; it only matters for the code that registers and uses the block.
+
+#### Input
+
+Defines the slots where other blocks or values can be connected. There are three types:
+
+* **Value** — a slot where the user attaches another block that returns a value (a number, a string, etc.). The most common type. For example, in a "square root" block, you'd use a value input where the user plugs in the number to be rooted.
+* **Statement** — a slot where the user attaches a sequence of instruction blocks. Used when your block executes other blocks inside it (like the body of an `if` or a `for` loop).
+* **Dummy** — no slot at all. Used purely for layout, to add a line break and organize elements visually across multiple rows.
+
+Each input has a **name** (the internal identifier) used by the code to retrieve the value placed in that slot. If your block has multiple inputs, each one needs a unique name.
+
+> **Important — visible label vs. internal name:** the name of an input is *not* what the user sees. To show a label next to an input, you add a `field` of type `label` inside it. For example, in a square block: the field label "n²" is what the user reads on the block, while the input name `number_to_be_squared` is what the code uses to retrieve the value.
+
+#### Fields
+
+Fields are the visual and interactive elements that live inside an input. Available types:
+
+* **Label** — static text, only visual. The user reads it but cannot edit it (e.g., "Number" or "n²").
+* **Text input** — an editable text box where the user can type.
+* **Numeric input** — a numeric box with optional `min`, `max`, and `precision` (use `0` for integers only, `0.1` for one decimal, etc.).
+* **Dropdown** — a menu with predefined options. Each option has two values: the one shown to the user and the internal one used by the code (e.g., `["+", "PLUS"]`).
+* **Checkbox** — a true/false toggle.
+* **Variable** — a field to select or create a variable.
+* **Image** — displays an image inside the block.
+* **Angle** — an angle picker, returns degrees.
+
+When you add a field inside an input, you can position it `left`, `right`, or `centre` relative to the slot.
+
+#### Connection Checks
+
+A connection check filters what data type can connect to a slot or be returned as output. If the types don't match, Blockly physically prevents the user from attaching the block — a built-in form of validation that catches errors before runtime.
+
+Available types:
+
+* **any** — accepts any type of data
+* **Boolean** — only true/false
+* **Number** — only numbers
+* **String** — only text
+* **Array** — only lists/arrays
+* **Custom** — you can define your own type name (useful for blocks that should only connect to each other)
+
+For example, in a square block, setting the input's connection check to `Number` ensures the user can only attach blocks that produce a number.
+
+#### Connections
+
+Defines how the block connects to others around it:
+
+* **No connections** — the block stands completely alone, doesn't attach to anything.
+* **Left output** — the block returns a value and snaps horizontally inside another block as an argument. Used when your block computes something and the result feeds another block (e.g., a math operation).
+* **Top + Bottom** — a normal instruction block, snaps vertically with others above and below.
+* **Top connection only** — attaches under another block but has nothing below it (typical of final blocks in a sequence).
+* **Bottom connection only** — only blocks below can attach to it (typical of starter blocks).
+
+When you choose **left output**, you'll also see an **output connection check** to specify the data type returned.
+
+#### Tooltip, Help URL, Colour
+
+* **Tooltip** — text shown when the user hovers over the block. Use it to briefly describe what the block does.
+* **Help URL** — optional link to external documentation, opened from the right-click menu.
+* **Colour** — the block's colour, expressed as an HSL hue from 0 to 360.
+
+#### Output Configuration
+
+Once your block is designed, the right panel of Blockly Developer Tools generates everything you need:
+
+* **Block Definition format**: choose **JSON** (this is what Tactigon Shapes expects).
+* **Code generator language**: choose **Python**.
+* **Block Definition** — the JSON describing your block, ready to be copied.
+* **Generator Stub** — the skeleton of the JavaScript function that will translate the block into Python code, with TODO markers where you'll add your logic.
+
+> **Note:** you don't need to copy the **Code Headers** — Blockly imports are already handled by Tactigon Shapes.
+
+---
+
+### Steps to Create Custom Blocks
+
+In this guide we'll create two example blocks — `to_uppercase` (converts a string to uppercase) and `quadratic_equation` (solves a second-degree equation) — and add them to a new custom category.
+
+#### Step 1 — Create a Category (Optional)
+
+If you want to organize your blocks, you can create a new category in the toolbox or add your block to an existing one. To create a new category, go to the [edit.jinja](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/templates/shapes/edit.jinja) file in the **Shapes** module — this file defines the entire toolbox structure (the sidebar panel where users pick blocks).
+
+At the bottom of the existing categories, add your new one:
+
+```xml
 <category name="Custom Math" colour="#ff00f7">  {# <- New category #}
   <block type="to_uppercase">     {# <- uppercase block #}
   </block>
@@ -58,10 +168,17 @@ We'll walk you through how to create the block and handle the Python code genera
 </category>
 ```
 
-2. **Design Your Block**  
-   - Use the Blockly Developer Tools to create your new block by customizing its inputs, logic, and appearance.  
-   - Once done, copy the generated JSON code for your block.
-```JSON
+> **Important:** all block, field, and value names inside a category must be unique — duplicates cause registration errors.
+
+![<!-- IMG-NEW-3: screenshot of edit.jinja showing the new Custom Math category -->](images/edit_jinja_category.png)
+
+#### Step 2 — Design Your Block
+
+Open [Blockly Developer Tools](https://developers.google.com/blockly/guides/create-custom-blocks/blockly-developer-tools) and design your block using the options described in the [previous section](#designing-a-block-in-blockly-developer-tools). When you're done, copy the JSON from the **Block Definition** panel.
+
+Here's the JSON for the `to_uppercase` block:
+
+```json
 {
     "type": "to_uppercase",
     "tooltip": "",
@@ -76,18 +193,25 @@ We'll walk you through how to create the block and handle the Python code genera
     ],
     "previousStatement": null,
     "nextStatement": null,
-    "colour": '#f1c40f'
+    "colour": "#f1c40f"
 }
 ```
 
-3. **Add the Block to Tactigon Shapes**
-  - First go into the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
-  - Inside `loadCustomBlocks`, below the other function calls, add the new one.
+#### Step 3 — Register the Block in Tactigon Shapes
+
+Now we move to the [custom_blocks.js](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) file in the **Shapes** module. This is where the project registers all the visual blocks.
+
+Inside `loadCustomBlocks` (which already exists and contains calls for all existing block groups), add a new call for your custom group at the end of the list:
+
 ```javascript
- // other functions call
- loadCustomMathBlocks();     // <- New category load function call
+// other functions call
+loadCustomMathBlocks();     // <- New category load function call
 ```
-  - Then paste the generated JSON code inside the load function.
+
+![](images/20260430135113.png)
+
+Then, further down in the same file, define the `loadCustomMathBlocks` function and paste your JSON definitions inside it:
+
 ```javascript
 function loadCustomMathBlocks() {
     const blocksDefinitions = Blockly.common.createBlockDefinitionsFromJsonArray([
@@ -106,7 +230,7 @@ function loadCustomMathBlocks() {
             ],
             "previousStatement": null,
             "nextStatement": null,
-            "colour": '#f1c40f'
+            "colour": "#f1c40f"
         },
         // quadratic equation JSON block definition
         {
@@ -122,7 +246,7 @@ function loadCustomMathBlocks() {
             ],
             "inputsInline": true,
             "output": "Array",
-            "colour": '#ff00f7',
+            "colour": "#ff00f7",
             "tooltip": "Calculates the solutions (roots) of a quadratic equation. Returns a list containing 0, 1, or 2 real numbers."
         }
     ]);
@@ -130,19 +254,19 @@ function loadCustomMathBlocks() {
     Blockly.common.defineBlocks(blocksDefinitions);
 }
 ```
- 
-  - After adding it, you will see both the new category (if created) and the new blocks in the Tactigon Shapes workspace.
 
----- immagine_1 ----
-
-<img width="745" height="540" alt="immagine_1" src="https://github.com/user-attachments/assets/5cda54cc-bdac-4974-a5a6-ba367ce2a5d0" />
+After saving, restart the project — you'll see the new category and the new blocks in the workspace.
 
 
 
-4. **Write Custom Code for the Block**  
-  - You can write custom Python code for your block in the [Custom blocks file](https://github.com/TactigonTeam/Tactigon-Shape/blob/master/tactigon_shapes/modules/shapes/static/js/custom_blocks.js) page in the **Shapes** module.
-  - From Tactigon Shapes, you can generate code in JavaScript, Python, PHP, or Dart based on the visual blocks. But we recommend using Python because almost all of our projects speak Python.
-  - Paste your actual Python function inside the return of `defineImportsAndLibraries`
+#### Step 4 — Write the Python Logic
+
+A visual block is just a graphic shape until you tell the system what Python code it should produce. This step has two parts: defining the actual Python helper function (the one that does the work), and writing the generator (the function that translates the block into a string of Python code).
+
+Tactigon Shapes can generate code in JavaScript, Python, PHP, or Dart, but we recommend **Python** because almost all our projects use it.
+
+**4a — Add the Python helper function.** In the same `custom_blocks.js` file, locate `defineImportsAndLibraries` and add your Python function inside the returned string. For the quadratic equation:
+
 ```javascript
 function defineImportsAndLibraries() {
     return `
@@ -152,26 +276,32 @@ function defineImportsAndLibraries() {
 def quad_equation(a, b, c):
     import math
     if a == 0:
-        return [-c/b] if b != 0 else[]
+        return [-c/b] if b != 0 else []
     delta = b**2 - 4*a*c
     if delta < 0:
-        return[]
+        return []
     elif delta == 0:
         return [-b / (2*a)]
     else:
-        return[(-b + math.sqrt(delta)) / (2*a), (-b - math.sqrt(delta)) / (2*a)]
+        return [(-b + math.sqrt(delta)) / (2*a), (-b - math.sqrt(delta)) / (2*a)]
 
 # ---------- Generated code ---------------
 
 `;
 }
 ```
-  - Inside `defineCustomGenerators`, below the other function defines add the new one.
+
+This function handles all cases: linear degenerate (a=0), no real solutions (negative delta), one solution (zero delta), or two solutions.
+
+**4b — Register the generator.** Inside `defineCustomGenerators`, add a call to your new generator function at the end of the list:
+
 ```javascript
- // other functions define
- defineCustomMathGenerators();     // <- New category define function
+// other functions define
+defineCustomMathGenerators();     // <- New category define function
 ```
-  - Then paste the generated Javascript code inside the define function.
+
+**4c — Define the generator function.** Below `defineCustomGenerators`, add the actual generators:
+
 ```javascript
 function defineCustomMathGenerators() {
     // uppercase function
@@ -197,19 +327,113 @@ function defineCustomMathGenerators() {
         const code = `quad_equation(${a_finale}, ${b_finale}, ${c_finale})`;
         return [code, Blockly.Python.ORDER_ATOMIC];
     };
-} 
+}
 ```
 
-5. **Run and Test**  
-   - After creating your block, rerun the project and test your block by running your shape.
+> **Important — generator vs Python function:** the generator does *not* compute the result. It produces a string of Python code (e.g., `"quad_equation(1, -3, 2)"`) that gets executed when the user runs the shape. The actual computation happens in the Python helper function defined in step 4a.
 
----- immagine_2 ----
-<img width="1599" height="870" alt="immagine_2" src="https://github.com/user-attachments/assets/ae075b95-e3af-48d0-89c9-bb4f904e436f" />
+![<!-- IMG-NEW-5: screenshot of defineCustomMathGenerators function in custom_blocks.js -->](images/define_generators.png)
+
+#### Step 5 — Run and Test
+
+Restart the project, drag your new blocks into the workspace, attach values, and run the shape to verify everything works.
 
 
-Here, we have attached a demo video about how to create your own block in the Tactigon Shapes project.
+---
 
-https://github.com/user-attachments/assets/d420dd2d-30e9-48e7-b07b-90c5ae0e3bd6
+### Demo Video
+
+Here's a video walkthrough showing the full process of creating a custom block in Tactigon Shapes:
+
+---
+
+## Exercises
+
+Now it's your turn. Below are three exercises in increasing order of complexity. For each one, follow the same flow described in the previous sections: design the block in Blockly Developer Tools, register it in `custom_blocks.js`, write the Python helper, and define the generator. Test by running a shape that uses your new block.
+
+We recommend starting with **Exercise 1** if this is your first custom block — it's the simplest and lets you get familiar with the full workflow before tackling more complex blocks.
+
+---
+
+### Exercise 1 — Square a Number (`example_block`)
+
+**Goal:** create a block that takes a number and returns its square (n²).
+
+**Specifications:**
+
+* **Name:** `example_block`
+* **Input:** one value input named `number_to_be_squared`, accepting only `Number`
+* **Visible label:** `n²` (or `number`, as in the screenshot below)
+* **Output:** `Number` (left output, since the block returns a value)
+* **Tooltip:** "Please insert a number to be squared"
+* **Colour:** hue 330 (pink)
+
+**Block design reference:**
+
+![Reference: example_block in Blockly Developer Tools](images/blockly_overview.png)
+
+**What you need to write:**
+
+1. Add the block to the `Custom Math` category in `edit.jinja`
+2. Paste the JSON definition inside `loadCustomMathBlocks` in `custom_blocks.js`
+3. Add a Python helper function `power(x)` inside `defineImportsAndLibraries` that returns `x**2`
+4. Define the generator inside `defineCustomMathGenerators` so the block produces the string `power(<value>)`
+
+**How to test:** drag the block into the workspace, attach a number block (e.g., `5`), connect the output to a Debug block, and run the shape. Expected result: `25`.
+
+---
+
+### Exercise 2 — Uppercase Converter (`to_uppercase`)
+
+**Goal:** create a block that takes a string and prints it in uppercase.
+
+**Specifications:**
+
+* **Name:** `to_uppercase`
+* **Input:** one value input named `TEXT`, accepting only `String`
+* **Visible label:** `To Uppercase`
+* **Connections:** top + bottom (this is an instruction block, not a value-returning one)
+* **Colour:** `#f1c40f` (yellow)
+
+**What you need to write:**
+
+1. Add the block to the `Custom Math` category in `edit.jinja`
+2. Paste the JSON definition inside `loadCustomMathBlocks`
+3. Define the generator so the block produces the Python string `debug(logging_queue, <value>.upper())`
+
+> **Hint:** for this exercise no extra Python helper is needed — Python's built-in `.upper()` method does the work.
+
+**How to test:** drag the block into the workspace, attach a string block (e.g., `"hello world"`), and run the shape. Expected result printed in the console: `HELLO WORLD`.
+
+You can find the full reference solution in the [Steps to Create Custom Blocks](#steps-to-create-custom-blocks) section above.
+
+---
+
+### Exercise 3 — Quadratic Equation Solver (`quadratic_equation`)
+
+**Goal:** create a block that solves a quadratic equation in the form `±ax² ±bx ±c = 0` and returns the list of real solutions.
+
+**Specifications:**
+
+* **Name:** `quadratic_equation`
+* **Inputs:** three value inputs (`a_coeff`, `b_coeff`, `c_coeff`), accepting only `Number`
+* **Fields:** three dropdowns (`op_1`, `op_2`, `op_3`) with options `+` and `-` for the sign of each coefficient
+* **Visible label:** displays the equation visually as `± a x² ± b x ± c = 0`
+* **Output:** `Array` (the block returns a list of 0, 1, or 2 real solutions)
+* **Colour:** `#ff00f7` (magenta)
+
+**What you need to write:**
+
+1. Add the block to the `Custom Math` category in `edit.jinja`, including default coefficient values via `<shadow type="math_number">` blocks
+2. Paste the JSON definition inside `loadCustomMathBlocks` (note `inputsInline: true` to keep all elements on one row)
+3. Add a Python helper function `quad_equation(a, b, c)` inside `defineImportsAndLibraries` that handles all cases (delta negative, zero, positive, or `a = 0`)
+4. Define the generator inside `defineCustomMathGenerators`. The tricky part: read the three dropdowns, and prepend a `-` to each coefficient when the dropdown value is `MINUS`
+
+**How to test:** drag the block into the workspace, set coefficients to solve a known equation (e.g., `x² − 3x + 2 = 0`, which has solutions `1` and `2`), connect the output to a Debug block, and run the shape.
+
+You can find the full reference solution in the [Steps to Create Custom Blocks](#steps-to-create-custom-blocks) section above.
+
+---
 
 # Creating a Custom Module in Tactigon Shape
 
@@ -331,7 +555,3 @@ Use `SocketApp` from `tactigon_shapes/modules/socketio/extension.py`. It pushes 
 ![image](https://github.com/user-attachments/assets/eb5a2429-f62b-4796-9b03-947dfe315f77)
 
 ---
-
-That’s it! Now you know how to build a new module in the Tactigon Shapes system 🎉  
-
-test by giova
