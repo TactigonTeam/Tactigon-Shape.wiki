@@ -535,7 +535,7 @@ https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
 
 # ROS 2 (Robot Operating System)
 
-ROS 2 is a framework designed to help developers build and manage robotic applications. Despite its name, it is not a real operating system like Windows or Linux. Instead, it acts as a communication bridge that allows all the different parts of a robot—like cameras, motors, and AI brains—to talk to each other easily. It provides pre-built libraries and tools so you don't have to write everything from scratch.
+ROS 2 is a framework designed to help developers build and manage robotic applications. Despite its name, it is not a real operating system like Windows or Linux. Instead, it acts as a communication bridge that allows all the different parts of a robot-like cameras, motors, and AI brains, to talk to each other easily. It provides pre-built libraries and tools so you don't have to write everything from scratch.
 
 In short, ROS 2 is a powerful system that connects a robot's hardware and software together, making it easier to build smart and complex machines.
 
