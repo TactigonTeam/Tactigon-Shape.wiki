@@ -698,7 +698,7 @@ The web interface talks to the Python backend using strings (text). This functio
 
 To show the true power of this system, we created a shape macro that controls a robotic arm.
 
-<img width="1900" height="2232" alt="stitched-image-2" src="https://github.com/user-attachments/assets/d8bf5190-f43e-4d2b-857d-2d57b2c22caf" />
+<img width="1200" alt="stitched-image-2" src="https://github.com/user-attachments/assets/d8bf5190-f43e-4d2b-857d-2d57b2c22caf" />
 
 #### The Core Logic (State Machine)
 
