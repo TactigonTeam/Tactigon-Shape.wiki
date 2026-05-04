@@ -533,6 +533,7 @@ This example shows you that we create an alarm for "test device" by updating the
 
 https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
 
+
 # ROS 2 (Robot Operating System)
 
 ROS 2 is a framework designed to help developers build and manage robotic applications. Despite its name, it is not a real operating system like Windows or Linux. Instead, it acts as a communication bridge that allows all the different parts of a robot-like cameras, motors, and AI brains, to talk to each other easily. It provides pre-built libraries and tools so you don't have to write everything from scratch.
@@ -578,7 +579,6 @@ Inside the **Tactigon Shapes** web page, you will find a **Camera Icon**. Clicki
 
 - **Operating System:** Native **Ubuntu** is recommended. However, it is fully compatible with Windows using **WSL2** (Windows Subsystem for Linux), provided you share the USB camera correctly.
 - **Docker & Docker Compose:** To run everything in isolated containers.
-- **Vulcanexus (ROS 2 Jazzy):** The project is built on top of *Vulcanexus*, a specialized distribution of ROS 2 Jazzy that comes pre-configured with essential development tools, making the deployment much easier.
 - **Hardware:** A standard USB webcam or integrated laptop camera.
 
 *(For WSL users only: You must use the `usbipd-win` tool in PowerShell to pass your physical camera from Windows to the WSL environment, for more info about this, check the [Prerequisites](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#windows-subsystem-for-linux-wsl) page in the Tactigon Shape wiki).*
