@@ -610,15 +610,7 @@ TACTIGON-SHAPE/
 └── ... (other tactigon-shape files)
 ```
 
-#### --- The Node (`nodes/camera_tracking`)
-
-The core of the logic lives here. To build this robust system, we used:
-
-- **OpenCV (`cv2`):** For image processing and drawing the debug elements.
-- **ROS 2 `usb_cam` driver:** Chosen over standard drivers because of its excellent support for compressed MJPEG streams, which ensures widespread compatibility and smooth framerates even on WSL/Virtual Machines.
-- **Google MediaPipe (Tasks API):** The latest AI engine for hand tracking. We specifically configured the Dockerfile to use Python 3.12 with a locked `numpy < 2.0.0` environment to guarantee stability with MediaPipe's dependencies.
-
-#### --- Custom Messages (`msgs/camera_tracking_msgs`)
+#### Custom Messages (`msgs/camera_tracking_msgs`)
 
 Standard ROS 2 doesn't have a message type for "Markers". So, we created our own package to describe exactly what the AI sees:
 
@@ -630,6 +622,14 @@ Standard ROS 2 doesn't have a message type for "Markers". So, we created our own
   - `Point2D p1, p2, p3, p4` (The 4 corners of the square)
 - **`MarkerList`**:
   - `Marker[] markers` (An array of all visible markers)
+
+#### The Node (`nodes/camera_tracking`)
+
+The core of the logic lives here. To build this robust system, we used:
+
+- **OpenCV (`cv2`):** For image processing and drawing the debug elements.
+- **ROS 2 `usb_cam` driver:** Chosen over standard drivers because of its excellent support for compressed MJPEG streams, which ensures widespread compatibility and smooth framerates even on WSL/Virtual Machines.
+- **Google MediaPipe (Tasks API):** The latest AI engine for hand tracking. We specifically configured the Dockerfile to use Python 3.12 with a locked `numpy < 2.0.0` environment to guarantee stability with MediaPipe's dependencies.
 
 ---
 
