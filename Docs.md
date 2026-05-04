@@ -533,6 +533,237 @@ This example shows you that we create an alarm for "test device" by updating the
 
 https://github.com/user-attachments/assets/f9e353db-4cce-4823-a488-74bce78ce78f
 
+
+# ROS 2 (Robot Operating System)
+
+ROS 2 is a framework designed to help developers build and manage robotic applications. Despite its name, it is not a real operating system like Windows or Linux. Instead, it acts as a communication bridge that allows all the different parts of a robot-like cameras, motors, and AI brains, to talk to each other easily. It provides pre-built libraries and tools so you don't have to write everything from scratch.
+
+In short, ROS 2 is a powerful system that connects a robot's hardware and software together, making it easier to build smart and complex machines.
+
+To make working with ROS 2 even easier, this project uses Vulcanexus. Vulcanexus is a specialized, "all-in-one" distribution of ROS 2 created by eProsima. Normally, setting up ROS 2 can be complicated because you have to manually install and configure many different communication tools. Vulcanexus solves this by coming pre-packaged with the best communication engine (called Fast DDS) and essential development tools ready to use right out of the box.
+
+In short, Vulcanexus is a ready-to-use version of ROS 2 that makes setting up, developing, and running robotic applications faster and much more stable.
+
+## What is a ROS 2 Node?
+
+Imagine you are building a robot with LEGO bricks. In the world of **ROS 2 (Robot Operating System)**, each "brick" is a **Node**.
+
+- One node might control the wheels.
+  
+- One node might read a sensor.
+  
+- Our node handles the "Eyes" (the camera).
+  
+
+Nodes talk to each other by sending messages on **Topics** (like radio channels). This project is designed to be one "brick" in a larger system, providing vision and intelligence to your robot.
+
+## What does the Camera Tracking Node do?
+
+This project is an AI-powered vision system. It combines two powerful technologies:
+
+1. **MediaPipe AI:** It recognizes your hand and calculates the exact position of your fingers in 3D space.
+2. **ArUco Markers:** These are special square patterns (like QR codes) that the camera can identify.
+
+So by combining these two things, when you point your index finger at a specific Marker, the system understands what you are pointing at and sends this information to a specific topic.
+
+---
+
+### Streaming Interface Integration
+
+To make this project more user-friendly, we added a **Web Stream** feature. 
+Inside the **Tactigon Shapes** web page, you will find a **Camera Icon**. Clicking it opens a page where you can choose which live feed to watch. One is `/image_raw` which, as the name says, will shows the raw, untouched, feed from the camera. The other live feed combines the raw feed with the marker and index detection, showing colored dots on your hand and green boxes around the detected markers. This is very useful to position the camera and check if the marker or fingers get detected.
+
+---
+
+### Prerequisites
+
+- **Operating System:** Native **Ubuntu** is recommended. However, it is fully compatible with Windows using **WSL2** (Windows Subsystem for Linux), provided you share the USB camera correctly.
+- **Docker & Docker Compose:** To run everything in isolated containers.
+- **Hardware:** A standard USB webcam or integrated laptop camera.
+
+*(For WSL users only: You must use the `usbipd-win` tool in PowerShell to pass your physical camera from Windows to the WSL environment, for more info about this, check the [Prerequisites](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#windows-subsystem-for-linux-wsl) page in the Tactigon Shape wiki).*
+
+---
+
+### Folder Structure & Technology Stack
+
+The project is integrated inside the main `TACTIGON-SHAPE` directory under the `ros` folder:
+
+```text
+TACTIGON-SHAPE/
+├── ros/
+│   ├── msgs/                  # Custom ROS 2 message definitions
+│   │   └── camera_tracking_msgs/
+│   │       ├── msg/
+│   │       │   ├── Point2D.msg
+│   │       │   ├── Marker.msg
+│   │       │   └── MarkerList.msg
+│   │       └── CMakeLists.txt & package.xml
+│   │
+│   └── nodes/                 # ROS 2 Nodes source code
+│       └── camera_tracking/
+│           └── camera_tracking/
+│           │   ├── main.py
+│           │   ├── models.py
+│           │   └── node.py
+│           └── Dockerfile, entrypoint.sh, camera_tracking.json, etc.
+└── ... (other tactigon-shape files)
+```
+
+#### Custom Messages (`msgs/camera_tracking_msgs`)
+
+Standard ROS 2 doesn't have a message type for "Markers". So, we created our own package to describe exactly what the AI sees:
+
+- **`Point2D`**: Represents a single coordinate on the screen.
+  - `int32 x`
+  - `int32 y`
+- **`Marker`**: Represents a detected ArUco square.
+  - `uint32 id` (The number inside the ArUco)
+  - `Point2D p1, p2, p3, p4` (The 4 corners of the square)
+- **`MarkerList`**:
+  - `Marker[] markers` (An array of all visible markers)
+
+#### The Node (`nodes/camera_tracking`)
+
+The core of the logic lives here. To build this robust system, we used:
+
+- **OpenCV (`cv2`):** For image processing and drawing the debug elements.
+- **ROS 2 `usb_cam` driver:** Chosen over standard drivers because of its excellent support for compressed MJPEG streams, which ensures widespread compatibility and smooth framerates even on WSL/Virtual Machines.
+- **Google MediaPipe (Tasks API):** The latest AI engine for hand tracking. We specifically configured the Dockerfile to use Python 3.12 with a locked `numpy < 2.0.0` environment to guarantee stability with MediaPipe's dependencies.
+
+---
+
+### Configuration
+
+You can customize the node's behavior using the `camera_tracking.json` file.
+
+```json
+{
+    "debug": true,
+    "camera_topic": "/image_raw",
+    "tracking_topic": "/camera_tracking/image",
+    "marker_topic": "/camera_tracking/markers",
+    "pointing_topic": "/camera_tracking/pointing",
+    "marker_definition": "ARUCO_4X4_100",
+    "marker_detection_margin": 50
+}
+```
+
+With this configuration you can easily remap the inputs/outputs without touching the code.
+
+- **Topics:** Think of these as the "names of the radio stations" where the data is being broadcast.
+  
+  *Warning: Changing the `camera_topic` from `"/image_raw"` will cause errors.*
+  
+- **Marker Definition:** Defines the types of markers or QR codes being used.
+  
+- **Margin (`50`):** Adds a virtual "padding" around the marker. It makes it easier to trigger the interaction even if your finger is slightly outside the physical printed border.
+  
+
+---
+
+### ROS Topics (Inputs and Outputs)
+
+| Topic Name | Type | Direction | Description |
+| --- | --- | --- | --- |
+| `/image_raw` | `sensor_msgs/Image` | **INPUT** | The raw video from the webcam. |
+| `/camera_tracking/markers` | `MarkerList` | **OUTPUT** | List of all visible markers and their coordinates. |
+| `/camera_tracking/pointing` | `Marker` | **OUTPUT** | Emitted ONLY when the user's index finger is pointing inside a marker area. |
+| `/camera_tracking/image` | `sensor_msgs/Image` | **OUTPUT** | The visual debug stream (used by the Web UI). |
+
+---
+
+### Tactigon-Shape ROS2 Message Integration
+
+To allow the main application to understand our new custom messages, we updated the central registry in `tactigon-shape/modules/ros2/models.py`:
+
+```python
+# We added our custom types to the system
+CameraTrackingMessageTypes = Point2D | Marker | MarkerList
+
+# The main list now includes them
+RosMessageTypes = StrMessageTypes | InterfacesMessageTypes | CameraTrackingMessageTypes 
+
+def get_message_type_by_name(name: str) -> RosMessageTypes:
+    type_index =[t.__name__ for t in RosMessageTypes.__args__].index(name)    
+    return RosMessageTypes.__args__[type_index]
+```
+
+**Why did we do this?** 
+The web interface talks to the Python backend using strings (text). This function acts as a translator: if the web UI requests to listen to "Marker", this code translates the string into the actual Python Class, allowing the ROS 2 system to subscribe to our custom topics correctly.
+
+---
+
+### Example Exercise: Controlling a Robotic Arm
+
+To show the true power of this system, we created a shape macro that controls a robotic arm.
+
+<img width="1200" alt="stitched-image-2" src="https://github.com/user-attachments/assets/d8bf5190-f43e-4d2b-857d-2d57b2c22caf" />
+
+#### The Core Logic (State Machine)
+
+The goal of this exercise is to make the robot move objects between a right and left position, controlled entirely by your finger.
+
+The robot operates using a simple **State Machine** based on a variable called `holding`
+
+1. The arm starts in an empty state (`holding` = `false`).
+  
+2. We point at a marker (id0 = Right, id1 = Left) to tell the robot where to pick up an object.
+  
+3. Once picked up, the robot switches to the full state (`holding` = `true`).
+  
+4. We point at a marker again (0 or 1) to tell the robot where to drop the object.
+  
+5. After dropping it, the state goes back to empty (`holding` = `false`), and the cycle repeats.
+  
+
+#### Macro-Blocks Breakdown
+
+Looking at the full shape, we can divide the program into three main blocks:
+
+##### 1. Setup Block (Initialization)
+
+When the program starts, this block prepares the robot. It opens the gripper, moves the arm to a safe "home" position (x: 0, y: 10, z: 5), closes the gripper, and sets the starting state: `holding` = `false`.
+
+##### 2. The ROS Listener Block (On topic)
+
+This block is the bridge between our AI Camera Node and the Robot.
+
+- It constantly listens to the `/camera_tracking/pointing` topic.
+  
+- When you point at a marker, it receives the message payload, which should be something like this:
+  
+
+```json
+   {
+       'id': 0,
+       'p1': camera_tracking_msgs.msg.Point2D(x=218, y=199),
+       'p2': camera_tracking_msgs.msg.Point2D(x=172, y=201),
+       'p3': camera_tracking_msgs.msg.Point2D(x=174, y=156),
+       'p4': camera_tracking_msgs.msg.Point2D(x=220, y=156)
+   }
+```
+
+- It extracts the id of the marker (e.g., 0 or 1) and saves it into a variable called `marker_pointed_id`.
+
+##### 3. The Main Loop Block (Action)
+
+This block runs continuously and executes actions based on the `holding` state and the `marker_pointed_id`.
+
+- **Phase A - Picking up (if not `holding`):**  
+  If the hand is empty and the user points at Marker 0, the robot moves to the right coordinates (-200, 50, 0), grabs the object, and returns to the home position. It then sets `holding`= true. (The same happens for Marker 1 on the left, with the opposite X coordinates).
+  
+- **Phase B - Dropping (else if `holding`):**  
+  If the hand is holding something and the user points at Marker 0, the robot moves to the right, opens the gripper to drop the object, and goes back home. It then sets `holding` = `false`. (The same happens for Marker 1 on the left, with the opposite X coordinates).
+  
+
+**Note:**  
+After every pickup or drop action, the program sets `marker_pointed_id` to 999. This is a "dummy" value used to reset the memory. It prevents the robot from getting stuck in an infinite loop of repeating the same action.
+
+Here's a quick video of the exercise working:
+
+**VIDEO QUA**
+
 # How to run Tactigon Shapes using Docker
 
 ### Prerequisites
