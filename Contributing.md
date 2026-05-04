@@ -338,7 +338,6 @@ function defineCustomMathGenerators() {
 
 Restart the project, drag your new blocks into the workspace, attach values, and run the shape to verify everything works.
 
-
 ---
 
 ### Demo Video
