@@ -344,6 +344,12 @@ Restart the project, drag your new blocks into the workspace, attach values, and
 
 Here's a video walkthrough showing the full process of creating a custom block in Tactigon Shapes:
 
+- [Part 1 — Setup, fork, and Docker configuration](videos/Creazione%20dei%20blocchi%20con%20sottotitoli%20def%20parte%201_1.mp4)
+- [Part 2 — Designing the block in Blockly and registering it](videos/Creazione%20dei%20blocchi%20con%20sottotitoli%20def%20parte%201_2.mp4)
+- [Part 3 — Writing the Python logic and testing](videos/Creazione%20dei%20blocchi%20con%20sottotitoli%20def%20parte%201_3.mp4)
+
+> Click each link to download or view the video in your browser.
+
 ---
 
 ## Exercises
