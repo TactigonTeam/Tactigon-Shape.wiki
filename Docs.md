@@ -693,6 +693,13 @@ def get_message_type_by_name(name: str) -> RosMessageTypes:
 The web interface talks to the Python backend using strings (text). This function acts as a translator: if the web UI requests to listen to "Marker", this code translates the string into the actual Python Class, allowing the ROS 2 system to subscribe to our custom topics correctly.
 
 ---
+### The On Topic Block (Subscribe)
+The On topic block is an "Event Listener." It waits for a specific message to arrive from the ROS 2 network before triggering an action.
+
+#### How does it works:
+- Topic & Type: You define the "channel" (Topic) to listen to and the message format (Type).
+- Payload: When a message arrives, the block stores all its data into a dictionary variable called the payload (JSON).
+- Extraction: You use the "Get item" block to pick specific values from the payload and save them into variables for your program.
 
 ### Example Exercise: Controlling a Robotic Arm
 
@@ -763,6 +770,70 @@ After every pickup or drop action, the program sets `marker_pointed_id` to 999. 
 Here's a quick video of the exercise working:
 
 https://github.com/user-attachments/assets/098b3e01-dd7f-48f9-9087-6b9501976a54
+
+## The Publish Block
+
+The **Publish** block is the tool that allows your program to "talk" to the rest of the robotic world.
+
+- **Topic (Channel):** Think of a topic as a radio station (e.g., `/test`). The block broadcasts on that frequency. Anyone "tuned in" to that specific name will receive the information.
+  
+- **Message Type:** This defines *what* kind of data we are sending. In this exercise, we use a **String**, which is simply a piece of text.
+  
+- **Data (Content):** This is the actual message being sent (e.g., `"Hello World!"`).
+
+<img width="609" height="446" alt="Screenshot 2026-05-07 102845" src="https://github.com/user-attachments/assets/f6376704-d13a-41dd-986c-ce91401be87d" />
+
+---
+
+### How to subscribe to the topic:
+
+Since we need to use Vulcanexus/ROS2 we have two choices to activate the environment:
+
+#### 1. Docker (Quick & Easy)
+
+To see the messages being sent by your blocks, open a terminal on your PC and enter this command:
+
+```bash
+docker exec -it tactigon-shapes bash
+```
+
+You can skip the Full Installation and go to the environment activation.
+
+#### 2. Full Guide & Installation (Longer but works everywhere on the PC)
+
+If you want to replicate this environment on your local PC without using Docker, you need to install **Vulcanexus Jazzy** (based on ROS 2).
+
+- **Official Guide Link:** [Vulcanexus Installation](https://docs.vulcanexus.org/en/latest/rst/installation/linux_binary_installation.html) (if you use a different version like `Kilted` or `Humble` remember to replace the name during the installation)
+
+---
+
+#### Activate the Vulcanexus environment
+
+Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the topic:
+
+1. Activate ROS 2:
+  
+  ```bash
+  source /opt/vulcanexus/jazzy/setup.bash
+  ```
+  
+2. If you have to listen to **custom** messages *(like with camera_tracking)* you **must** build your packages with `colcon` and source the message definition:
+  
+  ```bash
+  # Example
+  colcon build --packages-select camera_tracking_msgs
+  
+  source install/setup.bash
+  ```
+  
+3. Start Listening (Subscribe):
+  
+  ```bash
+  ros2 topic echo /test
+  ```
+  
+4. Now you're listening to the `/test` topic, run the exercise on Shape to see the messages appear in your terminal.
+
 
 # How to run Tactigon Shapes using Docker
 
