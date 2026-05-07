@@ -762,7 +762,7 @@ After every pickup or drop action, the program sets `marker_pointed_id` to 999. 
 
 Here's a quick video of the exercise working:
 
-**VIDEO QUA**
+https://github.com/user-attachments/assets/759a6d25-20d9-4b21-9dfd-03942d7e97bc
 
 # How to run Tactigon Shapes using Docker
 
