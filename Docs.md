@@ -834,6 +834,205 @@ Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the t
   
 4. Now you're listening to the `/test` topic, run the exercise on Shape to see the messages appear in your terminal.
 
+## ADDING NODES FROM SHAPE
+
+This section provides a comprehensive overview of creating, configuring, and deploying custom ROS 2 nodes within the Tactigon-Shape ecosystem using Docker.
+
+### 1. Package Folder Structure
+
+In ROS 2 (Python), the directory structure is strictly defined. To create a package named `my_package`, follow this exact layout:
+
+```text
+tactigon-shape/                          # Project Root
+└─ tactigon_shapes/
+    └─ modules/
+        └─ ros2/
+            └─ packages/                # Container for all custom ROS 2 packages
+                └─ my_package/          # Your specific package folder
+                   ├─ package.xml      # Metadata and dependencies
+                   ├─ setup.py         # Installation instructions for Python/ROS
+                   ├─ setup.cfg        # Configuration for script executables
+                   ├─ resource/
+                   │   └─ my_package   # Empty file (marker for the colcon build system)
+                   └─ my_package/      # Internal Source folder (must match package name)
+                       ├─ __init__.py  # Empty file (Python package marker)
+                       └─ my_node.py   # THE MAIN PYTHON SOURCE CODE
+```
+
+---
+
+### 2. Configuration File Templates
+
+#### `package.xml`
+
+Defines the dependencies. Without these, the node will fail to communicate with other components.
+
+```xml
+<?xml version="1.0"?>
+<package format="3">
+  <name>my_package</name>     <!-- MUST be the same name of your package -->
+  <version>0.0.0</version>
+  <description>Custom ROS 2 node for Tactigon Shape</description>
+  <maintainer email="dev@nextind.eu">Developer</maintainer>
+  <license>TODO: License declaration</license>
+
+  <depend>rclpy</depend>      <!-- ROS 2 Python Library -->
+  <depend>std_msgs</depend>   <!-- Standard message types (String, Int, etc) -->
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
+```
+
+#### `setup.py`
+
+The "bridge" that maps the command-line name to your Python script.
+
+```python
+from setuptools import find_packages, setup
+
+package_name = 'my_package' # MUST be the same name of your package
+
+setup(
+    name=package_name,
+    version='0.0.0',
+    packages=find_packages(include=[package_name, package_name + '.*']),
+    data_files=[
+        ('share/ament_index/resource_index/packages', ['resource/' + package_name]),
+        ('share/' + package_name, ['package.xml']),
+    ],
+    install_requires=['setuptools'],
+    zip_safe=True,
+    entry_points={
+        'console_scripts': [
+            'my_node = my_package.my_node:main', # COMMAND_NAME = FOLDER.FILE:FUNCTION
+        ],
+    },
+)
+```
+
+#### `setup.cfg` (change "my_package" with you package's name)
+
+```cfg
+[develop]
+script_dir=$base/lib/my_package
+[install]
+install_scripts=$base/lib/my_package
+```
+
+---
+
+### 3. The "Brain": Python Node Logic (`my_node.py`)
+
+This template demonstrates a **Reactive Node**: it listens for commands from Shape and publishes a response.
+
+```python
+import rclpy
+from rclpy.node import Node
+from std_msgs.msg import String
+
+class MyNode(Node):
+    def __init__(self):
+        super().__init__('my_node') # Node name registered in the ROS graph
+
+        # PUBLISHER: The node sends data here
+        self.publisher_ = self.create_publisher(String, '/my_topic', 10)
+
+        # SUBSCRIBER: The node listens to Shape commands here
+        self.subscription = self.create_subscription(
+            String, 
+            '/shape_command', 
+            self.listener_callback, 
+            10)
+
+    def listener_callback(self, msg):
+        """This function executes whenever Shape publishes a message"""
+        command = msg.data.lower()
+        response = String()
+
+        if command == "on":
+            response.data = "SYSTEM ACTIVATED: Engines Ready"
+        elif command == "off":
+            response.data = "SYSTEM DEACTIVATED: Standby"
+        else:
+            response.data = f"Received: {command}. Waiting for valid command..."
+
+        self.publisher_.publish(response) # Send the response back to Shape
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = MyNode()
+    rclpy.spin(node) # Keeps the node alive and spinning
+    rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+```
+
+---
+
+### 4. Dockerfile Modifications
+
+For Shape to "see" and execute your node, the package must be compiled **during the Docker image build process**.
+
+**Key adjustments in your Dockerfile:**
+
+```dockerfile
+# 1. Copy your custom package into the container BEFORE the build
+COPY tactigon_shapes/modules/ros2/packages/my_package /app/my_package
+
+# 2. Run the ROS build (colcon). Sourcing the base ROS environment is mandatory.
+RUN source /opt/vulcanexus/jazzy/setup.bash && colcon build
+
+# 3. The final CMD must source the local 'install' folder to register your package
+CMD ["/bin/bash", "-c", "source /app/install/setup.bash && exec python3 -m tactigon_shapes ..."]
+```
+
+---
+
+### 5. Shape UI Configuration
+
+Before using the blocks, you must register the node in the "ROS 2" dialog (⌘ symbol):
+
+1. Click **"Add ROS 2 Node"**.
+2. **ROS 2 Package:** Enter the exact package name (`my_package`).
+3. **ROS 2 Node:** Enter the executable name defined in `setup.py` (`my_node`).
+4. **Parameter file (.yaml):** Select a `.yaml` configuration file.
+  
+  ```yaml
+  # Example
+  my_node:
+    ros__parameters:
+      default_value: 1
+  ```
+  
+---
+
+### 6. Example Exercise
+
+<img width="1044" height="969" alt="Screenshot 2026-05-07 173017" src="https://github.com/user-attachments/assets/253cddd3-000c-436b-9bac-e9cc892196e5" />
+
+The program shown in the screenshot implements a **Cyclic State Machine** between the Shape frontend and the ROS 2 backend.
+
+#### A. Setup Block
+
+- Initializes a local variable `ON` to `false`.
+- **ros2 run block:** This is the trigger. It tells the Shape backend to execute the command `ros2 run my_package my_node`. Without this, the Python node remains dormant.
+
+#### B. Event Block (On Topic)
+
+- Asynchronously listens to the topic `/my_topic` (the node's output).
+- Whenever the Python node publishes data, Shape captures it and displays it in the **Debug** console via the `payload` variable.
+
+#### C. Loop Block (Main Logic)
+
+The loop creates a toggling mechanism:
+
+1. **OFF State (if not ON):** Publishes the string `"off"` to `/shape_command` exactly **50 times**. It then toggles the `ON` variable to `true`.
+2. **ON State (else if ON):** Publishes the string `"on"` to `/shape_command` exactly **50 times**, then resets `ON` to `false`.
+3. **Result:** This creates a continuous test where the Python node receives bursts of commands, processes them, and sends confirmation messages back to Shape's debug window.
 
 # How to run Tactigon Shapes using Docker
 
