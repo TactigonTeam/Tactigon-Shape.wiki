@@ -257,7 +257,7 @@ function loadCustomMathBlocks() {
 
 After saving, restart the project — you'll see the new category and the new blocks in the workspace.
 
-
+<img width="745" height="540" alt="immagine_1" src="https://github.com/user-attachments/assets/88637bd1-7d87-47d5-aa88-7c7b3e99c951" />
 
 #### Step 4 — Write the Python Logic
 
