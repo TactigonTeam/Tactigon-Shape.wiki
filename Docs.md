@@ -834,6 +834,31 @@ Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the t
   
 4. Now you're listening to the `/test` topic, run the exercise on Shape to see the messages appear in your terminal.
 
+## ROS 2 Discovery Blocks
+
+The **Discovery Blocks** allow users to inspect the ROS 2 network in real-time. They are 
+essential for verifying that your nodes are running correctly and that 
+communication channels (topics) are active.
+
+### 1. List ROS2 Topics
+
+- **Function:** This block queries the ROS 2 network and returns a list of all currently active communication channels and their respective message type.
+  
+- **Return Value:** An **Array of Arrays** [[Topic1, TypeA], [Topic2, TypeB], ...]
+  
+- **Usage:** Use this to check if a specific sensor or node is successfully publishing data.
+  
+
+### 2. List ROS2 Nodes
+
+- **Function:** This block retrieves the names of all active processes (nodes) currently connected to the ROS 2 graph.
+  
+- **Return Value:** An **Array of Strings** (e.g., ['CameraTrackingNode', 'web_video_server', 'ShapeNode']).
+  
+- **Usage:** Use this to confirm that your custom nodes (or external nodes like camera drivers) have started correctly.
+  
+<img width="1588" alt="Screenshot 2026-05-08 171034" src="https://github.com/user-attachments/assets/8e135d16-6e15-45a7-80bd-5b6cb0c5e148" />
+
 ## Adding Nodes From Shape
 
 This section provides a comprehensive overview of creating, configuring, and deploying custom ROS 2 nodes within the Tactigon-Shape ecosystem using Docker.
