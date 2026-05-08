@@ -857,7 +857,7 @@ communication channels (topics) are active.
   
 - **Usage:** Use this to confirm that your custom nodes (or external nodes like camera drivers) have started correctly.
   
-<img width="1588" alt="Screenshot 2026-05-08 171034" src="https://github.com/user-attachments/assets/8e135d16-6e15-45a7-80bd-5b6cb0c5e148" />
+<img width="1587" alt="Screenshot 2026-05-08 171854" src="https://github.com/user-attachments/assets/4e58f839-c209-4cc2-a91d-527711b7764d" />
 
 ## Adding Nodes From Shape
 
