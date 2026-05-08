@@ -834,11 +834,11 @@ Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the t
   
 4. Now you're listening to the `/test` topic, run the exercise on Shape to see the messages appear in your terminal.
 
-## ADDING NODES FROM SHAPE
+## Adding Nodes From Shape
 
 This section provides a comprehensive overview of creating, configuring, and deploying custom ROS 2 nodes within the Tactigon-Shape ecosystem using Docker.
 
-### 1. Package Folder Structure
+### Package Folder Structure
 
 In ROS 2 (Python), the directory structure is strictly defined. To create a package named `my_package`, follow this exact layout:
 
@@ -861,7 +861,7 @@ tactigon-shape/                          # Project Root
 
 ---
 
-### 2. Configuration File Templates
+### Configuration File Templates
 
 #### `package.xml`
 
@@ -923,7 +923,7 @@ install_scripts=$base/lib/my_package
 
 ---
 
-### 3. The "Brain": Python Node Logic (`my_node.py`)
+### The "Brain": Python Node Logic (`my_node.py`)
 
 This template demonstrates a **Reactive Node**: it listens for commands from Shape and publishes a response.
 
@@ -973,7 +973,7 @@ if __name__ == '__main__':
 
 ---
 
-### 4. Dockerfile Modifications
+### Dockerfile Modifications
 
 For Shape to "see" and execute your node, the package must be compiled **during the Docker image build process**.
 
@@ -992,7 +992,7 @@ CMD ["/bin/bash", "-c", "source /app/install/setup.bash && exec python3 -m tacti
 
 ---
 
-### 5. Shape UI Configuration
+### Shape UI Configuration
 
 Before using the blocks, you must register the node in the "ROS 2" dialog (⌘ symbol):
 
@@ -1010,7 +1010,7 @@ Before using the blocks, you must register the node in the "ROS 2" dialog (⌘ s
   
 ---
 
-### 6. Example Exercise
+### Example Exercise
 
 <img width="1044" height="969" alt="Screenshot 2026-05-07 173017" src="https://github.com/user-attachments/assets/253cddd3-000c-436b-9bac-e9cc892196e5" />
 
