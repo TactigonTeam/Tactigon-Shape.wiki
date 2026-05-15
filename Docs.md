@@ -872,11 +872,12 @@ tactigon-shape/                          # Project Root
 └─ tactigon_shapes/
     └─ modules/
         └─ ros2/
-            └─ packages/                # Container for all custom ROS 2 packages
-                └─ my_package/          # Your specific package folder
+            └─ packages/               # Container for all custom ROS 2 packages
+                └─ my_package/         # Your specific package folder
                    ├─ package.xml      # Metadata and dependencies
                    ├─ setup.py         # Installation instructions for Python/ROS
                    ├─ setup.cfg        # Configuration for script executables
+                   ├─ config.yaml      # Yaml configuration file
                    ├─ resource/
                    │   └─ my_package   # Empty file (marker for the colcon build system)
                    └─ my_package/      # Internal Source folder (must match package name)
@@ -944,6 +945,14 @@ setup(
 script_dir=$base/lib/my_package
 [install]
 install_scripts=$base/lib/my_package
+```
+#### `config.yaml`
+
+```yaml
+# Example
+my_node:
+  ros__parameters:
+    default_value: 1
 ```
 
 ---
@@ -1024,14 +1033,7 @@ Before using the blocks, you must register the node in the "ROS 2" dialog (⌘ s
 1. Click **"Add ROS 2 Node"**.
 2. **ROS 2 Package:** Enter the exact package name (`my_package`).
 3. **ROS 2 Node:** Enter the executable name defined in `setup.py` (`my_node`).
-4. **Parameter file (.yaml):** Select a `.yaml` configuration file.
-  
-  ```yaml
-  # Example
-  my_node:
-    ros__parameters:
-      default_value: 1
-  ```
+4. **Parameter file (.yaml):** Select the `config.yaml` you wrote before.
   
 ---
 
