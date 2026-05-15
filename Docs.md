@@ -836,28 +836,47 @@ Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the t
 
 ## ROS 2 Discovery Blocks
 
-The **Discovery Blocks** allow users to inspect the ROS 2 network in real-time. They are 
-essential for verifying that your nodes are running correctly and that 
-communication channels (topics) are active.
+The Discovery Blocks allow users to inspect and synchronize with the ROS 2 network in real-time. These blocks use an **asynchronous background cache** that updates every 20ms, ensuring that your program never freezes while waiting for network information.
 
-### 1. List ROS2 Topics
+### 1. ROS 2 Network is Ready?
 
-- **Function:** This block queries the ROS 2 network and returns a list of all currently active communication channels and their respective message type.
+- **Function:** This block checks if the ROS 2 network has successfully discovered 
+  external entities (like a camera container or a robot driver). It 
+  distinguishes between internal system entities and external ones.
   
-- **Return Value:** An **Array of Arrays** [[Topic1, TypeA], [Topic2, TypeB], ...]
+- **Return Value:** **Boolean** (True or False).
   
-- **Usage:** Use this to check if a specific sensor or node is successfully publishing data.
+- **Logic & Fail-safe:**
   
+  - It returns False as long as only the default internal entities (e.g., ShapeNode, /rosout) are detected.
+    
+  - It returns True as soon as at least one external node or topic is discovered.
+    
+  - **Timeout:** If no external entities are found after **5 seconds**, the block will force a True result. This is a safety feature to prevent the program from getting stuck in an infinite loop if a sensor is offline.
+    
+- **Usage:** Place this block inside a While loop at the beginning of your **Setup** block. This ensures your script waits for the hardware to connect before proceeding.
 
-### 2. List ROS2 Nodes
+### 2. List ROS 2 Topics
+
+- **Function:** This block queries the background cache and returns a list of all 
+  currently active communication channels and their respective message 
+  types.
+  
+- **Return Value:** **Array of Arrays** [[Topic1, TypeA], [Topic2, TypeB], ...]
+  
+- **Real-time Updates:** Because the discovery process runs continuously in the background, this list updates automatically. If a new node starts publishing while your program is running, the new topic will appear in the list almost instantly.
+  
+- **Usage:** Use this to verify that sensors or nodes are successfully broadcasting data.
+
+### 3. List ROS 2 Nodes
 
 - **Function:** This block retrieves the names of all active processes (nodes) currently connected to the ROS 2 graph.
   
-- **Return Value:** An **Array of Strings** (e.g., ['CameraTrackingNode', 'web_video_server', 'ShapeNode']).
+- **Return Value:** **Array of Strings** (e.g., ['CameraTrackingNode', 'web_video_server', 'ShapeNode']).
   
-- **Usage:** Use this to confirm that your custom nodes (or external nodes like camera drivers) have started correctly.
+- **Real-time Updates:** Just like with the Topics block, the discovery block runs in the background, updating the list of active nodes immediately.
   
-<img width="1587" alt="Screenshot 2026-05-08 171854" src="https://github.com/user-attachments/assets/4e58f839-c209-4cc2-a91d-527711b7764d" />
+- **Usage:** Use this to confirm that your custom nodes or external drivers have fully joined the network.
 
 ## Adding Nodes From Shape
 
