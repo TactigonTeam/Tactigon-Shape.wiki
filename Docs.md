@@ -588,26 +588,25 @@ Inside the **Tactigon Shapes** web page, you will find a **Camera Icon**. Clicki
 ### Folder Structure & Technology Stack
 
 The project is integrated inside the main `TACTIGON-SHAPE` directory under the `ros` folder:
-
 ```text
 TACTIGON-SHAPE/
-├── ros/
-│   ├── msgs/                  # Custom ROS 2 message definitions
-│   │   └── camera_tracking_msgs/
-│   │       ├── msg/
-│   │       │   ├── Point2D.msg
-│   │       │   ├── Marker.msg
-│   │       │   └── MarkerList.msg
-│   │       └── CMakeLists.txt & package.xml
-│   │
-│   └── nodes/                 # ROS 2 Nodes source code
-│       └── camera_tracking/
-│           └── camera_tracking/
-│           │   ├── main.py
-│           │   ├── models.py
-│           │   └── node.py
-│           └── Dockerfile, entrypoint.sh, camera_tracking.json, etc.
-└── ... (other tactigon-shape files)
+┣━ 📁 ros/
+┃  ┣━ 📁 msgs/                  # Custom ROS 2 message definitions
+┃  ┃  ┗━ 📁 camera_tracking_msgs/
+┃  ┃     ┣━ 📁 msg/
+┃  ┃     ┃  ┣━ 📄 Point2D.msg
+┃  ┃     ┃  ┣━ 📄 Marker.msg
+┃  ┃     ┃  ┗━ 📄 MarkerList.msg
+┃  ┃     ┗━ 📄 CMakeLists.txt & package.xml
+┃  ┃
+┃  ┗━ 📁 nodes/                 # ROS 2 Nodes source code
+┃     ┗━ 📁 camera_tracking/
+┃        ┣━ 📁 camera_tracking/
+┃        ┃  ┣━ 📄 main.py
+┃        ┃  ┣━ 📄 models.py
+┃        ┃  ┗━ 📄 node.py
+┃        ┗━ 📄 Dockerfile, entrypoint.sh, camera_tracking.json, etc.
+┗━ ... (other tactigon-shape files)
 ```
 
 #### Custom Messages (`msgs/camera_tracking_msgs`)
@@ -888,20 +887,20 @@ In ROS 2 (Python), the directory structure is strictly defined. To create a pack
 
 ```text
 tactigon-shape/                          # Project Root
-└─ tactigon_shapes/
-    └─ modules/
-        └─ ros2/
-            └─ packages/               # Container for all custom ROS 2 packages
-                └─ my_package/         # Your specific package folder
-                   ├─ package.xml      # Metadata and dependencies
-                   ├─ setup.py         # Installation instructions for Python/ROS
-                   ├─ setup.cfg        # Configuration for script executables
-                   ├─ config.yaml      # Yaml configuration file
-                   ├─ resource/
-                   │   └─ my_package   # Empty file (marker for the colcon build system)
-                   └─ my_package/      # Internal Source folder (must match package name)
-                       ├─ __init__.py  # Empty file (Python package marker)
-                       └─ my_node.py   # THE MAIN PYTHON SOURCE CODE
+┗━ 📁 tactigon_shapes/
+   ┗━ 📁 modules/
+      ┗━ 📁 ros2/
+         ┗━ 📁 packages/               # Container for all custom ROS 2 packages
+            ┗━ 📁 my_package/         # Your specific package folder
+               ┣━ 📄 package.xml      # Metadata and dependencies
+               ┣━ 📄 setup.py         # Installation instructions for Python/ROS
+               ┣━ 📄 setup.cfg        # Configuration for script executables
+               ┣━ 📄 config.yaml      # Yaml configuration file
+               ┣━ 📁 resource/
+               ┃  ┗━ 📄 my_package   # Empty file (marker for the colcon build system)
+               ┗━ 📁 my_package/      # Internal Source folder (must match package name)
+                  ┣━ 📄 __init__.py  # Empty file (Python package marker)
+                  ┗━ 📄 my_node.py   # THE MAIN PYTHON SOURCE CODE
 ```
 
 ---
