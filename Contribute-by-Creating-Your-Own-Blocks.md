@@ -32,7 +32,7 @@ We appreciate your interest in Tactigon Shapes! If you encounter any issues or h
 
 ---
 # Shapes logic
-### The logic of what happens behind a block is handled in shapes backend more specific in the modules as `tactigon_shapes\modules\<myModule>` and in `tactigon_shapes\modules\shapes`
+* The logic of what happens behind a block is handled in shapes backend more specific in the modules as `tactigon_shapes\modules\<myModule>` and in `tactigon_shapes\modules\shapes`
 
 Before diving in the creation of custom blocks, we have to distinguish the final outcome we are chasing.
 
