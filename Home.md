@@ -2,7 +2,7 @@ Welcome to the Tactigon Shape Wiki.
 
 # Content
 - [1. About Shape](https://github.com/TactigonTeam/Tactigon-Shape/wiki/About-Shape)
-- [2. Prerequisites:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#prerequisites)
+- [2. Prerequisites:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Prerequisites-and-installing)
   - [2.1 Linux](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#linux)
   - [2.1 Windows (WSL Conficuration)](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#windows-subsystem-for-linux-wsl)
   - [2.3 Install Shape](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Getting-Started#install-tactigon-shapes)
