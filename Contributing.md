@@ -1,5 +1,7 @@
 ## Contributing
-<C:\next_industries\projects\Shape\wiki\Tactigon-Shape.wiki\images\shape_structure.png>
+
+<img width="601" height="601" alt="shape_structure" src="https://github.com/user-attachments/assets/e477f23b-bc10-4da3-b544-3c60c40d66f5" />
+
 
 We welcome contributions from the community! Tactigon Shapes runs inside a Docker container, which is a self-contained environment with everything the application needs to run (Python, libraries, configurations). By default, the project downloads a pre-built image from the cloud (`nextdeveloper/tactigon-shapes`) — this is convenient for end users, but as a contributor you need Docker to build the image from your local code instead, otherwise your changes won't be visible.
 
