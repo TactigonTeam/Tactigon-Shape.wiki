@@ -87,7 +87,7 @@ Before doing the actual block there an important difference in the approach of c
    This second approach is logically the step that comes after creating a custom module, consequently it is addressed in both ways.
 ---
 
-# Custom Module Creation + Block creation   
+# How to create a Custom Module + Block creation   
 
 This guide will walk you through how to **add your own module** to the Tactigon Shape system.
 
