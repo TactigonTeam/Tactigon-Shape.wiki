@@ -24,3 +24,4 @@ Welcome to the Tactigon Shape Wiki.
 - [5. Contributing](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributings)   
   - [5.1 Creating Custom Block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributings) 
   - [5.2 Creating Custom Module](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-a-custom-module-in-tactigon-shape) 
+- [6. Contribute with blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks/_edit)
