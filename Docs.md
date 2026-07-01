@@ -1,5 +1,3 @@
-# About
-
 This section provides a comprehensive explanation of each block’s function and purpose, detailing not only what they do but also how they operate within the tactigon shape. We will explore their underlying mechanics, interactions, and overall role in the tactigon shape.
 
 ## Import and Export Shapes
