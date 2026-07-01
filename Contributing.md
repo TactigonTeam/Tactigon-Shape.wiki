@@ -37,8 +37,8 @@ We appreciate your interest in Tactigon Shapes! If you encounter any issues or h
 Before diving in the creation of custom blocks, we have to distinguish the final outcome we are chasing.
 
 The infrastructure of shapes is very structured: but to be able to get how the block flow works in the program you have to understand this logic:
-<img width="602" height="601" alt="shapes_structure_logic" src="https://github.com/user-attachments/assets/049f5284-874e-41f9-980e-5672709c76d2" />
 
+![image](https://github.com/user-attachments/assets/049f5284-874e-41f9-980e-5672709c76d2)
 
 * The Python logic with the function thah do specific action (for examples api calls) sits in `tactigon_shapes\modules\<myModule>`. The file in the modules have this functionality respectively:
    - `tactigon_shapes\modules\<myModule>\extension.py` Handles the python logic of what happens when we run a block in relation with the following files and sometimes for some specific usage to other outer files in the program.
