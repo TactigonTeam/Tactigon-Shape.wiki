@@ -22,5 +22,5 @@ Welcome to the Tactigon Shape Wiki.
   - [4.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)
   - [4.6 Final Project](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#final-project)  
 - [5. Contributing](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributings)   
-  - [5.1 Creating Custom Block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-custom-blocks) 
+  - [5.1 Creating Custom Block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributings) 
   - [5.2 Creating Custom Module](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contributing#creating-a-custom-module-in-tactigon-shape) 
