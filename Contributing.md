@@ -40,7 +40,7 @@ The infrastructure of shapes is very structured: but to be able to get how the b
 
 ![image](https://github.com/user-attachments/assets/049f5284-874e-41f9-980e-5672709c76d2)
 
-* The Python logic with the function thah do specific action (for examples api calls) sits in `tactigon_shapes\modules\<myModule>`. The file in the modules have this functionality respectively:
+* The Python logic with the functions that do specific action sits in `tactigon_shapes\modules\<myModule>`. The file in the modules have this functionality respectively:
    - `tactigon_shapes\modules\<myModule>\extension.py` Handles the python logic of what happens when we run a block in relation with the following files and sometimes for some specific usage to other outer files in the program.
    - `tactigon_shapes\modules\<myModule>\manager.py` ->  Core logic
    - `tactigon_shapes\modules\<myModule>\blueprint.py` -> Flask routes and link to Jinja UI files
