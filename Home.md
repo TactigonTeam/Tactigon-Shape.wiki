@@ -23,7 +23,7 @@ Welcome to the Tactigon Shape Wiki.
   - [4.5 IronBoy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#iron-boy)
   - [4.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Zion)
   - [4.6 Final Project](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#final-project)
-- [5. Contribute by Creating Your Own Blocks:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks)
+- [5. Contribute by Creating Your Own Blocks and Modules:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks)
   - [5.1 Contributing](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks#contributing)
   - [5.2 Shapes logic](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks#shapes-logic)
   - [5.3 Creating Custom Module With custom Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Contribute-by-Creating-Your-Own-Blocks#how-to-create-a-custom-module--block-creation)
