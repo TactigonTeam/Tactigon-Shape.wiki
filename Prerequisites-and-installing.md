@@ -4,7 +4,8 @@ In order to use Tactigon Shapes, the following prerequisites need to be observed
 
 ## Linux
 
-To set the required tools on your system, follow the steps below:
+Linux Prerequisites:
+
 - Hardware
   - CPU with AVX/FMA support
   - 8 Gb RAM
