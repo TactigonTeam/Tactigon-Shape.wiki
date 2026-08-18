@@ -1,4 +1,4 @@
- ### ## # # # ## ## ### ###[text](url)Welcome to the Tactigon Shape Wiki.
+ #### ## # # # ## ## ### ###[text](url)Welcome to the Tactigon Shape Wiki.
 
 # Content
 - [1. About Shape](https://github.com/TactigonTeam/Tactigon-Shape/wiki/About-Shape)
