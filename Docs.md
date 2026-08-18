@@ -1139,3 +1139,44 @@ Per utilizzare MQTT, è necessario un client MQTT. In questa guida viene utilizz
 
 After installation, open MQTTX and create a new connection. The configuration should look like this:
 
+![image](url)
+
+## EMQX Installation
+
+To enable communication between MQTTX and Tactigon Shape, an MQTT broker is required.This guide uses EMQX.
+
+[Download EMQX](https://www.emqx.com/en/downloads?utm_source=chatgpt.com)
+
+EMQX acts as the MQTT broker: it receives messages published by MQTT clients and forwards them to clients subscribed to the corresponding topic.
+
+![Broker](url)
+
+##Start Tactigon Shape
+Before starting Shape, check whether the Docker containers are running.
+
+Open a terminal and run:
+* docker ps
+
+If the containers are not running, navigate to the project folder:
+* ~/Downloads/Tactigon-Shape
+
+Start the containers:
+* docker compose up -d
+
+Check the containers again:
+* docker ps
+
+The list should contain the Shape service and, if configured in the project, the EMQX broker. For example:
+* emqx-enterprise
+* tactigon-shapes
+
+Open a web browser and go to:
+* http://localhost:5123
+
+Open the Edit section to access the Blockly workspace.
+
+
+
+
+
+
