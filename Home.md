@@ -15,7 +15,7 @@
   - [3.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
   - [3.6 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#iron-boy)
   - [3.7 Docker Setup](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-run-tactigon-shapes-using-docker)
-## - [3.8 MQTT Communication  
+  - [3.8 MQTT Communication](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#mqtt-communication)
 - [4. Usage Exercises:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
   - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
   - [4.2 Loops](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#Loops)
