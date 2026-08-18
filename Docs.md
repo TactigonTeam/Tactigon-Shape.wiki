@@ -1151,7 +1151,7 @@ EMQX acts as the MQTT broker: it receives messages published by MQTT clients and
 
 ![Broker](url)
 
-##Start Tactigon Shape
+## Start Tactigon Shape
 Before starting Shape, check whether the Docker containers are running.
 
 Open a terminal and run:
