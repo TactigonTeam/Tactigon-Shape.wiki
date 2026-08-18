@@ -1113,3 +1113,29 @@ We have created a file named docker-setup.sh - (Linux, macOS) to configure every
 4. **Final output**
     
     Once the container is up and running, you will see a URL in the terminal output. Open this URL in your browser to use the Tactigon Shape application.
+# MQTT Communication
+MQTT (Message Queuing Telemetry Transport) is a lightweight communication protocol designed to exchange messages between devices and applications over a network.
+
+MQTT uses a publish/subscribe communication model:
+* A publisher sends a message to a specific topic.
+* A subscriber listens to that topic and receives the messages.
+* A broker manages the communication between publishers and subscribers.
+## What is MQTT used for?
+MQTT is particularly useful for IoT and robotics applications, where different devices and software components need to exchange data.
+
+In Tactigon Shape, MQTT can be used to:
+* receive data from external devices;
+* send data from Shape to other applications;
+* exchange sensor data;
+* communicate with MQTT clients such as MQTTX;
+* connect Shape with services such as Zion through telemetry data.
+
+MQTT provides a simple way for Shape to send and receive data through a broker without requiring the communicating devices to connect directly to each other.
+
+## MQTTX configuration
+Per utilizzare MQTT, è necessario un client MQTT. In questa guida viene utilizzato MQTTX.
+
+[Download MQTTX](https://mqttx.app/downloads?utm_source=chatgpt.com)
+
+After installation, open MQTTX and create a new connection. The configuration should look like this:
+
