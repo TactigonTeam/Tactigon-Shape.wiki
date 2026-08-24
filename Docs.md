@@ -1154,12 +1154,17 @@ Topics can be organized into different levels using the / character.
 * robot/arm/position
 * shape/telemetry
 * test/prova_2
+
+### How to Subcribe to an MQTT Topic
+
 ## MQTTX configuration
 Per utilizzare MQTT, è necessario un client MQTT. In questa guida viene utilizzato MQTTX.
 
-[Download MQTTX](https://mqttx.app/downloads?utm_source=chatgpt.com)
-
 After installation, open MQTTX and create a new connection. The configuration should look like this:
+
+### How to Subcribe to an MQTT Topic
+
+[Screencast from 2026-08-24 10-43-43.webm](https://github.com/user-attachments/assets/050e912f-b256-4fbf-963f-93affc2b95bb)
 
 ## EMQX Installation
 
