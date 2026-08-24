@@ -359,7 +359,7 @@ Create a Tactigon Shape program that sends the following data in JSON format to 
 ### Hints:
 * Subscribe to the shape/test topic in MQTTX to verify the received message.
 
-This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1)
+This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-sending-json-data-to-mqtt)
 
 ## Exercise 2
 Create a Tactigon Shape program that receives data from the MQTT topic tactigon/test.
@@ -383,7 +383,7 @@ The program must check each value and display the corresponding message using De
 * Subscribe to the tactigon/test MQTT topic.
 * Retrieve the temperature, pressure, and humidity values from the received message.
 
-This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2)
+This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-receiving-and-processing-mqtt-data)
 ## Exercise 3
 Create a program in Tactigon Shape that retrieves the last telemetry from the NI300_TH_2 sensor and extracts the temperature value. Use an IF condition to check the extracted value: if the temperature is greater than 32°C, generate the message HIGH TEMPERATURE; otherwise, generate the message OK.
 
@@ -396,7 +396,7 @@ The result (HIGH TEMPERATURE or OK) must be published via MQTT to the shape/inpu
 2. The returned telemetry is a dictionary/object. You need to extract the value associated with the temperature key before performing the comparison.
 3. In MQTTX, subscribe to the shape/input topic before running the Shape program.
 
-This is the link for [solution to exercise 3](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-3)
+This is the link for [solution to exercise 3](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-3-sensor-telemetry-to-mqtt)
 
 
 
