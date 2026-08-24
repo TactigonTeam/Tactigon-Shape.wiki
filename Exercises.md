@@ -347,3 +347,51 @@ Hints:
 * Use [get device last telemetry block](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#get-device-last-telemetry) from Zion Api category
 * Select the right device. In this exercise, you can select the NI320_TILT_1 device
 * To test, you can rotate or change the position of the tiltmeter device. Once it changes, the Braccio device should move accordenly
+
+# MQTT
+## Exercise 1
+Create a Tactigon Shape program that sends the following data in JSON format to the MQTT topic shape/test:
+* Temperature: 28
+* Humidity: 53
+### Expected Result:
+<img width="584" height="111" alt="Screenshot from 2026-08-24 14-41-43" src="https://github.com/user-attachments/assets/73bb337b-aff0-48fb-a216-5bf48cca8c07" />
+
+### Hints:
+* Subscribe to the shape/test topic in MQTTX to verify the received message.
+
+## Exercise 2
+Create a Tactigon Shape program that receives data from the MQTT topic tactigon/test.
+The message contains the following values:
+* Temperature: 32
+* Pressure: 1100
+* Humidity: 72
+
+The program must check each value and display the corresponding message using Debug blocks.
+### Expected Result:
+* If temperature > 30 → ALERT: HIGH TEMPERATURE
+* Otherwise → OK
+* If pressure < 1000 → ALERT: LOW PRESSURE
+* Otherwise → OK
+* If humidity > 70 → ALERT: HIGH HUMIDITY
+* Otherwise → OK
+<img width="750" height="174" alt="Screenshot from 2026-08-24 14-49-06" src="https://github.com/user-attachments/assets/cff56fb3-8c2c-4da9-b664-b9ec38149aa7" />
+ 
+
+### Hints:
+* Subscribe to the tactigon/test MQTT topic.
+* Retrieve the temperature, pressure, and humidity values from the received message.
+
+## Exercise 3
+Create a program in Tactigon Shape that retrieves the last telemetry from the NI300_TH_2 sensor and extracts the temperature value. Use an IF condition to check the extracted value: if the temperature is greater than 32°C, generate the message HIGH TEMPERATURE; otherwise, generate the message OK.
+
+The result (HIGH TEMPERATURE or OK) must be published via MQTT to the shape/input topic.
+### Expected Result:
+<img width="505" height="101" alt="Screenshot from 2026-08-24 14-34-53" src="https://github.com/user-attachments/assets/c5998b81-3a6f-408a-b7ac-3ff0ec491e11" />
+
+### Hints
+1. Use the Zion/telemetry block to retrieve the last telemetry of the NI300_TH_2 device.
+2. The returned telemetry is a dictionary/object. You need to extract the value associated with the temperature key before performing the comparison.
+3. In MQTTX, subscribe to the shape/input topic before running the Shape program.
+
+
+
