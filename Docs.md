@@ -1204,15 +1204,15 @@ In MQTTX, subscribe to the following topic: shape/test
 
 2. Configure Tactigon Shape
 Create a program in Tactigon Shape that:
-* Connects to the MQTT broker.
-* Publishes a message to the shape/test topic.
-* Uses the following payload: "Hello from Zion"
+ * Connects to the MQTT broker.
+ * Publishes a message to the shape/test topic.
+ * Uses the following payload: "Hello from Zion"
 
 3. Test
 Run the program in Tactigon Shape.
 MQTTX should receive the following message:
-* Topic: shape/test
-* payload: Hello from Zion
+ * Topic: shape/test
+ * payload: Hello from Zion
 
 <img width="499" height="243" alt="Screenshot from 2026-08-24 11-16-17" src="https://github.com/user-attachments/assets/c92186c4-8e9b-4474-83a7-2c25bf322adf" />
 
@@ -1233,7 +1233,10 @@ Use the following payload: "Temperatura": 40
 Publish the message from MQTTX.
 Tactigon Shape should receive the message and display the payload in the Debug block: "Temperatura": 40
 
+
 <img width="692" height="170" alt="Screenshot from 2026-08-24 11-50-40" src="https://github.com/user-attachments/assets/734fd6b6-8c1b-4cef-a319-364eff33047f" />
+
+
 
 <img width="1131" height="138" alt="Screenshot from 2026-08-24 11-49-56" src="https://github.com/user-attachments/assets/8f47e4f0-1e45-4890-8945-646d558ffef2" />
 
