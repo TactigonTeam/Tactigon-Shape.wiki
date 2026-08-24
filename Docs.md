@@ -1149,7 +1149,7 @@ A client can publish a message to the test/prova_2 topic:
  * test/prova_2 → 25
 
 Any client subscribed to the same topic will receive the message.
-Topics can be organized into different levels using the / character.
+Topics can be organized into different levels using the "/" character, for example:
 * sensor/temperature
 * robot/arm/position
 * shape/telemetry
