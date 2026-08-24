@@ -60,15 +60,15 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ## MQTT
 
-### Exercise 1: 
+### Exercise 1: Sending JSON data to MQTT
 
 <img width="628" height="416" alt="esercizio_1" src="https://github.com/user-attachments/assets/5397345b-6528-4863-98cb-7815d3a7dcc3" />
 
-### Exercise 2:
+### Exercise 2: Receiving and Processing MQTT Data
 
 <img width="768" height="630" alt="ESERCIZIO_2" src="https://github.com/user-attachments/assets/5315f806-faaa-48d0-a096-0cb3636002b8" />
 
-### Exercise 3:
+### Exercise 3: Sensor Telemetry to MQTT
 
 <img width="671" height="403" alt="ESERCIZIO_3" src="https://github.com/user-attachments/assets/21849717-b747-4acd-b588-07cad8d26448" />
 
