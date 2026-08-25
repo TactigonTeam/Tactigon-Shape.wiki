@@ -376,8 +376,7 @@ The program must check each value and display the corresponding message using De
 * Otherwise → OK
 * If humidity > 70 → ALERT: HIGH HUMIDITY
 * Otherwise → OK
-<img width="750" height="174" alt="Screenshot from 2026-08-24 14-49-06" src="https://github.com/user-attachments/assets/cff56fb3-8c2c-4da9-b664-b9ec38149aa7" />
- 
+<img width="699" height="146" alt="Screenshot from 2026-08-25 16-16-07" src="https://github.com/user-attachments/assets/75ef31ce-f8d8-464c-87b9-5640b38ed92c" />
 
 ### Hints:
 * Subscribe to the tactigon/test MQTT topic.
