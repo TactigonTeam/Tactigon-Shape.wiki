@@ -362,27 +362,44 @@ Create a Tactigon Shape program that sends the following data in JSON format to 
 This is the link for [solution to exercise 1](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-1-sending-json-data-to-mqtt)
 
 ## Exercise 2
-Create a Tactigon Shape program that receives data from the MQTT topic tactigon/test.
+Create a Tactigon Shape program that receives data from the MQTT topic tactigon/test, processes the received values, and sends them to the NI300_TH_2 device through Zion.
+
+1. Receive data from MQTT
+
+The program must subscribe to the following MQTT topic:`tactigon/test`
+
 The message contains the following values:
 * Temperature: 32
 * Pressure: 1100
 * Humidity: 72
 
+Tactigon Shape deve recuperare i tre valori dal payload ricevuto.
+
+2. Check the received values
 The program must check each value and display the corresponding message using Debug blocks.
-### Expected Result:
+
 * If temperature > 30 → ALERT: HIGH TEMPERATURE
 * Otherwise → OK
 * If pressure < 1000 → ALERT: LOW PRESSURE
 * Otherwise → OK
 * If humidity > 70 → ALERT: HIGH HUMIDITY
 * Otherwise → OK
+
+3. Send the data to Zion
+After receiving the data from MQTT, Tactigon Shape must update the telemetry of the NI300_TH_2 device using the Zion blocks.
+
+### Expected Result:
 <img width="699" height="146" alt="Screenshot from 2026-08-25 16-16-07" src="https://github.com/user-attachments/assets/75ef31ce-f8d8-464c-87b9-5640b38ed92c" />
+
+<img width="918" height="522" alt="Screenshot from 2026-08-25 16-19-12" src="https://github.com/user-attachments/assets/1f8a95c8-816c-4819-a576-fb92f0aa1cee" />
+
 
 ### Hints:
 * Subscribe to the tactigon/test MQTT topic.
-* Retrieve the temperature, pressure, and humidity values from the received message.
+* Retrieve the temperature, pressure, and humidity values from the received payload.
 
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-receiving-and-processing-mqtt-data)
+
 ## Exercise 3
 Create a program in Tactigon Shape that retrieves the last telemetry from the NI300_TH_2 sensor and extracts the temperature value. Use an IF condition to check the extracted value: if the temperature is greater than 32°C, generate the message HIGH TEMPERATURE; otherwise, generate the message OK.
 
