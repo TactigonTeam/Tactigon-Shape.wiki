@@ -1163,14 +1163,25 @@ MQTTX is available for Linux, Windows, and macOS.
 To download MQTTX, use the official website:
 [Download MQTTX](https://mqttx.app/downloads)
 
-After installing and launching MQTTX, it is necessary to create an MQTT connection.
+After installing MQTTX, start the application.
+### Starting MQTTX on Linux
+On Linux, MQTTX can be started from the terminal using:
+`mqttx`
+
+if MQTTX does not start correctly with mqttx, use `mqttx --ozone-platform=x11` to force the application to use X11.
+
+Once MQTTX is open, proceed with the connection configuration.
+
 ### Connection Configuration
+Create a new MQTT connection and enter the following parameters:
+
 * Name: standard
 * Host: mqtt://broker.emqx.io
 * Port: 1883
 
 After entering these parameters, the connection to the broker can be established.
 
+For more detailed information on how to connect to an MQTT broker and Subscribe/Publish to MQTT topics, refer to the official [MQTTX documentation](https://mqttx.app/docs).
 
 ## MQTT Broker
 To allow MQTTX and Tactigon Shape to exchange messages, an MQTT broker is required.
