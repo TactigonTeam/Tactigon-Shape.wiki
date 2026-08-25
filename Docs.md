@@ -1227,21 +1227,11 @@ For detailed instructions on how to install and configure EMQX locally with Dock
 >**Note:** When using a public MQTT broker, published messages may be accessible to other users. For this reason, public brokers should not be used for sensitive data or confidential information. The `broker.emqx.io` broker used in this guide is intended for testing and development purposes.
 
 ## Exercise 1 — Shape → MQTTX
-Objective: Publish a message from Tactigon Shape and receive it in MQTTX.
-1. Configure MQTTX
-In MQTTX, subscribe to the following topic: shape/test
+Objective: Create a Tactigon Shape program that publishes a message to an MQTT topic and verify that the message is correctly received in MQTTX.
 
-2. Configure Tactigon Shape
-Create a program in Tactigon Shape that:
- * Connects to the MQTT broker.
- * Publishes a message to the shape/test topic.
- * Uses the following payload: "Hello from Zion"
+Configure MQTTX to subscribe to the following topic: `shape/test`
 
-3. Test
-Run the program in Tactigon Shape.
-MQTTX should receive the following message:
- * Topic: shape/test
- * payload: Hello from Zion
+Uses the following payload: `Hello from Zion`
 
 <img width="499" height="243" alt="Screenshot from 2026-08-24 11-16-17" src="https://github.com/user-attachments/assets/c92186c4-8e9b-4474-83a7-2c25bf322adf" />
 
