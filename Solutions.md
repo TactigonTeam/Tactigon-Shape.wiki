@@ -62,7 +62,8 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 1: Sending JSON data to MQTT
 
-<img width="628" height="416" alt="esercizio_1" src="https://github.com/user-attachments/assets/5397345b-6528-4863-98cb-7815d3a7dcc3" />
+<img width="545" height="257" alt="Screenshot from 2026-08-25 16-08-40" src="https://github.com/user-attachments/assets/091ac934-9b30-40d2-9871-198ae77e9ef8" />
+
 
 ### Exercise 2: Receiving and Processing MQTT Data
 
