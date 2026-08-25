@@ -401,15 +401,29 @@ After receiving the data from MQTT, Tactigon Shape must update the telemetry of 
 This is the link for [solution to exercise 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-2-receiving-and-processing-mqtt-data)
 
 ## Exercise 3
-Create a program in Tactigon Shape that retrieves the last telemetry from the NI300_TH_2 sensor and extracts the temperature value. Use an IF condition to check the extracted value: if the temperature is greater than 32°C, generate the message HIGH TEMPERATURE; otherwise, generate the message OK.
+Create a Tactigon Shape program that retrieves the latest temperature value available from the NI300_TH_2 device through Zion and sends the retrieved value to MQTT as a JSON message.
 
-The result (HIGH TEMPERATURE or OK) must be published via MQTT to the shape/input topic.
-### Expected Result:
-<img width="505" height="101" alt="Screenshot from 2026-08-24 14-34-53" src="https://github.com/user-attachments/assets/c5998b81-3a6f-408a-b7ac-3ff0ec491e11" />
+1. Retrieve the Latest Temperature from Zion
+Use the blocks available in the Zion section to perform a GET request and retrieve the latest telemetry data from the NI300_TH_2 device.
+
+The program must retrieve the most recent temperature value.
+
+2. Create the JSON Payload
+After retrieving the temperature from Zion, use the appropriate Tactigon Shape blocks to create a JSON payload containing the temperature value.
+
+3. Publish the Data to MQTT
+Publish the JSON message to the following MQTT topic:`shape/input`
+
+### Expected Result
+The temperature value must correspond to the latest value retrieved from the NI300_TH_2 device through Zion.
+
+<img width="322" height="145" alt="Screenshot from 2026-08-25 16-49-46" src="https://github.com/user-attachments/assets/b543b779-43be-4d2d-8029-f10145f0bddd" />
+
+<img width="583" height="116" alt="Screenshot from 2026-08-25 16-50-20" src="https://github.com/user-attachments/assets/a4d3a0bf-d43c-4e79-9e33-971134abea87" />
 
 ### Hints
-1. Use the Zion/telemetry block to retrieve the last telemetry of the NI300_TH_2 device.
-2. The returned telemetry is a dictionary/object. You need to extract the value associated with the temperature key before performing the comparison.
+1. Use the Zion API blocks/update telemetry to retrieve the last telemetry of the NI300_TH_2 device.
+2. Use the Dictionaries/jsonify blocks to create the payload
 3. In MQTTX, subscribe to the shape/input topic before running the Shape program.
 
 This is the link for [solution to exercise 3](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Solutions#exercise-3-sensor-telemetry-to-mqtt)
