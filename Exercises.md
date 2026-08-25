@@ -354,7 +354,7 @@ Create a Tactigon Shape program that sends the following data in JSON format to 
 * Temperature: 28
 * Humidity: 53
 ### Expected Result:
-<img width="584" height="111" alt="Screenshot from 2026-08-24 14-41-43" src="https://github.com/user-attachments/assets/73bb337b-aff0-48fb-a216-5bf48cca8c07" />
+<img width="587" height="163" alt="Screenshot from 2026-08-25 16-05-20" src="https://github.com/user-attachments/assets/8b37c704-a24e-4fd2-9b83-31c8a0a8ebf5" />
 
 ### Hints:
 * Subscribe to the shape/test topic in MQTTX to verify the received message.
