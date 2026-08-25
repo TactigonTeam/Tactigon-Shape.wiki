@@ -1193,45 +1193,38 @@ The broker therefore acts as an intermediary between the different MQTT clients.
 ## Online and Local Brokers
 An MQTT broker can be used in two main ways:
 
-### Online Broker
+### 1. Online Broker
 The broker runs on a server that is accessible through the Internet. In this case, there is no need to install the broker on your computer.
 
 There are several services that provide public MQTT brokers or free plans for development and testing. An example used in this guide is:
 
 [Broker EMQX](https://www.emqx.com/en/downloads?utm_source=chatgpt.com)
 
-### Local Broker
-Alternatively, a broker can be run directly on your computer or on a server within your local network. In this case, the broker does not depend on an external MQTT service.
+### Configuration:
+* It is already available online.
+* You do not need to create an account or install anything.
+* You can connect directly using:
 
-For example, EMQX can be run using Docker and the standard MQTT port can be used: 1883
+   Host: broker.emqx.io
+   
+   Port: 1883
 
-The choice between an online and a local broker depends on the requirements of the project. An online broker is particularly convenient for exercises and quick tests, while a local broker provides greater control over the communication environment.
+
+### Other MQTT Brokers:
+* HiveMQ Cloud Serverless: a free cloud MQTT broker for learning and experimentation, with up to 100 MQTT connections and 10 GB of data traffic per month.
+* Eclipse Mosquitto: a public broker commonly used for MQTT testing.
+* Eclipse MQTT: another public MQTT broker available for testing.
+
+### 2. Local Broker
+An MQTT broker can also be run locally instead of using an online broker. For example, EMQX can be installed and run locally using Docker.
+
+A local broker is useful when you want to have more control over the MQTT environment and do not want to depend on an external service.
+
+For detailed instructions on how to install and configure EMQX locally with Docker, refer to the official documentation:
+
+[EMQX – Install with Docker](https://docs.emqx.com/en/emqx/latest/deploy/install-docker.html)
 
 >**Note:** When using a public MQTT broker, published messages may be accessible to other users. For this reason, public brokers should not be used for sensitive data or confidential information. The `broker.emqx.io` broker used in this guide is intended for testing and development purposes.
-
-## Start Tactigon Shape
-Before starting Shape, check whether the Docker containers are running.
-
-Open a terminal and run:
-* docker ps
-
-If the containers are not running, navigate to the project folder:
-* ~/Downloads/Tactigon-Shape
-
-Start the containers:
-* docker compose up -d
-
-Check the containers again:
-* docker ps
-
-The list should contain the Shape service and, if configured in the project, the EMQX broker. For example:
-* emqx-enterprise
-* tactigon-shapes
-
-Open a web browser and go to:
-* http://localhost:5123
-
-Open the Edit section to access the Blockly workspace.
 
 ## Exercise 1 — Shape → MQTTX
 Objective: Publish a message from Tactigon Shape and receive it in MQTTX.
