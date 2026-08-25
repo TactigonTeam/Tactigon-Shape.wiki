@@ -74,7 +74,7 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 3: Sensor Telemetry to MQTT
 
-<img width="868" height="524" alt="Screenshot from 2026-08-25 16-57-32" src="https://github.com/user-attachments/assets/0ea19308-0420-451e-a59e-e8b35703a5e6" />
+<img width="720" height="464" alt="Screenshot from 2026-08-25 17-00-21" src="https://github.com/user-attachments/assets/f08982bc-3b78-4d69-bd84-94f51a70a6df" />
 
 
 
