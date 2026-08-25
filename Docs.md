@@ -1113,65 +1113,90 @@ We have created a file named docker-setup.sh - (Linux, macOS) to configure every
 4. **Final output**
     
     Once the container is up and running, you will see a URL in the terminal output. Open this URL in your browser to use the Tactigon Shape application.
-# MQTT
-MQTT (Message Queuing Telemetry Transport) is a lightweight communication protocol designed to exchange messages between devices and applications over a network.
+# MQTT Communication with Tactigon Shape
+Tactigon Shape supports communication through the MQTT (Message Queuing Telemetry Transport) protocol. MQTT is a lightweight messaging protocol used to enable communication between devices, applications, and services.
 
-MQTT uses a publish/subscribe communication model:
-* A publisher sends a message to a specific topic.
-* A subscriber listens to that topic and receives the messages.
-* A broker manages the communication between publishers and subscribers.
-## What is MQTT used for?
-MQTT is particularly useful for IoT and robotics applications, where different devices and software components need to exchange data.
+In an MQTT communication system, messages are exchanged through an MQTT broker.
 
-In Tactigon Shape, MQTT can be used to:
-* receive data from external devices;
-* send data from Shape to other applications;
-* exchange sensor data;
-* communicate with MQTT clients such as MQTTX;
-* connect Shape with services such as Zion through telemetry data.
+The topic identifies the channel through which messages are exchanged. For example, a message published on the tactigon/test topic can be received by any client subscribed to the same topic.
 
-MQTT provides a simple way for Shape to send and receive data through a broker without requiring the communicating devices to connect directly to each other.
+Tactigon Shape can act both as a Publisher, when sending messages, and as a Subscriber, when receiving messages. Communication can therefore take place in both directions:
 
-## MQTT Topics
+> Tactigon Shape → MQTT Broker → MQTTX
 
-A topic is the name of the communication channel used to exchange messages between MQTT clients.
+or:
 
-In Tactigon Shape, MQTTX can publish a message and Shape can receive it by subscribing to the corresponding topic.
+> MQTTX → MQTT Broker → Tactigon Shape
 
-The opposite communication is also possible: Shape can publish a message to a topic, while MQTTX subscribes to that topic to receive the message.
+To manage these two operations, Tactigon Shape provides specific Blockly blocks, which are described in the following sections.
+## Message Reception Block:
+<img width="539" height="118" alt="Screenshot from 2026-08-25 14-07-08" src="https://github.com/user-attachments/assets/b068dad9-c77d-4ac8-8778-26d402f4c5ac" />
 
-Topics allow publishers and subscribers to communicate through the MQTT broker without connecting directly to each other.
+This is the MQTT message reception block. It allows Tactigon Shape to listen for incoming messages on a specific MQTT topic. When a message is received, the blocks inside do are executed.
+### How are its fields structured?
+* Topic field: Enter the name of the MQTT topic from which you want to receive messages, for example "tactigon/test".
+* payload field: Represents the content of the received MQTT message. The payload can contain a value, text, or structured data such as a JSON object.
+* do section: Contains the blocks that must be executed when a message is received. For example, you can use Get item to extract a specific value from the received data or use if/else blocks to perform threshold checks.
 
-For example, we can use the following topic:
- * test/prova_2
+## Message Publication Block:
+<img width="297" height="110" alt="Screenshot from 2026-08-25 14-07-21" src="https://github.com/user-attachments/assets/bcd4c028-2445-4665-a15f-c20fc5929884" />
 
-A client can publish a message to the test/prova_2 topic:
- * test/prova_2 → 25
+This is the MQTT message publication block. It allows Tactigon Shape to send data to other MQTT clients or services through a specific MQTT topic.
 
-Any client subscribed to the same topic will receive the message.
-Topics can be organized into different levels using the "/" character, for example:
-* sensor/temperature
-* robot/arm/position
-* shape/telemetry
-* test/prova_2
+### How are its fields structured?
+* publish payload field: Contains the data that will be sent. It can be a value, a variable, a dictionary, or JSON data. If a dictionary containing key/value pairs must be sent as JSON, it can be converted using the appropriate JSON block, such as jsonify.
+* on topic field: Specifies the MQTT topic to which the message is published, for example "shape/input" or "zion/data".
 
-## MQTTX configuration
-To use MQTT, an MQTT client is required. In this guide, MQTTX is used.
+## MQTTX 
+MQTTX is an MQTT client that allows users to connect to an MQTT broker and easily test communication between different devices, applications, and services.
 
-After installation, open MQTTX and create a new connection. The configuration should look like this:
-<img width="1140" height="478" alt="Screenshot from 2026-08-24 11-38-37" src="https://github.com/user-attachments/assets/58063da2-1e74-4fcd-a989-b2fb38efca98" />
+With MQTTX, it is possible to:
+* create a connection to an MQTT broker;
+* Subscribe to a topic;
+* Publish messages to a topic;
+* view received messages;
+* check the content of the payload.
 
-### How to Subcribe to an MQTT Topic
-[Screencast from 2026-08-24 10-56-05.webm](https://github.com/user-attachments/assets/c596e7fa-1891-41e9-b10e-6371fa7ce9e5)
+MQTTX can therefore be used as a testing tool to verify MQTT communication with Tactigon Shape.
+### MQTTX Installation
+MQTTX is available for Linux, Windows, and macOS.
+To download MQTTX, use the official website:
+[Download MQTTX](https://mqttx.app/downloads)
+
+After installing and launching MQTTX, it is necessary to create an MQTT connection.
+### Connection Configuration
+* Name: standard
+* Host: mqtt://broker.emqx.io
+* Port: 1883
+
+After entering these parameters, the connection to the broker can be established.
 
 
-## EMQX Installation
+## MQTT Broker
+To allow MQTTX and Tactigon Shape to exchange messages, an MQTT broker is required.
 
-To enable communication between MQTTX and Tactigon Shape, an MQTT broker is required.This guide uses EMQX.
+The broker is the component that receives messages published by clients and forwards them to clients that are subscribed to the corresponding topic.
 
-[Download EMQX](https://www.emqx.com/en/downloads?utm_source=chatgpt.com)
+The broker therefore acts as an intermediary between the different MQTT clients.
 
-EMQX acts as the MQTT broker: it receives messages published by MQTT clients and forwards them to clients subscribed to the corresponding topic.
+## Online and Local Brokers
+An MQTT broker can be used in two main ways:
+
+### Online Broker
+The broker runs on a server that is accessible through the Internet. In this case, there is no need to install the broker on your computer.
+
+There are several services that provide public MQTT brokers or free plans for development and testing. An example used in this guide is:
+
+[Broker EMQX](https://www.emqx.com/en/downloads?utm_source=chatgpt.com)
+
+### Local Broker
+Alternatively, a broker can be run directly on your computer or on a server within your local network. In this case, the broker does not depend on an external MQTT service.
+
+For example, EMQX can be run using Docker and the standard MQTT port can be used: 1883
+
+The choice between an online and a local broker depends on the requirements of the project. An online broker is particularly convenient for exercises and quick tests, while a local broker provides greater control over the communication environment.
+
+>**Note:** When using a public MQTT broker, published messages may be accessible to other users. For this reason, public brokers should not be used for sensitive data or confidential information. The `broker.emqx.io` broker used in this guide is intended for testing and development purposes.
 
 ## Start Tactigon Shape
 Before starting Shape, check whether the Docker containers are running.
