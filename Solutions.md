@@ -67,7 +67,10 @@ In this section, you'll find all the solutions for the exercises available on th
 
 ### Exercise 2: Receiving and Processing MQTT Data
 
-<img width="768" height="630" alt="ESERCIZIO_2" src="https://github.com/user-attachments/assets/5315f806-faaa-48d0-a096-0cb3636002b8" />
+<img width="620" height="644" alt="Screenshot from 2026-08-25 16-21-39" src="https://github.com/user-attachments/assets/43c2b4d2-0de5-4fa7-a18b-09467861a429" />
+
+<img width="719" height="197" alt="Screenshot from 2026-08-25 16-15-39" src="https://github.com/user-attachments/assets/29bcccf9-b88d-4a61-88bb-d28dc6570f20" />
+
 
 ### Exercise 3: Sensor Telemetry to MQTT
 
