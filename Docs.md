@@ -1263,7 +1263,7 @@ Uses the following payload: `Hello from Zion`
 <img width="883" height="306" alt="Screenshot from 2026-08-24 11-17-37" src="https://github.com/user-attachments/assets/9ce54cff-6f5d-49a4-afc5-67d1e8ce2bdc" />
 
 
-To practice what you have learned, see the [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
+### To practice what you have learned, see the [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
 
 
 
