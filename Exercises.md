@@ -394,6 +394,9 @@ After receiving the data from MQTT, Tactigon Shape must update the telemetry of 
 <img width="918" height="522" alt="Screenshot from 2026-08-25 16-19-12" src="https://github.com/user-attachments/assets/1f8a95c8-816c-4819-a576-fb92f0aa1cee" />
 
 
+> Note: If you want the data to be saved and displayed as separate telemetries (for example, distinct keys for Temperature, Pressure, and Humidity instead of a single JSON object), you need to create multiple 'Update Telemetry' Blockly nodes, one dedicated to each individual variable.
+
+
 ### Hints:
 * Subscribe to the tactigon/test MQTT topic.
 * Retrieve the temperature, pressure, and humidity values from the received payload.
