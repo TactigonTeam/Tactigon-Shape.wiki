@@ -1113,6 +1113,7 @@ We have created a file named docker-setup.sh - (Linux, macOS) to configure every
 4. **Final output**
     
     Once the container is up and running, you will see a URL in the terminal output. Open this URL in your browser to use the Tactigon Shape application.
+
 # MQTT Communication with Tactigon Shape
 Tactigon Shape supports communication through the MQTT (Message Queuing Telemetry Transport) protocol. MQTT is a lightweight messaging protocol used to enable communication between devices, applications, and services.
 
@@ -1127,25 +1128,6 @@ Tactigon Shape can act both as a Publisher, when sending messages, and as a Subs
 or:
 
 > MQTTX → MQTT Broker → Tactigon Shape
-
-To manage these two operations, Tactigon Shape provides specific Blockly blocks, which are described in the following sections.
-## Message Reception Block:
-<img width="539" height="118" alt="Screenshot from 2026-08-25 14-07-08" src="https://github.com/user-attachments/assets/b068dad9-c77d-4ac8-8778-26d402f4c5ac" />
-
-This is the MQTT message reception block. It allows Tactigon Shape to listen for incoming messages on a specific MQTT topic. When a message is received, the blocks inside do are executed.
-### How are its fields structured?
-* Topic field: Enter the name of the MQTT topic from which you want to receive messages, for example "tactigon/test".
-* payload field: Represents the content of the received MQTT message. The payload can contain a value, text, or structured data such as a JSON object.
-* do section: Contains the blocks that must be executed when a message is received. For example, you can use Get item to extract a specific value from the received data or use if/else blocks to perform threshold checks.
-
-## Message Publication Block:
-<img width="297" height="110" alt="Screenshot from 2026-08-25 14-07-21" src="https://github.com/user-attachments/assets/bcd4c028-2445-4665-a15f-c20fc5929884" />
-
-This is the MQTT message publication block. It allows Tactigon Shape to send data to other MQTT clients or services through a specific MQTT topic.
-
-### How are its fields structured?
-* publish payload field: Contains the data that will be sent. It can be a value, a variable, a dictionary, or JSON data. If a dictionary containing key/value pairs must be sent as JSON, it can be converted using the appropriate JSON block, such as jsonify.
-* on topic field: Specifies the MQTT topic to which the message is published, for example "shape/input" or "zion/data".
 
 ## MQTTX 
 MQTTX is an MQTT client that allows users to connect to an MQTT broker and easily test communication between different devices, applications, and services.
@@ -1226,18 +1208,18 @@ For detailed instructions on how to install and configure EMQX locally with Dock
 
 >**Note:** When using a public MQTT broker, published messages may be accessible to other users. For this reason, public brokers should not be used for sensitive data or confidential information. The `broker.emqx.io` broker used in this guide is intended for testing and development purposes.
 
-## Exercise 1 — Shape → MQTTX
-Objective: Create a Tactigon Shape program that publishes a message to an MQTT topic and verify that the message is correctly received in MQTTX.
+To manage these two operations, Tactigon Shape provides specific Blockly blocks, which are described in the following sections.
 
-Configure MQTTX to subscribe to the following topic: `shape/test`
+## Message Reception Block:
+<img width="539" height="118" alt="Screenshot from 2026-08-25 14-07-08" src="https://github.com/user-attachments/assets/b068dad9-c77d-4ac8-8778-26d402f4c5ac" />
 
-Uses the following payload: `Hello from Zion`
+This is the MQTT message reception block. It allows Tactigon Shape to listen for incoming messages on a specific MQTT topic. When a message is received, the blocks inside do are executed.
+### How are its fields structured?
+* Topic field: Enter the name of the MQTT topic from which you want to receive messages, for example "tactigon/test".
+* payload field: Represents the content of the received MQTT message. The payload can contain a value, text, or structured data such as a JSON object.
+* do section: Contains the blocks that must be executed when a message is received. For example, you can use Get item to extract a specific value from the received data or use if/else blocks to perform threshold checks.
 
-<img width="499" height="243" alt="Screenshot from 2026-08-24 11-16-17" src="https://github.com/user-attachments/assets/c92186c4-8e9b-4474-83a7-2c25bf322adf" />
-
-<img width="883" height="306" alt="Screenshot from 2026-08-24 11-17-37" src="https://github.com/user-attachments/assets/9ce54cff-6f5d-49a4-afc5-67d1e8ce2bdc" />
-
-## Exercise 2 — MQTTX → Shape
+## Example: MQTTX → Shape
 
 Objective: Publish a message from MQTTX and receive it in Tactigon Shape.
 1) Configure Tactigon Shape
@@ -1258,6 +1240,30 @@ Tactigon Shape should receive the message and display the payload in the Debug b
 
 
 <img width="1131" height="138" alt="Screenshot from 2026-08-24 11-49-56" src="https://github.com/user-attachments/assets/8f47e4f0-1e45-4890-8945-646d558ffef2" />
+
+
+## Message Publication Block:
+<img width="297" height="110" alt="Screenshot from 2026-08-25 14-07-21" src="https://github.com/user-attachments/assets/bcd4c028-2445-4665-a15f-c20fc5929884" />
+
+This is the MQTT message publication block. It allows Tactigon Shape to send data to other MQTT clients or services through a specific MQTT topic.
+
+### How are its fields structured?
+* publish payload field: Contains the data that will be sent. It can be a value, a variable, a dictionary, or JSON data. If a dictionary containing key/value pairs must be sent as JSON, it can be converted using the appropriate JSON block, such as jsonify.
+* on topic field: Specifies the MQTT topic to which the message is published, for example "shape/input" or "zion/data".
+
+## Example: Shape → MQTTX
+Objective: Create a Tactigon Shape program that publishes a message to an MQTT topic and verify that the message is correctly received in MQTTX.
+
+Configure MQTTX to subscribe to the following topic: `shape/test`
+
+Uses the following payload: `Hello from Zion`
+
+<img width="499" height="243" alt="Screenshot from 2026-08-24 11-16-17" src="https://github.com/user-attachments/assets/c92186c4-8e9b-4474-83a7-2c25bf322adf" />
+
+<img width="883" height="306" alt="Screenshot from 2026-08-24 11-17-37" src="https://github.com/user-attachments/assets/9ce54cff-6f5d-49a4-afc5-67d1e8ce2bdc" />
+
+To practice what you have learned, see the [Exercises](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
+
 
 
 
