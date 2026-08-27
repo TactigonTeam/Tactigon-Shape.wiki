@@ -1168,6 +1168,8 @@ For more detailed information on how to connect to an MQTT broker and Subscribe/
 ## MQTT Broker
 To allow MQTTX and Tactigon Shape to exchange messages, an MQTT broker is required.
 
+In this guide, MQTTX and Tactigon Shape connect to the public EMQX broker broker.emqx.io. A local EMQX broker can also be used as an alternative.
+
 The broker is the component that receives messages published by clients and forwards them to clients that are subscribed to the corresponding topic.
 
 The broker therefore acts as an intermediary between the different MQTT clients.
@@ -1194,8 +1196,6 @@ There are several services that provide public MQTT brokers or free plans for de
 
 ### Other MQTT Brokers:
 * HiveMQ Cloud Serverless: a free cloud MQTT broker for learning and experimentation, with up to 100 MQTT connections and 10 GB of data traffic per month.
-* Eclipse Mosquitto: a public broker commonly used for MQTT testing.
-* Eclipse MQTT: another public MQTT broker available for testing.
 
 ### 2. Local Broker
 An MQTT broker can also be run locally instead of using an online broker. For example, EMQX can be installed and run locally using Docker.
