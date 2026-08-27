@@ -1206,7 +1206,7 @@ For detailed instructions on how to install and configure EMQX locally with Dock
 
 [EMQX – Install with Docker](https://docs.emqx.com/en/emqx/latest/deploy/install-docker.html)
 
->**Note:** When using a public MQTT broker, published messages may be accessible to other users. For this reason, public brokers should not be used for sensitive data or confidential information. The `broker.emqx.io` broker used in this guide is intended for testing and development purposes.
+>**Note:** When using a public MQTT broker, it is important to ensure that the connection is properly configured and that appropriate access permissions are used to prevent unauthorized access and the loss of sensitive data.
 
 To manage these two operations, Tactigon Shape provides specific Blockly blocks, which are described in the following sections.
 
