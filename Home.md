@@ -11,7 +11,7 @@
   - [3.1 Shape Validation](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Usage-Tutorial#shape-validation)
   - [3.2 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
   - [3.3 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#tactigon-skin)
-  - [3.4 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#Braccio)
+  - [3.4 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Braccio)
   - [3.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#zion)
   - [3.6 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#iron-boy)
   - [3.7 Docker Setup](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#how-to-run-tactigon-shapes-using-docker)
