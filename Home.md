@@ -10,7 +10,7 @@
 - [3. Usage Tutorial:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)
   - [3.1 Shape Validation](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#shape-validation)
   - [3.2 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#variables)
-  - [3.3 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/docs#tactigon-skin)
+  - [3.3 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/Docs#tactigon-skin)
   - [3.4 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#Braccio)
   - [3.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#zion)
   - [3.6 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#iron-boy)
