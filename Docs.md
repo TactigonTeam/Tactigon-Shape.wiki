@@ -4,7 +4,7 @@ This section provides a comprehensive explanation of each block’s function and
 
 - [How to run Tactigon Shapes using Docker](https://github.com/TactigonTeam/Tactigon-Shape/wiki/how-to-run-tactigon-shapes-using-docker)
 - [Import and Export Shapes](https://github.com/TactigonTeam/Tactigon-Shape/wiki/how-to-run-tactigon-shapes-using-docker)
-- [SHAPE VALIDATION](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs/shape-validation.md)
+- [SHAPE VALIDATION](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs/shape-validation)
 - [VARIABLES](docs/variables.md)
 - [LIST](docs/list.md)
 - [DICTIONARY](docs/dictionary.md)
