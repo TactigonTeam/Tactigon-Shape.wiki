@@ -12,5 +12,5 @@ This section provides a comprehensive explanation of each block’s function and
 - [Braccio](docs/braccio.md)
 - [Iron-Boy](docs/iron-boy.md)
 - [ZION](docs/zion.md)
-- [ROS 2](Robot Operating System)](docs/ros-2-robot-operating-system.md)
+- [ROS 2 (Robot Operating System)](docs/ros-2-robot-operating-system.md)
 - [MQTT Communication with Tactigon Shape](docs/mqtt-communication-with-tactigon-shape.md)
