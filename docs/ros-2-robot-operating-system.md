@@ -341,9 +341,11 @@ Tactigon-Shapes/
 ┃        ┣━ 📄 entrypoint.sh    # File to run commands inside of Docker
 ┃        ┣━ 📄 package.xml      # Metadata and dependencies
 ┃        ┣━ 📄 setup.cfg        # Configuration for script executables
-┃        ┣━ 📄 setup.py         # Installation instructions for Python/ROS
+┃        ┗━ 📄 setup.py         # Installation instructions for Python/ROS
 ┗━ ... (other tactigon-shape files)
 ```
+
+You can already see an example in this project of the example node's code, ready to go
 ---
 
 ### Docker compose modifications
