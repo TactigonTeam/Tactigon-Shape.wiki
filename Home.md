@@ -16,7 +16,7 @@
   - [3.6 Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Iron-Boy)
   - [3.7 Docker Setup](https://github.com/TactigonTeam/Tactigon-Shape/wiki/how-to-run-tactigon-shapes-using-docker)
   - [3.8 MQTT](https://github.com/TactigonTeam/Tactigon-Shape/wiki/mqtt-communication-with-Tactigon-Shape)
-  - [3.9 ROS 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/ROS-2-(Robot-Operating-System))
+  - [3.9 ROS 2](https://github.com/TactigonTeam/Tactigon-Shape/wiki/RO2-(Robot-Operating-System))
 
 - [4. Usage Exercises:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises)
   - [4.1 Variables](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Exercises#variables) 
