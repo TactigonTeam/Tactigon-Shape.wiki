@@ -9,7 +9,7 @@
   - [2.4 First Steps](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Prerequisites-and-installing#start-tactigon-shapes)
 - [3. Usage Tutorial:](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs)
   - [3.1 Shape Validation](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#SHAPE-VALIDATION)
-  - [3.2 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs/VARIABLES)
+  - [3.2 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#variables)
   - [3.3 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#Tactigon-Skin)
   - [3.4 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#Braccio)
   - [3.5 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Docs#ZION)
