@@ -12,5 +12,5 @@ This section provides a comprehensive explanation of each block’s function and
 - [Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/braccio)
 - [Iron-Boy](https://github.com/TactigonTeam/Tactigon-Shape/wiki/iron-boy)
 - [ZION](https://github.com/TactigonTeam/Tactigon-Shape/wiki/zion)
-- [ROS 2 (Robot Operating System)](https://github.com/TactigonTeam/Tactigon-Shape/wiki/docs#ros-2-robot-operating-system)
+- [ROS 2 (Robot Operating System)](https://github.com/TactigonTeam/Tactigon-Shape/wiki/ros-2-robot-operating-system)
 - [MQTT Communication with Tactigon Shape](https://github.com/TactigonTeam/Tactigon-Shape/wiki/mqtt-communication-with-tactigon-shape)
