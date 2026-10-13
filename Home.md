@@ -13,7 +13,7 @@
   - [3.2 Docker Setup](https://github.com/TactigonTeam/Tactigon-Shape/wiki/how-to-run-tactigon-shapes-using-docker)
   - [3.3 Basics Blocks](https://github.com/TactigonTeam/Tactigon-Shape/wiki/variables)
     - [3.3.1 List](https://github.com/TactigonTeam/Tactigon-Shape/wiki/List)
-    - [3.3.2 List](https://github.com/TactigonTeam/Tactigon-Shape/wiki/dictionary)
+    - [3.3.2 Dictionary](https://github.com/TactigonTeam/Tactigon-Shape/wiki/dictionary)
   - [3.4 Tactigon Skin](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Tactigon-Skin)
   - [3.5 Braccio](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Braccio)
   - [3.6 Zion](https://github.com/TactigonTeam/Tactigon-Shape/wiki/ZION)
