@@ -123,10 +123,6 @@ bash start.sh
 ## Start Tactigon Shapes 
 Tactigon Shapes is set to auto start in your docker environment. Just visit the address `http://0.0.0.0:5123` to see the UI.
 
-Follow the prompts to connect to your Tactigon Skin device and start using the Shapes interface.
-
-![chrome_GBrADG4C6r](https://github.com/user-attachments/assets/30107a15-e4ca-424d-80c2-bca73e3c0370)
-
 ---
 
 ## Using Tactigon Shapes
@@ -172,10 +168,9 @@ https://github.com/user-attachments/assets/a1450158-5b35-4e3e-aeb9-6cf5b2f47f26
 ![image](https://github.com/user-attachments/assets/7105f02f-e345-4081-84d2-3ff5dff262bc)
 
 ### How to run our Tactigon Shapes:
-We’re diving into how you can control PowerPoint presentations with just a few simple gestures. Let’s get started!
+We’re diving into how you can control PowerPoint presentations with just a few simple gestures. 
 
-First things first, make sure your TSkin is connected to the Tactigon Shapes app. You’ll know it’s connected when you see the battery percentage and the Bluetooth icon in white. If it’s gray, you’re not connected yet. On the left panel, you’ll find our default shapes, plus a couple of extras we’ve added to show off the possibilities.
-Now, let’s talk about PowerPoint control. 
+Before we begin, make sure your T-Skin is connected to the Tactigon Shapes app. For instructions on how to connect your device, click here
 
 Here’s how it works: When you tap and hold, it toggles the presentation into full-screen mode. A single tap takes you to the previous slide, and a twist gesture moves you to the next slide. It’s super intuitive and easy to use.
 I’ve got a basic PowerPoint open with a few slides. I’ll open the Tactigon Shapes app, click the toggle icon to start the program, and you’ll see both your shape and the output on the same screen.
