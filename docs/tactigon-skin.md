@@ -10,7 +10,27 @@ Tactigon Skin is a Bluetooth Low Energy wearable device capable of capturing:
 
 Every device is paired with a Docking Station that provides wireless charging feature via a USB C cable.
 
+## How to connect Tactigon Skin
+
+We will guide you step by step on how to connect the Braccio device with the Tactigon Shape.
+
+First, make sure your T-Skin is powered on and ready to connect.
+
+Next, Click the T-Skin icon in the top-right corner of the interface.
+
+<img width="240" height="125" alt="t-skin2" src="https://github.com/user-attachments/assets/88c95979-a432-4350-9e2e-1dde69a7b3a1" />
+
+The app will search for the available T-Skin device. Once it appears, select it and follow the on-screen instructions to complete the connection.
+
+<img width="891" height="571" alt="Screenshot 2026-10-26 111215" src="https://github.com/user-attachments/assets/b2dc5cd4-d25e-4143-bfc3-07b3585aeac6" />
+
+Once the device is selected and connected, check that the connection is active in the app. You’ll know it’s connected when you see the battery percentage and the Bluetooth icon in white. If it’s gray, you’re not connected yet.
+
+<img width="286" height="38" alt="Screenshot 2026-10-26 111249" src="https://github.com/user-attachments/assets/e3740d8a-8379-466d-8c98-d4b142710e3b" />
+
 With the Tactigon Skin connected to Tactigon Shape, **You can bring your ideas to life using simple drag-and-drop coding**. You can create gesture-controlled games, build a smart light you can turn on with a hand gesure or a single tap, or even control a robot just with your hand! It’s a fun and hands-on way to learn how sensors, motion, and programming work together — no advanced coding needed. Whether you’re into tech, design, or just love building cool stuff, this tool lets you explore creativity while learning real STEM skills.
+
+On the left panel, you’ll find our default shapes, plus a couple of extras we’ve added to show off the possibilities.
 
 ### Gesture
 
