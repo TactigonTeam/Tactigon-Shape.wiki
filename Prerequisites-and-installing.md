@@ -136,6 +136,7 @@ Once you are on the Shape interface, you can see some of our example shapes, suc
 
 ## How to use Shapes
 
+Before we begin, make sure your T-Skin is connected to the Tactigon Shapes app. For instructions on how to connect your device, click [here](https://github.com/TactigonTeam/Tactigon-Shape/wiki/Tactigon-Skin#how-to-connect-tactigon-skin)
 
 ### Creating a New Shape:
 1. Click **Add Shape**.
@@ -169,8 +170,6 @@ https://github.com/user-attachments/assets/a1450158-5b35-4e3e-aeb9-6cf5b2f47f26
 
 ### How to run our Tactigon Shapes:
 We’re diving into how you can control PowerPoint presentations with just a few simple gestures. 
-
-Before we begin, make sure your T-Skin is connected to the Tactigon Shapes app. For instructions on how to connect your device, click here
 
 Here’s how it works: When you tap and hold, it toggles the presentation into full-screen mode. A single tap takes you to the previous slide, and a twist gesture moves you to the next slide. It’s super intuitive and easy to use.
 I’ve got a basic PowerPoint open with a few slides. I’ll open the Tactigon Shapes app, click the toggle icon to start the program, and you’ll see both your shape and the output on the same screen.
