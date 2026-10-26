@@ -123,6 +123,10 @@ bash start.sh
 ## Start Tactigon Shapes 
 Tactigon Shapes is set to auto start in your docker environment. Just visit the address `http://0.0.0.0:5123` to see the UI.
 
+Follow the prompts to connect to your Tactigon Skin device and start using the Shapes interface.
+
+![chrome_GBrADG4C6r](https://github.com/user-attachments/assets/30107a15-e4ca-424d-80c2-bca73e3c0370)
+
 ---
 
 ## Using Tactigon Shapes
