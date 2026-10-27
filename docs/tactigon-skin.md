@@ -12,7 +12,7 @@ Every device is paired with a Docking Station that provides wireless charging fe
 
 ## How to connect Tactigon Skin
 
-We will guide you step by step on how to connect the Braccio device with the Tactigon Shape.
+We will guide you step by step on how to connect the T-Skin device with the Tactigon Shape.
 
 First, make sure your T-Skin is powered on and ready to connect.
 
