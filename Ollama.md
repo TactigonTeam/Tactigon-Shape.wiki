@@ -21,7 +21,7 @@ Once these prerequisites have been met, you can proceed with configuring and usi
 
 ## Creating Shape
 
-**1.** Click Create Shape.
+**1.** Click **Create Shape**.
 
 <img width="200" alt="Screenshot 2026-10-28 102354" src="https://github.com/user-attachments/assets/947f8e5d-c585-4351-8312-6dde020717b7" />
 
@@ -29,7 +29,7 @@ Once these prerequisites have been met, you can proceed with configuring and usi
 
 <img width="600" alt="config_Ollama" src="https://github.com/user-attachments/assets/c8059052-7ed2-4688-801c-385dd5423bd0" />
 
-**3.** click Create Shape.
+**3.** click **Create Shape**.
 
 ##  Using the Ollama Block
 
