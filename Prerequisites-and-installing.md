@@ -113,7 +113,7 @@ To install Tactigon Shapes you need to:
 - Visit the repository and clone it
 - Copy `.xprofile` file into your home folder
 ```
-mv .xprofile ~/
+cat .xprofile >> ~/.xprofile
 ```
 - Open terminal in the same folder as where you saved `docker-compose.yml` and run 
 ```
