@@ -417,7 +417,8 @@ SHELL ["/bin/bash", "-c"]
 <img width="24" height="24" alt="keyboard_command_key_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24" src="https://github.com/user-attachments/assets/299da84a-8939-4b89-a33f-7f852db4333f" />
 
 - Insert the name of the module and node you just added, paired with a config.yaml file. Now the node in setup to be used
-<img width="1603" height="243" alt="image (29)" src="https://github.com/user-attachments/assets/ecda8736-1009-4f4c-984f-a9b13df61bb6" />
+<img width="821" height="167" alt="Untitled" src="https://github.com/user-attachments/assets/48f2522c-33f2-44e8-b741-20b4e17df008" />
+
 
 - To activate the node in a shape, use the "Ros2 Run" block and select the module name from the list
 <img width="401" height="157" alt="image (28)" src="https://github.com/user-attachments/assets/faf491eb-091e-42e5-a7b5-0e830ffe9d1a" />
