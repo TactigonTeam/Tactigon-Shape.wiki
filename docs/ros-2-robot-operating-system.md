@@ -370,7 +370,8 @@ To run the new node in it's container you must add it to the `docker-compose.yml
 ```
 ## Internal Node Mode
 
-in this section we are going to see how to integrate an internal ROS2 node directly inside Shapes, in this case the package is called "my_package"
+in this section we are going to see how to integrate an internal ROS2 node directly inside Shapes, in this case the package is called "my_package".
+Scroll to the next chapter to see some file examples
 
 ### Package Folder Structure
 
@@ -423,3 +424,152 @@ SHELL ["/bin/bash", "-c"]
 - To activate the node in a shape, use the "Ros2 Run" block and select the module name from the list
 <img width="401" height="157" alt="image (28)" src="https://github.com/user-attachments/assets/faf491eb-091e-42e5-a7b5-0e830ffe9d1a" />
 
+---
+
+## Custom Node files
+
+#### main.py
+
+```text
+
+import rclpy
+from rclpy.logging import get_logger
+
+import json
+from rclpy.node import Node
+from std_msgs.msg import String
+
+class MyNode(Node):
+    def __init__(self):
+        super().__init__("my_node")
+        self._subscriber = self.create_subscription(
+            String,
+            "/my_subscription",
+            self.on_message,
+            10
+        )
+
+        self._publisher = self.create_publisher(
+            String,
+            "/my_publish",
+            10
+        )
+
+        self.get_logger().info(
+            "My Node started. Listening on topic: /my_subscription"
+        )
+
+    def on_message(self, msg: String):
+        self.get_logger().info(f"Received message: {msg.data}")
+        print(f"Received message: {msg.data}")
+
+        response = String()
+        response.data = f"Echo: {msg.data}"
+
+        self._publisher.publish(response)
+        
+
+def main(args=None):
+    spin_node(args)
+
+def spin_node( args=None):
+    rclpy.init(args=args)
+    
+    node = MyNode()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    node.destroy_node()
+
+    rclpy.try_shutdown()
+
+
+```
+
+#### package.xml
+
+```text
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+    <name>my_package</name>
+    <version>0.0.1</version>
+    <description>TODO: Package description</description>
+    <maintainer email="banjo@todo.todo">banjo</maintainer>
+    <license>TODO: License declaration</license>
+
+    <depend>rclpy</depend>
+    <depend>example_interfaces</depend>
+    <depend>std_msgs</depend>
+
+    <buildtool_depend>rosidl_default_generators</buildtool_depend>
+    <exec_depend>rosidl_default_runtime</exec_depend>
+    <member_of_group>rosidl_interface_packages</member_of_group>
+
+    <test_depend>ament_copyright</test_depend>
+    <test_depend>ament_flake8</test_depend>
+    <test_depend>ament_pep257</test_depend>
+    <test_depend>python3-pytest</test_depend>
+
+    <export>
+        <build_type>ament_python</build_type>
+    </export>
+</package>
+
+```
+
+#### setup.cfg
+```text
+
+[develop]
+script_dir=$base/lib/my_package
+
+[install]
+install_scripts=$base/lib/my_package
+
+```
+#### setup.py
+
+```text
+
+from setuptools import find_packages, setup
+
+package_name = 'my_package'
+
+setup(
+    name=package_name,
+    version='0.0.1',
+
+    packages=find_packages(),
+
+    data_files=[
+        (
+            'share/ament_index/resource_index/packages',
+            ['resource/' + package_name]
+        ),
+        (
+            'share/' + package_name,
+            ['package.xml']
+        ),
+    ],
+
+    install_requires=['setuptools'],
+
+    zip_safe=True,
+
+    maintainer='robot',
+    maintainer_email='developer@nextind.eu',
+
+    description='My custom ROS2 node',
+    license='Apache-2.0',
+
+    entry_points={
+        'console_scripts': [
+            'my_node = my_package.main:main',
+        ],
+    },
+)
+
+
+```
