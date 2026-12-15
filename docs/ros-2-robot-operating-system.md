@@ -313,9 +313,16 @@ Once you installed Vulcanexus you'll need to Activate ROS2 and subscibe to the t
   
 4. Now you're listening to the `/test` topic, run the exercise on Shapes to see the messages appear in your terminal.
 
-## Adding Nodes to Shapes
+# Adding Nodes to Shapes
+
+(_revision by LG, 15/12/26_)
 
 This section provides a comprehensive overview of creating, configuring, and deploying custom ROS 2 nodes within the Tactigon-Shapes ecosystem using Docker.
+## Overview
+
+There are 2 main ways to add a custom node inside Shapes, one lets the user integrate external containers inside the docker-compose, the other adds nodes directly inside the Shapes container.
+
+## External Docker Mode
 
 ### Package Folder Structure
 
@@ -361,3 +368,52 @@ To run the new node in it's container you must add it to the `docker-compose.yml
       environment:
         - ROS_DOMAIN_ID=0
 ```
+## Internal Node Mode
+
+in this section we are going to see how to integrate an internal ROS2 node directly inside Shapes, in this case the package is called "my_package"
+
+### Package Folder Structure
+
+```text
+Tactigon-Shapes/
+┣━ 📁 tactigon_shapes/
+┃  ┗━ 📁 modules/
+┃     ┗━ 📁 ros2/
+┃         ┗━ 📁 packages/
+┃             ┣━ *other package folders*
+┃             ┗━ 📁 my_package/
+┃                 ┣━ 📁 my_package/
+┃                 ┃  ┣━ 📄 __init__.py
+┃                 ┃  ┣━ 📄 main.py
+┃                 ┃  ┗━ 📄 *other .py files for logic*
+┃                 ┣━ 📁 resource/
+┃                 ┃  ┗━ 📄 my_package # Empty file (marker for the colcon build system)
+┃                 ┣━ 📄 config.yaml      # Config file
+┃                 ┣━ 📄 package.xml      # Metadata and dependencies
+┃                 ┣━ 📄 setup.cfg        # Configuration for script executables
+┃                 ┗━ 📄 setup.py         # Installation instructions for Python/ROS
+┃
+┗━ ... (other tactigon-shape files)
+```
+
+### Docker**File** modifications
+
+in the root of the project you can find the Tactigon-Shapes Dockerfile, add this section to copy the new module inside the container
+
+```text
+...
+WORKDIR /app
+
+COPY ros/msgs /app/msgs
+COPY tactigon_shapes/modules/ros2/packages/my_package /app/my_package # <-- ADD THIS
+
+SHELL ["/bin/bash", "-c"]
+...
+```
+### Usage
+
+- Rebuild the docker image and start a new container
+- Go in the ROS2 menu on the top right corner
+- Insert the name of the module and node you just added, paired with a config.yaml file. Now the node in setup to be used
+- To activate the node in a shape, use the "Ros2 Run" block and select the module name from the list
+
