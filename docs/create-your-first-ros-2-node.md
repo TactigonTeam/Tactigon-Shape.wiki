@@ -1,6 +1,7 @@
 # Create Your First ROS 2 Node
 
-![video]()
+
+https://github.com/user-attachments/assets/8f61d2fc-137c-4f92-a548-4e83b170c74b
 
 ## Overview
 
