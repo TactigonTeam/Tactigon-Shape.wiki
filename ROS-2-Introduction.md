@@ -1,7 +1,5 @@
 # ROS 2 (Robot Operating System)
 
-![video]()
-
 ## Overview
 
 ROS 2 (Robot Operating System 2) is a framework designed to help developers build and manage robotic applications.
