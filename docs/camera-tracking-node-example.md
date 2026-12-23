@@ -1,6 +1,8 @@
 # CAMERA TRACKING NODE EXAMPLE
 
-![video]()
+
+https://github.com/user-attachments/assets/665ee32b-9010-4c96-91ab-404e463f3f30
+
 
 ## Overview
 
@@ -116,7 +118,7 @@ Marker-based horizontal movement is enabled only when `position_state` is `true`
 
 This prevents unintended horizontal movements while the arm is lowered.
 
-![video](video che fa vedere il loop)
+[3.9.1.2 CAMERA TRACKING NODE EXAMPLE_loop-block.webm](https://github.com/user-attachments/assets/ea114e24-bf5b-4439-830c-f1da6a6ed3dc)
 
 ### 3. Control the Gripper with Tactigon Skin
 
